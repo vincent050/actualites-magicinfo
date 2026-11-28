@@ -1,95 +1,26 @@
 {
-  "updated": "2026-11-28T20:49:40.314859+00:00",
-  "items": [
+  "mise_a_jour": "2026-11-28T20:56:05.896432+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Banquet du Canon français à Biarritz : une samedi sous tension, une enquête pour violences aggravées après des heurts violents... Remontez le fil de la journée - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSWpIME16OEJMbjM5M3JqNkZqVmhYZVd0UGRneXBkWHJoMmt1ckxoTWkxekZtak81WXZHeG1LSVJtYVREdmdjWnBpRGhuZVEyN2loaER0Mlltb01qOGxuc0NaVnYzbC1sQlhXejFQb1BJM3ZGOF9jSm5RaENOVHNyQ1lCcmJUZUEzc3pUcnI2Vkk4VlNwaWhVUTgxa1EyOERMNklrRWVRRVh0VmdJVnJwbDB4eHBZS2ZVSlJaSUpnZUhkLWFqbGcyY0RVZGY5OElVamhKZjlJN241V3UyLUpBMjFOcEpXVC16NF9DTVhYZWxHREZITVY5cF9FTXEzREFVaE4wMVh2N25rRmt5ZWppR3k3Tkh0NXlxTmtrdV8tRF8?oc=5",
-      "date": "Sat, 28 Nov 2026 19:02:17 GMT"
+      "titre": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
+      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 19:07:16 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPU3NKa1hBMDFsZ256NG1CMWlsNmZMRmhfdjhWMjBBLW96dHRSUFlyN191UGhESnkxZC1LVVJ1azhPYUI5TFhJVU5Rc3lLNnVDZUdQVFYxbGVXenIwNllnR3c3ZV84NlNzczM5UXhQX0w2ZE5zLVBORVVucUR4Sy1vZThwaFRYdEpFTTR4dDBsaVlMY1g3alJzT3c5UUhUN3BjRHN6WmtkYWhEXzlpNng0aENMc2NzaHppak5ucGltXzJFZjZXd3Y4UzhWZ002NGNzZ20wV0N4QkpVa3JEN0U2VURYbFVHY21yTm1Hbms1YWUxcC1MNk9fbEtGN2FsOGFWNlA2RGR1LVZoZGc5N19YOEJDTDc0NjhZSlozaFZlY3FUaDdjMEpHRWZWMF9uejRWZGlwQTV0WFdsT2s?oc=5",
-      "date": "Sat, 28 Nov 2026 14:52:22 GMT"
+      "titre": "Manifestations : 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 20:49:24 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\" - Franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEVyMXhnQ2sxQ1NMNF96YV9VTV9HNVdUMm1OYjJFZWZlQl93RERYUzlLaEhmQ0FiOEZtQ1E5VFdCVW45TDFpUER0dTc3YUJhU2FYSXhuVXZ4NzFPUU5CZGJaY3cwX1Y0RFJ3bHhMN2VNUE84dmZaZ1U0ejlNTzg0WXZfSUFGQzlJTGo0aVllWkpGanViUzVhZzZ5QzlCMGxMVTdwWlpIb0tSVXNFNlZMZzJvTzkwVlJjbnVyZnJxMlRrTF9YejVHVTZtVlI0eDc1VlBQMXBUeGhuaUJkSGh6dmpGdS1obGdkdzdN?oc=5",
-      "date": "Sat, 28 Nov 2026 12:46:53 GMT"
+      "titre": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\"",
+      "lien": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 18:28:14 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Deux cortèges pour une même cause : les féministes manifestent en ordre dispersé à Paris - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeVMyOS1HWHE0SU02TFREVWlkdldBdlJUXzBCUXd3Y1FzQ3ZGbnhwVVlQaTdkVUZWb0tvUlpuSTJhT0VVU2hrNklLNDFaWDUtZWRWUTdGX0QwZjE0ZlJSbzVjOUJjMjU4eV9YYlgza0lxeUJ4V0NVbDgwQXptZktNdWRLU1RtWXR1RHpubUFJa0J2UHhPN0dEaHJlQnM2RGJmOWlHRGJac1FlSktaSDdfbDZFbmVuTjVQQ2poN3dSMUdMWUhRaXVFd1BBc1lvYkZLMDMzd19lT2dzWjlLVlZ3NkVEMENDeTdvMTdVdWxBOA?oc=5",
-      "date": "Fri, 27 Nov 2026 20:14:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "France: un expert psychologue livre son analyse au procès de la jihadiste Émilie König - RFI",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMThaS3RIRUROOXBIbUZzLXdJWUU3RlRlYzRfVjR0WjQ1YUV3RW5UWkNYcVdnX3MzNmQydUlsZVI4TG5OLXFFRDdZR1daYnhVZHZ0Q29CM0FWQS05OUpHbXJSNDI0N25pekc1Sy1mNS1ZTmhYN2NoOGg1ekh2QWJBdnFqalFhRkVhc0U1NEUxLTZhWEkxREdITUpBaGRtc3VTQ1hCazlVZ2MxYzVWMmpjVUxsTWNvbFNRdW5VejYtdGE4RUt1SEpzWGxUcFV3R01QcWg3Uw?oc=5",
-      "date": "Sat, 28 Nov 2026 05:44:29 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Israël : Benyamin Nétanyahou propose à son rival, Gadi Eisenkot, d’être le premier à occuper le poste de premier ministre en cas d’accord sur un cabinet à direction alternée - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPcFRqYU9FWTR5Q0ZSbS1mQllIZm9NVjJFWF9jdlozbVFxOFdUY1dWN0xlZ01OZG5XQlE0Z1d4X1F6QXp6U3pqR1JFbnB1bzVhSV8zU2pRcXVWNkR1VDlWbWM5UW5TYW9yVnZvSEVySDd3aEpkc0QtZVpLUDlNNDJiXzA1WU9TV09WbDB4ZUxzQ203Sk0wZVY1aXhYSUdadzdaSFh4aHJfLWRmNWkwM3BxQlRPZ1FDVWtBZ3hsWTJudm9fU3h5TUE2V2lrSFN0QWR5M2RPMzZJejY5WU1NZTVYMGJLZVozS0NpcjhYN2kwNVlGdE0xZHhoSS1kZHNLLVlSTXN2eXhJYk5zcmlnWWRRQU5NWjZuQ1JlRlhnWHh6cGxnV2RoWU1NRWV5UzZyalVZWlkwVkxJZUx3eW5fWVAzWkRtZHFET0NZWUdrQ2NZOU1odkxOdTV5a1VtVjZKc0E3?oc=5",
-      "date": "Sat, 28 Nov 2026 20:05:41 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Attentat de Trappes : Pourquoi le père de Pengo Bossio Wangi ne participera pas à l’hommage national - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRTd5WlpWaXNmSkVjS1lnZ05ERm9qM1BvX19pWVFwOHRkM0JnLVVYN2xXSThKb0dNSC0wX05PcWt5WXZLU0RMdFlGVjVXZndPdld2d3FvMlQwdV9jdnFBNEZUQ0NHLXJ5akVfTlFyRnNHZktWdkt4ZExlY2xnaVRIWmpNQVFib2h6RXJhUDV3UzBBNV9UMXJvcWZRbEpBOTFQcGFYdXhYQV96dGxpaS13bTQ4WmI4TEVvM25ydFpta2hqd0FZTkFRQjZXdnM0UEVlcFNuRUFYdnlDWVdIWDQwNGQ1VGV6aFk2eVN3?oc=5",
-      "date": "Sat, 28 Nov 2026 07:46:15 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHg0Y1BwbmpBNEZHbmd4YTU3SC1pd25MTWN1Y19DUVdURDRpRUJjNllEOG04M0h1N2JteEtoa0RBdElHRE0tNzNRSWJ5NG85bVdBSWRCQmU2WTJtbzJDYTVBekVPTkpxN083M3NSd1NZRWVQVVU4ZVZxTUczZnRGMDBIMjZ3b2hQTmJ4WVVuN3RfUXRqRHBHVkNUT3d5VHloSFBPaERhOUs2aWpMOW1hYw?oc=5",
-      "date": "Sat, 28 Nov 2026 13:31:26 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Social. Un nouveau rassemblement sur la place de la République à Dijon ce samedi - Le Bien Public",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFlQb21YUVBvWndKOHVxYVluZ25LV1EtQ1oyRHpaR2pPU3UwbURFQTAtVllULUFFOXhRYUYtQ1RXbGZZZVB4cWJyamxRczRkR2Z2a3luY1VQOEtDUlJJUmdjR0hSNEc3amVTLUFmWEREUVcyME1BX0dfRHRLdTY1SG1LazJNYUN6a3JxY3pvX240NDZ4QWxsU3ZGdEVuYVFHLXh0V0JHYTZKTzR1UzRMTEJEYTJ0TDIt?oc=5",
-      "date": "Sat, 28 Nov 2026 14:11:10 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Je vais voter Fabien Roussel\": Renaud apporte son soutien au candidat PCF à l'élection présidentielle pour ses valeurs \"d’empathie et de solidarité envers les plus faibles\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcVFUTmt4VnVDcE94M2VLTXVITjRGcktJTmVPOEN0RTNjS1l5MlcyOXVWem9GaUF5WFVGbXpVZ1AzM1dUUUd1SGlXOVRkWDE1R1c2VzR2bm9hT0FmODhmbUdmQVAzMVZQZVA1UnlxeVlTaW8ybFJBX0FvSndCc0JZWHljS0lEX00wUzYzZmw5YW1wQ1FqeHhaSHdxR0tIaUxwTjJ3V3FJeHN1RkJoVkpRVjBRTVNjLXliRm53TGxya29Ca1BoNmxKV3JkVFVpdnA0MElYX3cyZFB3RFFlVkNadFU1b0tUOERfY29ZZ2NQTUFlU2tsRElRbmJFYWRvVnFuZnJsUzR3WTVrelY2a09FYll5Sk5zbThXSVFFZ2ZXQUJ0UDJuMlF1Y0NacFZHU0FiSzgxX3V2bjdNNXJrcmNYYmFhN3BQOGRFTWthV0FBYnZYWVdFV0V3YWlkcXd1TW5iUzIzTg?oc=5",
-      "date": "Sat, 28 Nov 2026 13:31:16 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "La Nouvelle-Zélande étrille l'Angleterre à Twickenham et termine troisième du Championnat des nations",
+      "lien": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/la-nouvelle-zelande-etrille-l-angleterre-a-twickenham-et-termine-troisieme-du-championnat-des-nations_8304891.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 19:35:37 +0100"
     }
   ]
 }
