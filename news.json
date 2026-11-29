@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-11-29T01:56:43.881324+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-11-29T09:49:59.158006+00:00",
+  "items": [
     {
-      "titre": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
-      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 28 Nov 2026 19:07:16 +0100"
+      "source": "Google Actualites",
+      "title": "REPORTAGE. Législatives anticipées en Espagne : immigration et crise du logement divisent en profondeur les électeurs qui votent ce dimanche - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSmExV2R3UGdIWmVZbGYtZFVZNjBrSFNZTW13R25JZ2x5R2tzS21yZzh2RjdGWFJoalVLbGFHd3dpSkZPTm1Va1NqcVI2SlFJMVN3djdPUkhwRy1QM0lmZ1hSOVVHOHNoTVNKR2xoNVNYejd1U0FtNm5vdThsOTRPanhqdGpMQ2hBeFYwWkwzTU9qdHdpOWdYYWJtbGgzUHFVNFJIY2Exa1hvczV6VHU4aXpfTmlTYXNveFUyNndoT043YWQxRkdSQ0JNYVBLZWU0djk5N1RCME1aUmV6TzdvQXZzSUV5dlltYXM4ME4xYUVCd3ItNE5Kd2Vhb3VqX1dpMTE1Z0JfMUwtLUQ0dFhvTWhwRVZ1ajJ6WWpvcFc2SUtwVG55RjRKSWpsdVNCSGZINWw5eUZJdW5BeXk5c1E?oc=5",
+      "date": "Sun, 29 Nov 2026 06:45:05 GMT"
     },
     {
-      "titre": "Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 28 Nov 2026 22:50:47 +0100"
+      "source": "Google Actualites",
+      "title": "Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2YxZDYyNV9xZnFObm5zMWFuUTZZaC1WLU4ySTBkQ29xMk5BaWhjZmJqb0hlWTkweDZQMXc4YU5vSU9MSW9LR3Q1RE1iZUlzY1o3cXo3TVpPS3B2OURLYWI3bjZMbW5vc3lmVkc4TTY5MzlsTF9NRHRsNFdkRy1GRWVqOHhiNkVOX1pUYXJtekJEWGxHS1ZkQktLdll0T09mOUpMVXdualF3dnZpaFBSWlAtYklDM2NZRm1BUTZtVnhISDVWYkljeGFrbGViTHhiTTRhQVZDQnBET25felFuQy1QbmRxZDA5X1JzX28tbGM?oc=5",
+      "date": "Sun, 29 Nov 2026 04:00:15 GMT"
     },
     {
-      "titre": "Le PSG s'envole en tête de la Ligue 1 grâce à sa victoire appliquée contre Lorient",
-      "lien": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-envole-en-tete-de-la-ligue-1-grace-a-sa-victoire-appliquee-contre-lorient_8305119.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 28 Nov 2026 22:48:15 +0100"
+      "source": "Google Actualites",
+      "title": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQWWdrRUliYjVwaWJzRU82REtsQThyRDlhMWNxUnhNLVBhMkxnV0gtT1JncHVUM2UtTDU5dDBnV0ZCcmpsUkplaEhMYWVSRUNGcWVINGxfZUp1bW1INE9JR2F2SnhNOUxELUdrQTFQanB3Wmpwa0hxZ3dON3YtcGE5UFhyZWZtZXhOdWxiZHNYenc5djR1dkkyMjNsQUU3azlNWHJsY01LVzRZUVZURjFxYWFlREw2cW80TEdIUHc1Ymxid2V3ZHNnNkhJcDJwN3hXS3ctNU0xSUM0ZVR5ckFpaUhzQUVqQTI3VEVuRVhrSzhiMFJRMF9jVVJDVGk0MkRJQTlPalRZWG5mU2trLVZsSWlPcVZIcU5qMFNMSWRQZUdmLWtQZnFiS19aSUFyTXdYY3hxWVJoX0N5SEFDTGRfbUlPYWFMR0c4Skx1bHVuY19qcHVlMUtUUmdYbnhqa1llT2kxdVJ3ampPbVExUWtMYVVua2ZDQVB1X1hsTFhOUjltNmozS01ZREwzY3M0Vm5RWllHU0hkQVRqenppUDluQ3dXZml0emtiM0NXbjZqd25YTWREaVhTTA?oc=5",
+      "date": "Sun, 29 Nov 2026 05:59:14 GMT"
     },
     {
-      "titre": "Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance",
-      "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 28 Nov 2026 20:24:49 +0100"
+      "source": "Google Actualites",
+      "title": "\"Il n'existe plus aucun endroit sûr pour les Russes\" : comment les drones ont métamorphosé l'armée ukrainienne - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMDNZSmFMbldmS2pBekdwWnlWZll3ZHFvS181MHpfYXJQellEdzFxbDg5RjM4Vy1WR0paRng1bm9BS3JtSDhWcWdNZm54TVpadGVQenQ4MHJ3ZEVfSFJZSldoWDNkRzdyY2NkT09tT2NiZm1XRV9ockdYTUJ5RHEwNFJodEp0TFhJZnpIS2picVZmVTlwdGs0cGRKVGVuSWV5Z2V6cG81ZndXeDFjZk5SZEZqMDYtNjk4U0dpbkVWTmlkM1BweXlySHNLRk5PZVB5c3hrLXdkOHA0dGVkenU3anlqbFc1dnVjM25sdnNtS0lnR1hMLUJNbjRB?oc=5",
+      "date": "Sat, 28 Nov 2026 19:26:34 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Banquet du Canon français à Biarritz. « Je ne pensais pas qu’ils seraient autant et si déterminés » : l’événement vu de l’intérieur de la Halle Iraty - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORnZyeFYtblI5cHA0S1pWYV9ZZWwxajRoV3NZOHE4eWM5Vm5aLURUeW4zQmc2RndwT0RnUkhtaVI1YWFyOGJxdGJtTHFRYWhfTmJSN0NaT1pIcS1yY25OMlFIc3Q1RFpnNmw1ZEJGVG9UOXo2cFJuVUtUb1dpR081YVVReVlLMHJnWUZLZ0Q3TmFzcHA5RXBVUEVhcGYxaFlyWDI3Tmk1M204eGFSMmZmNnR6NTY0S05YRWQtZElKYlRodS1xcHEtRzNLLVd4anB2cnkyN3ctTzhpT0ZWUENwRDZTdkNORWFua1I4U3piMmlBcWw0QXM0T2djQ0I2MGxHb3hWN3NkVGNUTFBONkhrMjc3TWdTQWFTY3N0Y3k0SlFlbk5MNnJjZTR5Q0hlaVNiS1JJ?oc=5",
+      "date": "Sun, 29 Nov 2026 08:14:21 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Sondage présidentielle 2027 : pour les sympathisants de la droite et du centre, David Lisnard est un meilleur candidat qu’Édouard Philippe - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPczRTb0NWOVlqYzZyZXB3a3UzUlpWQ203MzZITmxoaV9ENVpGYnpHWVlBeEpncXczLTVkSG51UHcwVE52N2duT3BsbHNGbW9UZVQtOElYMkhCWjZkbHNoUzF6Y3ZqVkFWanNPakVrNGhKY2VmM2lwTjFJWmJQYkZFTUYyRmozZ092N3BoR3dpcjkyQVo2VnhoLXN1dXFpalp5VHExdXZIMUc0ZjBkNEV0TjNNMDRXOC1CZ0JyMHhubElXdFdhRkZ0OVVEUEw3SnZEempVOEp5cU1tcnpmQm9aanIzZms0SDVRU3hGaE5rdVRxYWpjVWtnYTZQZ056Y1BidldPSTVjY3lmTUhJaDhJZHVBLUVrQWQ1T01yeGNuRS1IamJUTl9oalZxdEp0YThOclkwMnE5bGFKWmluXy1nd0Q1SmVMNFQ1ek9N?oc=5",
+      "date": "Sat, 28 Nov 2026 05:00:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUC04d3ljemtIUER0NFVzRjI1dEtyQ1laQUZuVTU0OGpHV1FVMkVlWEJDYXdUc3FWOWl5b1dacWxVNkhxN1B4eVFYTXpWb21RbVZ6Z0k0ZjVKTGVtZEc0T191NHI2b004NUpHeVdFa2lFajVtZmxjeXBubHRaSHdVZlFtSkE3dDdyZkk0S0tqdjlpS24wMmRTUk1MZ3RPcjBNWkxlb2pkS0FFX09Fc1RMQ2huVFFZc3dIT3E2OGxEWXJESUN4MmtaaEtRSEphdFlSX3Q2NDh5ODk3QWlmYkxUaUxueWxTd1NRaWZBZDg3QUFEY09tNW1ZN2p1RkI3X0ZfWFdpQXBvVi0xOTUz?oc=5",
+      "date": "Sat, 28 Nov 2026 18:48:15 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Un homme de 28 ans tué d'une balle dans la tête dans un garage de Gironde : le suspect \"se sentait persécuté\" - Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYVE3NGxldWtkLU1OdkI3b3dBQ1pxdFBsdWhKMVRJZ3VvQ2hMSGUtNkEwVGpKZE9WdzF5cFg0MG52bmF0cXQ0OURRX1NlTDRSOWV6VTMyQWN0RHl2WkczZEVXRHQxajd0SU9uNEVIU0lrUXY0ZkRINHAxaEU0MFFZcVo1NUFkZ0pMTF9LcEp4Z1ZoRk0wTEE2cnZwdnV2QlotM01oaXVNUzZQSFVIMmZERVB1MGR0R21IdDZJLWxzVV9URkoxWmF2anUteUh2cWdMV01uc0dSNjdSbXF4QTdia0F4U0FZSkE2S0hGcGFIWU1rLS1rbXVHSHZRRnQ0WkZTNlNpcC02YzBFclNqM2Vz?oc=5",
+      "date": "Sat, 28 Nov 2026 16:22:47 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Rixheim. Violent accident sur l'A35 entre Bâle et Mulhouse, un automobiliste en urgence absolue - L'Alsace",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVnRsZ0tuSHNKYWhzd1BtNzlvZUMxd3c1VzdlTUJTMkdlVHI5NURvTGo0MjZxUTl6UENpOFV0YlJUOGNVRXVRTzRfZUxBSWNub0VxSHhualdrSXBTZkRwMUhMeVM2elJnVjFHbnFzNEx1eUdYYVFSTU90dzJmNERpWHdTMm1SdWFyd19EZnlFc21BUjVrNUE2R0F4RWZhQVk3ODR3VGFMQkdlbm1vcjZERnRWM0FGdkY4VEdiYkRjUldubDBaRlJIVFIzQnVNVThCakN5VDFDcw?oc=5",
+      "date": "Sun, 29 Nov 2026 07:58:50 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "\"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPVW5TMTAxVTZzMVIyMm02YUpaTFVubFJVNHlYRHVnc00tTnlUVFpicG9TZ2cxMW90bXpMOEdYZHF4NXFuUG5rZTlQV3pOTWNLeWZnTVo4UGpuby11a0pOTEhrZGZ4ZGtZZ2JLRndTYXRqUlY0R3B3djk3WWRHd3N3ZG5RNzAyY1pDNGxUY3BvR2VnTV8wMmQ4UVZ5ZTByZ09PS1E4ekI1SFZkTkJFU3RDQmtuVmY2RjBFRnVxY21nZ1NaSHBhWkR2LW1vNGZoQ2ZUNXd4RWVLaGlLdjliaDFMZHBQV256Qk5xWkMzWGs4ZEhrOVF0aUl2RW1JNUlDS05TV3dvYndpS3RaMXI1elo5NHMwdzFkaHc3WTY4RDNRMW5RQU9oWXJWVjJ0a2poZ2c4XzRFZktIaWlnNlFWVkRQektNemdSSlN4d2VxWHQ3bXNvVFgyblBDTEpTcnR4dVNYdEc1ZmZlUmRFdjJUdFJSaUdn?oc=5",
+      "date": "Sun, 29 Nov 2026 07:33:16 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
