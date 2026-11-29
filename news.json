@@ -1,95 +1,26 @@
 {
-  "updated": "2026-11-29T01:51:12.666057+00:00",
-  "items": [
+  "mise_a_jour": "2026-11-29T01:56:43.881324+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Mobilisation partout en France contre les violences faites aux femmes - Orange Actualités",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGtGdVlxc1ZoeU1heElURWFGTGpfVFZtdXJad3liRzR3cFMwVXFjdUo3VlF4NDlUa3Q1WWM2d0lRUzloZDk5N2VkcC1BS3N6YU1pNXZJZ2hYaWVpXzIwdDFpMkJRbkQtaHF3bHhPQ3pHNjRhTmhOUVhzT05UQk42WTNqSURiY0xIcUd5VjN2OF96WHZMMkkyZ0diRXFubXUyLUNXNkhUZkZ3SGJsc0ozWHFNMXVLWm5DNFBB?oc=5",
-      "date": "Sat, 28 Nov 2026 19:25:00 GMT"
+      "titre": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
+      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 19:07:16 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Banquet du Canon français à Biarritz. « Je ne pensais pas qu’ils seraient autant et si déterminés » : l’événement vu de l’intérieur de la Halle Iraty - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORnZyeFYtblI5cHA0S1pWYV9ZZWwxajRoV3NZOHE4eWM5Vm5aLURUeW4zQmc2RndwT0RnUkhtaVI1YWFyOGJxdGJtTHFRYWhfTmJSN0NaT1pIcS1yY25OMlFIc3Q1RFpnNmw1ZEJGVG9UOXo2cFJuVUtUb1dpR081YVVReVlLMHJnWUZLZ0Q3TmFzcHA5RXBVUEVhcGYxaFlyWDI3Tmk1M204eGFSMmZmNnR6NTY0S05YRWQtZElKYlRodS1xcHEtRzNLLVd4anB2cnkyN3ctTzhpT0ZWUENwRDZTdkNORWFua1I4U3piMmlBcWw0QXM0T2djQ0I2MGxHb3hWN3NkVGNUTFBONkhrMjc3TWdTQWFTY3N0Y3k0SlFlbk5MNnJjZTR5Q0hlaVNiS1JJ?oc=5",
-      "date": "Sat, 28 Nov 2026 19:14:25 GMT"
+      "titre": "Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 22:50:47 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Procès d’Émilie König : « J’étais une terroriste », interrogée pendant des heures, l’accusée poussée dans ses retranchements - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcVUtRjBUZEdIVU81clRybUgwS1NlOW9zNGdodC00UlpVWEdNMGQ4bjlIUlBoYkxBSm9KWGVibER5dnpBWVMwZXhXQTMxT1FVcVU4YldQckFsS2RDd3ZqdDZCcXVjRENIUkpCMFg1eEFGUHpVOFlSZUFTaUpFMzdBUkR3dVIxdmVmRlNUUUFiN0hCNG5XMFlobDFfZlhCZTNUbGlZejBXWDdaTTRrUVR5OHpDQWZwZWhmWWtBakctMk1veS1vRGowN0dyS3p0UU5WaDYzak9iS0UtWkZQeDZCaXdCaGs0Q295NDBRQXRKcjlhTXNFdWdHMWM3OTNZV2lSZVhvbA?oc=5",
-      "date": "Sat, 28 Nov 2026 19:34:43 GMT"
+      "titre": "Le PSG s'envole en tête de la Ligue 1 grâce à sa victoire appliquée contre Lorient",
+      "lien": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-envole-en-tete-de-la-ligue-1-grace-a-sa-victoire-appliquee-contre-lorient_8305119.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 22:48:15 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Propos antisémites attribués à Jordan Bardella: \"L'enquête est accablante\" pour le président du RN, déclare Bernard Henri-Lévy, écrivain et philosophe - BFM",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeXQtbGtQLWdibkpoTkVjaXRqMFA4eUhkdERXdzhVdEpFOTRTejFvSzBTdmtXUWFLQzNiV2NzbnpUckZtcFNDUGhadl94d2RXWVZVS1ZLTTFJTlYzYkNlTzJKVlhQT0xkWEhXdTFfSnFmOXdvRElwR3hHV09LTVVTU3NYbW1WeEdETXFXam5NNGpESDNTOHpFWkRtbUpEQzZLTkJDLUlrQXlMbmIxUXJlS0lfMXhzdTFMSms4RlBxNllPZVh6WjNBbDF5ZzZjdDhTS3ZZZ2JpNG9DdktjOVZnaF81bGMyTlFWNzkwSjFhaUd4RGM3V1VTTGluY0dxaFhlRzE3elNjbC05bXdWak1EZDNkTmpYYzZ0TFZyVVlDMUdtbnJ3WDlsaU9LeE8?oc=5",
-      "date": "Sat, 28 Nov 2026 19:55:16 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pianiste, ex-partisan de Mélenchon… Qui est Ambroise de Rancourt, cadre du RN qui a été perquisitionné ? - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm1oSWptakQzQ29tQm9IcXNCRW95S1YtT0ltOHJjY0s0S1hOZHFzUzA2MFNEQ2dMVklJUl9VLXJoak5QaUhSQ3NZZldJcU16bFl4Ul9MdFQyYVBPcUNySUN5bjd0Ny01elhYSVQxNjNBNTBaeVZFSXljellTdmFfZEQtcTFsWnM4b2FVRmV4cjJjZlZWc2I3cEtNeE5CV2tXMXNVUU0yajNTVml6ZmthZU5mcjlhZFNzdUZVMnlWUnVSdw?oc=5",
-      "date": "Sat, 28 Nov 2026 09:35:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Sondage présidentielle 2027 : pour les sympathisants de la droite et du centre, David Lisnard est un meilleur candidat qu’Édouard Philippe - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPczRTb0NWOVlqYzZyZXB3a3UzUlpWQ203MzZITmxoaV9ENVpGYnpHWVlBeEpncXczLTVkSG51UHcwVE52N2duT3BsbHNGbW9UZVQtOElYMkhCWjZkbHNoUzF6Y3ZqVkFWanNPakVrNGhKY2VmM2lwTjFJWmJQYkZFTUYyRmozZ092N3BoR3dpcjkyQVo2VnhoLXN1dXFpalp5VHExdXZIMUc0ZjBkNEV0TjNNMDRXOC1CZ0JyMHhubElXdFdhRkZ0OVVEUEw3SnZEempVOEp5cU1tcnpmQm9aanIzZms0SDVRU3hGaE5rdVRxYWpjVWtnYTZQZ056Y1BidldPSTVjY3lmTUhJaDhJZHVBLUVrQWQ1T01yeGNuRS1IamJUTl9oalZxdEp0YThOclkwMnE5bGFKWmluXy1nd0Q1SmVMNFQ1ek9N?oc=5",
-      "date": "Sat, 28 Nov 2026 05:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Attentat de Trappes : Pourquoi le père de Pengo Bossio Wangi ne participera pas à l’hommage national - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRTd5WlpWaXNmSkVjS1lnZ05ERm9qM1BvX19pWVFwOHRkM0JnLVVYN2xXSThKb0dNSC0wX05PcWt5WXZLU0RMdFlGVjVXZndPdld2d3FvMlQwdV9jdnFBNEZUQ0NHLXJ5akVfTlFyRnNHZktWdkt4ZExlY2xnaVRIWmpNQVFib2h6RXJhUDV3UzBBNV9UMXJvcWZRbEpBOTFQcGFYdXhYQV96dGxpaS13bTQ4WmI4TEVvM25ydFpta2hqd0FZTkFRQjZXdnM0UEVlcFNuRUFYdnlDWVdIWDQwNGQ1VGV6aFk2eVN3?oc=5",
-      "date": "Sat, 28 Nov 2026 07:46:15 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Grève du 1er décembre : transports, écoles, secteur privé... Des rassemblements \"partout où c'est possible\" - Linternaute.com",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX0g5OVhtX0VQSTlhajRZblFQN2RqUC1OaDdpc2FqVGFSY0VRbUFqTnNadEFOYWZtaFVMYkVxemZCdzhrUmVBUDdoUXp3OEFxcHVjMk52UjBZWm1Zdktya1prSkp0bVRMZWh2ZjhkcEpMNldWZVBRSkUzWWlNRWJrWkswbi1EdkRMZkUtNUpCQUJYQkwxWGs4RXpDa1dtWWNWMHIzUng5T3FBNTh0REhMVGdQQ2dBM1J0Nmo0YUQxV2F4cHU5cWdYZTB3Wk5qc2dhM0hqR3pXWWRxeGZmNVFncGNYOE5KRHFmZWc?oc=5",
-      "date": "Fri, 27 Nov 2026 09:50:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Je ne veux pas vous entendre vous plaindre\": Marine Le Pen appelle les jeunes du RN à ne \"jamais se présenter comme des victimes\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZGhWYzNicGJoOWM1UEt4R1RYRnRyZzFxd3MyOWdhZloybnJ2UHR3V1lHbG5ScjJZaUVYak9jUmlMQnpiLWRxQWl3amtnS3RSUlZ0aWJsVjB0RG9fSG9NOTkwMHRNZ21MemJ1d3ZGYXRhaTdHMEh3LUpCa3ktZGF1YnBPWUdjRlhibzZSWWNLUnJ1OG9QVEx5SHZOS0NSNHR4MzQ4RFpldVB0cUNMM2RBRGN1cDhJaW9VelZpOGZtWmplRGJrRkR1d3FKUmVPNXBBOEduZGJtOGFrbmJqUW5zNmNySVR2Und6RG8xODItR0dha0lLb0lpd0Jqb09qLTZXQzkwVlhZSlRnSV9leVlaM0w0TjRJZmxQbFVyQXEycWdPUFc1NTFJdF9NSQ?oc=5",
-      "date": "Sat, 28 Nov 2026 18:54:19 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche - RFI",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSEhSSjNoYVI2SGk1WGNGSk5qSkpyNnNpa0t1cGZXcHh6N1M3NXdKTU1PSzkyd0RiMGJRSVNHc0tqb1VuSFVtaDFycWxZOHpJdUptOXpPSjBXTDNDeFJNbjFmaW1DbE9Yd21yclVoYXVXNjA2c05DVVI2NkxtTXVCV2htMmR4ZXJLOXJENEdWZ2hGTS16OFhzVkh5RmpmWHlZd0djcE9aZTkyMGtRRG1Ud1lEZlJmTWhXLXl4LWNFbmRMN054MUwtYjZHT2FNRy1uTW1qVXlrX3hQcW1aejNsQW1QV2plcWt3ZWEyazNaNUo?oc=5",
-      "date": "Sat, 28 Nov 2026 20:51:36 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance",
+      "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 28 Nov 2026 20:24:49 +0100"
     }
   ]
 }
