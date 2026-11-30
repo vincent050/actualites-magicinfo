@@ -1,95 +1,26 @@
 {
-  "updated": "2026-11-30T09:01:54.922107+00:00",
-  "items": [
+  "mise_a_jour": "2026-11-30T09:35:21.140349+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, élections en Espagne : après la victoire de la droite aux législatives, les dernières informations et réactions - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORFduU0xNaUdudFBacGZTQTNWcENNd0VWUzZzVUM3aXh2NUJSWmJ0VUI1T2x1TGhXUndPSU5mbDA1NXdMT2FzU2JuNkZrdDlBV1J4em55eW1KcnAyMEl1TTNjNnFUM3NLQ2RhU2ViUDJyRHhERGFhMDVxOFZQYnFteHpsN2NsMFhHbG90cXRldzhXaTV5amJ4MTd1emR5RVpmSXdxQW9WdkVBTEJvQkcxQzRMdTBLdzJCc3JuSjgyb2tJbGFPSURKWnlBcm5PTVFNYTA4Q3gyUWVrVVMzaDR0NWVoZGtTOFB1R2xPZEF3aDVDNEJYZWFyLUotNURfZV9EWGFObzZBdW1DSlpCbUxIYWhjUktBdTJo?oc=5",
-      "date": "Mon, 30 Nov 2026 08:59:46 GMT"
+      "titre": "Victoire de la droite d'Alberto Nuñez Feijoo, percée de l'extrême droite, revers pour Pedro Sanchez... Ce qu'il faut retenir des élections législatives espagnoles",
+      "lien": "https://www.franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 30 Nov 2026 06:56:47 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Les chaînes d’info ont zappé le procès Sarkozy-Kadhafi en appel : la preuve par les chiffres - Mediapart",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGE0d0NxQmN4dC1aczZoR2NBenlJampQdENjS21jWC1tMEtteGoyUno0X0dOYm0tV3RmcEpqaU1MbnV0SnNTYlhxblpZU2hPR19Nc0RmNTFsRHpfUHpVTUM3SVlLNjdjMzNuMkNQZzBNZEU5WEwxYWtHLXV3OWlHMTFxUEVIblNoSWRvQlMxM3RxczJXTHhxUXkyeVJnTDFsTXVtQ2RHMW4wZUZGZEV4T0NHMjZCRHY0U1Y0dzd2Tkw1N29Sa1lJV1ZTNGJFbFpaQW9B?oc=5",
-      "date": "Mon, 30 Nov 2026 05:59:08 GMT"
+      "titre": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+      "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 30 Nov 2026 07:05:15 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Banquet du Canon français à Biarritz : au lendemain de l’événement qui a levé une fronde massive, le Pays basque encore « sonné » - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZXJabVVCMDl3MURCa2RIOVc3cDNsYmRNTFh2ZmNaUFZZUHg4UFctaDl3X1BVc25GU21LZmVKbEZjdTM4RTE2TTBmdUh2dDlBRG1tM1dJSkcwSk5LbDI4RGxjbzhwWklYTndzSnNTSE5TbDIwVkJjRXdOak9rTUE0dG1iMkpWRWhheG05WEFFS1daYjNFUkVmLUh2SmpyN2RhaXBJRkdhNlN6N3FNaEUxTURTRDI3RjZ0dDN1ZDhUbXpZbUE5c1N6dTAxeUJpT1IxMk9nRFc2Sk5pTGpldXlQNVowajNXNkdTQkV6T09nREVJN0RtamIwVDJScDZ4dEY0dkYyYUNtWHM5Sl8taGFjODlOLWQwVDg?oc=5",
-      "date": "Sun, 29 Nov 2026 20:12:32 GMT"
+      "titre": "Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 30 Nov 2026 08:36:05 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Ce qui a conduit à l’exhumation du corps de Robert Boulin, 47 ans après sa mort - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWjJwcmtMc0F4SzlGaVdyNkJ0N2k5UjNTdGRIMWsxUlhNdmRoLTBTMjhZZjJmbERjb19yVW4yU2ZZa1pjRWdCZzRhelNhZ1lESDg5MDg5X3plV0xOaWJneGZXRkJNTUVGSUZYLXNPcDIxdXFoZno2TG9ZeFpPemJSTlNqUVIwak1vaXE4VjdJX0JrakJER19pclFUR0kxeHRhSkpWSzNrT1cyNnpydkh1eUJxVlpJeGpOUy1ZOWd1S3RZcDNpQlMtZjNWU2ZGLVFP?oc=5",
-      "date": "Sun, 29 Nov 2026 14:35:36 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027. \"Bruno Retailleau, ça n'imprime pas auprès des Français\" : Éric Pauget explique pourquoi il rejoint David Lisnard, avec sept autres députés LR - France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQOFpWSWFIankwcXQxdHJiTFM1dnZVWlVDeW4tNS1LUTVSd3pwTFNRVVlBVTdjNzFKOTlwbjJqOUxla3JCZTV5aG91czFBS0RmYzVHN0dOZGlXbFQyX2hXVUppNE5VSm8tT25VTnJpSlJ0cWNkaW52eTVWaUZraXlJajZ4RHVEY1IzV0tmd1pBa1Q2cWhHVGVYSDBPTFJWU2RXMndDNXJKSVdKbFI2QUtKclU3WDd2c19RdUphVFV1MHdkWk8tb08tdDRrZ0ZNbDVHVTktdGl2SjJ1TzlUd1FrU1MxZ3hERmRYaU1ndHZkOWhtZnZtSE94UGlLNWlMOHZoYjlWbV9KVnhxTkZ3bzZ2d0tZS0haSjB1UTRFUTBVLVZIaGZzcklCNFZTelppd1BRRDZXaExGUVdRRFdzN3U0ajRrM1o2VFRxdXh1WGRJdHRoMDNfTU9xcHF4UGdaM1daQ012eU5nVnQ0QS1BSHpraA?oc=5",
-      "date": "Sun, 29 Nov 2026 11:34:41 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Jeu du goût », viols sur des fillettes endormies, 36 victimes recensées… L’ex-instituteur de Bordeaux devant la cour criminelle - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPaDVpN1Brb0JxMWRhbnlEbkJZZWdHaEhpN2EyTUJkY3czRUdjcmg2ZVNTNFdfX1o2cEd2b2ZDTTB2dl8zT0Y0Vl9lOWhjLWlmWkNEVWtTZWQ2Ulk0ZUkzMEw5Zm9vTk0xZDl0eWlMMmplUnRVbWNBNk1sSWhBRnEyYnlRclduRFVGWG0wdDFNQnBNVG5TZHFVUFdRajdXTjd1UHNVY3NmUjdNUzNJRXRYVmhGRVdzbGNZal9JS2dPbFlNQ1dlbjZZbDljbGEzS29MVDMtaFBrRHJTdHBnX2hBR2RTczRNTjRxSUgyMzVYRnlhVlBwY0pxZWFzVGNqTUZNQkZHbVlTbUxYREk1enA5LXpYaFMxdWJlcXlyYWNEREJnc1BNc2xRUk93?oc=5",
-      "date": "Sun, 29 Nov 2026 13:55:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : Teddy Riner entend aller «au bout» de sa candidature à la présidentielle - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMXNWUEJYa1dlZjFXQTdKbzdNeVRwQ25rVy1EaDlGak1lYTZzb2dsN25jalJRdVdydlhCQ3V5TTdwWS1YR2JxZkVTTG5EcXBCSDZHQmkyR19MaDVlMWt2XzVPcWx5LUdsZVdjTlpGcXJiRnF2bjhDcXlMZFltUEFoTXV2VlE5Y1VGYmhZMTNCQm9tcUVVRkZoX2ItdS16dWl6MjdtMExETC1rcmRsU1ZnZVJpWHRVbHdVTXFrSXB3aEVpM080NHIxaVFfUU5GbFEydzdKeU5wLW9WemFzbnBKUUhOcw?oc=5",
-      "date": "Mon, 30 Nov 2026 06:10:43 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Rima Hassan jugée pour apologie du terrorisme : l'eurodéputée LFI fixée sur son sort ce lundi - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU09ZTHRQcFQxMzFGd05VRDVwdnpMMG9DZHlEVktISWdraUt1SXRDaXJMUDBLS0RWVzVWS0JBcmhEZ29oTm9HUXFiWGEtUlpwVkJuZEdOWFdocWk4QldGR3RlZy00VjUwNnVLbTcxSXZFWDJSejF1eEg0d2liQXZ4cktjZ3gya01ud0txZWxhNm9lQ3FzeTQwRnhYTW5SeDlBSExJQXR1ZS03emQzUlFPSk92bVhpMmc1?oc=5",
-      "date": "Mon, 30 Nov 2026 05:34:31 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Clara, 33 ans, fromagère, 1 500 euros net par mois : « Doublement qualifiée, faisant un travail physique, j’aimerais être payée à ma juste valeur » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZmxWWW1uOG9SdlZGME9mVkZNclVPRXlMeWlUUHhTb1JrSG83MHBNRWdBQW9YRGFkeFhueDF1bnpfVlJYeUQzdlhIMUgxZTdYU2dFLUdTZUR0a3VYOEw5ZmRRclZNekVFQUd4UWVvRUViYlc4RHAxRXhSYjVfMDBQQmdaTHktNGtHbGZvclhkcnhWcncwVGxUS252Nl95OHFwZlhfQWJJNXBjZG9BUVRpeXQ1UTlfNEFNS0dKTWE0QUxVT3ZseG9pdV81TFpnWENSU01KWlI2SjlrdjRhaFpFMk1WM2EwSW45ekdtcENhQmlUb0UxWHkzTDRxOG1oLVJoNV9TeENibTRDV19rY1JldlZuX1ZkVUtYMFlJWTdiV3dtZHF2QTdodkFjLTV4X2s?oc=5",
-      "date": "Mon, 30 Nov 2026 05:00:26 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Grève du 1er décembre : la RATP et la SNCF dévoilent leurs prévisions de trafic à Paris et en Île-de-France - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3VzUkFhTUpQN0Y4NmRiMFBra2tCN3BnY3JKZngxOTFGTjNLdGNmR21kdmpiSG1iTHVjSmxmWER0bFoyMEVtd1Fyc0VyVmtCYzlpamdCdXBfb0RQV0dWTnFLWWp6NnVaYlRxdjBvS0stM1JMcXBMSHVmVzFqMmZ0Y1FiSy1hVTlfaDIxd2w4cWNIaHhTZElLRDctVWNTSXJHeFVKa0tIYmNLaUZjVU1kY1JLS2VYclFQaDJSdkV5ekRzSC1SOWtOVld6aHJfaGFPVWFLckVDVDFhQ28?oc=5",
-      "date": "Sun, 29 Nov 2026 14:51:51 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales et administratives consultées et exfiltrées",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 30 Nov 2026 09:28:21 +0100"
     }
   ]
 }
