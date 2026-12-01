@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-01T11:13:09.010184+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-01T11:36:29.736317+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Condamnation de Nicolas Sarkozy : la justice passe - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0FtbzlZdEg3X09OcHlVekhsZzJZMUtXeFdGOHFkRlFZSWMzVGdWRGxUa1A2T0tZdERLdEdVWkYzS24tX1d6SzlHZUV1V0IyN2g1OG55elJKMjBfUXFBM2FBc2d3RTc5emNTUXozV0tPVTg3YzhmMUdVZWp5czR1RXREZm9rcWpHaW95SU52OGs5MWVMOGxBQml5ZkdTdW5sMGVvbVAwaDlPUUZqbGJEMmZDZUE?oc=5",
-      "date": "Tue, 01 Dec 2026 10:30:02 GMT"
+      "titre": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée ont été attaqués par des colons israéliens",
+      "lien": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 01 Dec 2026 12:28:04 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT - Présidentielle 2027 : «Je ne suis pas candidat», annonce Bruno Le Maire qui voit «une dynamique autour de Lisnard» - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdDBVeWY1ZER0RTRHU1k3eUVSdWhUYklpdktTakxVbHppWUZBLVZ1bFROUzZKWmdabmR1a2NRbzNSRjNHNmd4c2tTX0ZZS1Z2a2hDX1RZT2lvVi1sN0E2ZXdKXzN0d2lHWjMtNklWMjFtZDJjblF3LW9QTXR3dHNNQWkyVzF1Vk1vbjVJN19SOTlMcmFicktfV2NlQnk1Yzlvb0pLQ1daZFZJdGlBS0dITmY1Y1FUTjRvRV9nX1VGOHhtSWptR2txMHFrRWRqQUl3eV90c21ib3RJUVJmRnh5SVVybVlTVDRyWTR2djEyd3hHN3R3ZTBpZDFUVUxXT0lWczdvamF3azNZdEl1Y0FUa2xDenR5LTI1U29HUg?oc=5",
-      "date": "Tue, 01 Dec 2026 05:54:32 GMT"
+      "titre": "Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 01 Dec 2026 10:44:38 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Un homme de 80 ans qui avait tué sa femme gravement malade, à sa demande, est acquitté une nouvelle fois - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTl9aaDhCNTFJRDZ4ZnllU0x0V1hnX21YN0FDY3p5ZnVYZEJGTTBoTXVyZURqVVVlbWxwM3pYYWdGQ3dtb3lQa2hXdWZkY1VxMnRRclVJRjE5cXdiTE9YLVpqU2JvTkhSMnpyQTFtWDJxeVRFZDRlZG8wOWl4MHdTNDFFSDN4SjR2eEcyRE1lOUNuclhpeHpSUllYTmJXWFN6N2lRb2FtVHpZUThSZjBhX3JWZkFfVkdaY1Bxalh4UlVjTGdYZDN2MGxCVmhHSDU2cVhQcnFoMWM2eXVvQkphZmw2Zw?oc=5",
-      "date": "Tue, 01 Dec 2026 07:57:20 GMT"
+      "titre": "Mobilisation du 1er décembre : 2,56% des enseignants en grève, selon le ministère de l'Education nationale",
+      "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 01 Dec 2026 12:18:54 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : le RN accuse David Lisnard « de propos misogynes et orduriers » après des anciens tweets visant Marine Le Pen - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTTduVEQzX2lHcGVrZERIYVB5TEhOQ3NBck13T2pkMmhYLWk5VVo3LWNIUG1pendQT2xVcTNPUjRtb2lkT0hPLWRXWWFWRE5XX2hlX25WY1BscThUZ09SVGJ3Z1RUQVJjOXFsaUczdUxPck93YXhRdGVKNThrYU4tV291T0Z4TU05dXIxNlp6TDVNbnRUWnF2c3c1amo3MkFwZjdjTHNuYUQyRFhsSFpLTndYaHcyRjVaRVNJYkowR2xTTXpXb0pSYjg2X3lEcWxFOWhWbFJ5QmJuYnJvSHFjcUNuVGE3Xzk0UVlYUjFkdFBBYnVGdlNoWk51eXl2Y2pUWUJCcFhuRXN4MlJ2N0c0aVN5S09pME1mNV9lTExRazlRWEd5b25CTWp0WkIzTXBJdk9CT3JUMVZsNGRWUno0?oc=5",
-      "date": "Mon, 30 Nov 2026 16:30:13 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "REPLAY. Disparition de Marion Wagon : \"On est là pour plusieurs jours\", prévient le capitaine en charge de l'opération... Suivez l'évolution des recherches - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbENTSmp0Rk5wdVMtbG9KZ19GSUFXWW9Rc3NUUmFuaFptWUtPYkF0MUpydEFRTzZqdXVnTU80SXFlWlBXYmlZcjFVb0Zhckw0NmhvVllrMUV2QmQ4MnV4RkYxMGNTbHZJTUc5eXMxRkVWYktwM3ZLYXAxWDI2dFJEeFVLOXZ1ZnpJclFRUXlPV21OSzhNMnlFOTNnUXJrWnA5cm4yY29GdjJfV2l2U3hiRnhsaC1kaENtZk1CUUZJTGxxaHYyWEFGUHRpMzUxam5SZl9fckRuQ3MzVWFPTkVUWmlGWVFMWUo5VGtHdXlzWVVLRk9rUFRTRjhFQUhzcF9vVXZ0dkJ0NjRZQm52TlgwSnhEXzdqbDNHUHdjeV9zQlROLThl?oc=5",
-      "date": "Mon, 30 Nov 2026 21:30:17 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Qu’a concédé LFI pour obtenir le soutien des Écologistes à Mélenchon ? - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVzNUbWZWdUVDdnZ5UnpSTF81aWZuMmVmN05YZ00wZTQ2WlFmbmg1Wk13bzE0Q0k2ZmF6LVRIZWVnSTN2bFhrVndpR3UyNnp3NGJMMWtPRG5MS3FKOVVMZEZkdEdyLTRoWEVRd0VSbG5WOFJWcVV3M1hSb2ROcmFxTGNVTVVOR0ZzaFFTM1ktdWZFNElGRm8yX1dYalpXWUdkVmpUeHRCSGEwa25rNTNURDUyVU1wYVZydUx4eXhaMWxxT1VVMjZCTmRNalRsMFpGQnA3NUJRai1VQQ?oc=5",
-      "date": "Tue, 01 Dec 2026 02:48:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaHJNWWRFWUptTHRhaHdiWTU0ZUZtX0tWRWVHcFF3LU0yUlAyMWxaNTRMOHY5RXNIc0h6dTlHR1dBTHU3WkF3VThEb1d0WGlPYVd3aW45bFJpWTgwWDdlTkdxZm43a0RvVWpaaW5JamRoNFFiTXltWk9pYW9JZUlqQVpDRzNRRU00NHNGRW5sNUEwTGJtSERCSHdVU2haN0FFT1V4dXYtQktmMW1qclVTek9pRDk3N1d1bjRkS1FFNVhxT1JKOWJ5S2wyamZlYVlIYWs0dVNFMV9yVndTWlRmd2l5b0p2TVRtNDVaT3NlWjFhTU9Ta2dVTi1JYnNmcWxHb2JpVEsyVERsZVpDb3VycGFCLXBZZw?oc=5",
-      "date": "Tue, 01 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "À Vannes, le banquet du Canon Français s’annonce sous haute tension alors que les opposants se mobilisent pour l’empêcher - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeU9wRGd4amVhNVNkeG52RjhTV0lXWS0yV0JUei1zTXJYcDJuaFdBcmd3bDl6VnlEVV9VMzNOMUVDRlotN0dEWGcwUExBTWhhcEZEOWgtWWN4WnQtU1FmU2JYQzN0MUk5Ylh2Wjhtdndxb3p1aEQ1QUdnV3U0QXl0akVPek50TjBscW1qdS1QX1FGeUF3Vnh0cUlyZzJRWXJtUFVHb2ZacWpNdlFYdFktMEFPaG9FVkZoc2EycWlPQjhFXzI4Y0JYajlMNmU1NHV3NDFoQ2paS1lSVUpUX0loallqOUwtQTluZWNEemYwRkNjckJzRGRETXgtNEg0Y09TbjdnSThrc2d1UUdHcWxINmVqU1k5OTNrekhUb1N3a2pnVWVfZnBiNUR6WHlNdw?oc=5",
-      "date": "Mon, 30 Nov 2026 20:26:24 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Rima Hassan condamnée pour apologie du terrorisme: son avocat dénonce \"un véritable acharnement judiciaire\" - Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUJZbDc5Zjd3eExrMHRSQ21oSVNzWU5mMU40YlNENzFOcndGZWM5OGcxbFJDWjN4UzAzeWpWRDBUbnpGVUFJaEs1OW1oQVVjS3FkQWxjNE53ZWVvWHR6VHJWTWdiSWVhN0k5OWhIcWRXT2lBRWJuTTNheTBmcTktUFBZeVpUblZSNmZZWlEtSUY?oc=5",
-      "date": "Mon, 30 Nov 2026 17:18:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir en Espagne - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaGJNakEyc1ZVZDNMQWRjRHRJYTJ5YkpkTjMzLWpxRl8tU1Y4X1NwdVBoSTc0R01XeFhtZF8zek1xV09OcTdhNmdvZkh6N1FGLUsyWlN1VFY4eVNHdm16X2NqLWpTN3ZVMkJxT0FDbEhTNVBoa2stZWxXR1Z1Zl9SQ1J3NlRUR3hpNHJNdlA5OUtielhQc2cyV2poNGUxNmM4SkkzeTgwSGt4RC1UaGRDc0tLa2ZzS3Z0UTJrejBlajUtdmI5VlZ0MnJjTWZmdjZPbVBhOUE4bTRsNUlfQkU4YkhfWDhNUlVpZThZVkplV0VieFVQaWc?oc=5",
-      "date": "Tue, 01 Dec 2026 05:22:41 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-cour-europeenne-des-droits-de-l-homme-condamne-la-russie-pour-la-disparition-d-enfants-ukrainiens-apres-l-annexion-de-la-crimee_8308671.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 01 Dec 2026 11:24:57 +0100"
     }
   ]
 }
