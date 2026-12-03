@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-03T11:33:45.253374+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-03T11:58:48.842988+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQalFlMFprTVNoQ29vLXF6TVpIbmZfUEt1Q2ktc1JLZlhiejlYWVBjVmFJRklJaGFlN1lVM2Q5QWowR0VrTmQxMDNDZG1PUjgxNVhCMUs3UVhOYlEtSFVGT0xjTl9ZX2x2QUFxY19Ibjk2dURlRW1TdXotODBmWmc3TkU5ajBzVU02bnpBSWVGc2F6YjA3UHRneFpocnRYck12UURjZ1dIdU5UYTZTa19YYUhDa3htWnc3RklsNEljNU5sb1ZLNFp1SjVsM1M0VXR6anE0dzM5bm9LZnV2TkdrQVlVT0ctU2RUb29VSVNOSmZ2Vjhyd3U2bWRESXoteDZ1ZllObzhodWxGMEZRRGJhWm81YVZnYnpqVkQ3WHlVeTlvdjVURGxiWWZZY2hqY1dlSHB3VW5ydzNIQTl2S0pqamtR?oc=5",
-      "date": "Thu, 03 Dec 2026 07:23:47 GMT"
+      "titre": "Présidentielle 2027 : Marine Le Pen affirme qu'elle dénoncera la reconnaissance d'un Etat de Palestine si elle est élue",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 03 Dec 2026 12:06:54 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "DIRECT. Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue présidente - BFM",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNaU94a1JWODJMdm1PYS0yalU4cXJLX0NkRmxtMDN1cndPVk1BekdZdzdyX2s1ZGpMLW5Fa1hlZFB1VVdGdWZKb1JUUWRxQ2huV0lETWdzNjZoYmc5NHIzNFFyajJVNl9JaFQ1QW4zQ2dTX3JLMmJVcG1oa2s2T2dVV3ZwS2tKbW5UbU9La3VnSUtma2RYTVRzcUgtb04xOVZ5TTFQSU01aEJUODF4R3lTeUwzTVVPampHOWpmZ3pPcUhMYkVBMl9FS2xtTHdlakRkRHByOGdWWGlfcGtRdXRVejF2RU9lSmc1dmk2UW42OFl6SG82UUNvTlItRHExU0d2X2I1U0F5QTJ4TXB2dzlSM255a0VLLTZuVHk1Ylhxa0J1QXR5U0tFMXpocVhLMmJJQlRRUmhYTVoyLW5oV0JaaXR0ajRKaW8?oc=5",
-      "date": "Thu, 03 Dec 2026 10:31:59 GMT"
+      "titre": "Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle",
+      "lien": "https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 03 Dec 2026 12:35:41 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "En marge de l’affaire Marion Wagon, une autre enquête relancée - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUV1Q2xzT0xqejJ1Yk9lYWJlb2VzRDFWVWFkbm1yNFJvT0wxbnhSbHFYakZfVUhoVG93UFVaeXRUUzRxSzBBSjdhMjdYVHJPSnVuZGFhb19WdlVWRmhUMGpRNi1SWG95NlhuVjNVNUcycXd5Q0Nzdmt4cE1CMUJzS2NGc3pMMjJsVW1jZVBSVnJsZXh0QV9wSXZqZF9CUkVjRDB0ZTdBbk5wZUt6cGFr?oc=5",
-      "date": "Thu, 03 Dec 2026 00:30:00 GMT"
+      "titre": "Le Kremlin met en garde la Pologne contre l'interception de missiles russes au-dessus de l'Ukraine",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 03 Dec 2026 12:54:47 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Du procureur Christian de Rocquigny à l’avocat de Marine Le Pen, enquête sur le mystérieux cercle Clovis - Libération",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPb1E3YU51UVExQlFEWHk0OFlWTHV2c0x4OU1UMEVSOUxMak1CRGt6ZVNuWWVPOV8wRGROVk1aX3p3WFVPSm5EWEYzZmFQdkJ0ajF5NmNLZjdvbm5iT0dXUnFDZF9kWmQ5WTM0c1BJZU96N1psQmhidXA1dl9RS0lZS2EyTktFVHlzYllOX1ZoNEg5YU5Vc1lESVVjSjViRUNETkNMMWZ3cXNTSWQwcHZZOVd1TXVBeFBxcnE1bjYwbUt2bWFQZ09ZdEthQWROX28xcFpSbDg4cTBlaU5NclhUSGRHSXEtbjVJQTdvMDhJcjhpNjFEQkpnbUQ2VUVwQXo4dFdlaG9YS1NtZUNzVG8wVnlTUTRsVkU?oc=5",
-      "date": "Thu, 03 Dec 2026 08:04:57 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Avec Lisnard, « il se passe quelque chose », mais quoi ? - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekRkUFF4Slg5SWRrYzE2Z3ZrcjZmOXBYbFFHdFNGMjVZamlqcTY1SGw2YkMyd1V5bkxtcWNPdW9zWk5BY0MwZmVTUTFVMW1fTEtxZmxYc2s2UUVrMDFQb2J6MmgteHZmR3NGWktGajgtRXZHSlNuT2lIUkFKT1FzZ2ZWUVVTejZmS29KdkNZREZMa1J5SnF1M1FKNk1RRWtobk5oMkNreDZILURyR0E?oc=5",
-      "date": "Thu, 03 Dec 2026 07:05:09 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : Karim Bouamrane, le maire de Saint-Ouen, se retire et annonce son soutien à Raphaël Glucksmann - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNejlST1BQY3hTbVBHTWh5OTgtYVNoZldoTjdyZ3BaVTkwc09VcDBweDNUZ3N0Q3M2a3lIZ28wTklCN1lXNEc5cnJNeVVsRkZZTlFSVFdxazJUWWtTLWFrYUlnU3lWcW9EM2wteDJlRGlLVjlpWTZ3NUNkdnExUEFUTEZUZll0ZXpHN0ZXVVU1Z005eEZqYmRMTjlQVXZCTi1wMTRNWG5jLVlOc2s3WEdiNkhRNk14OEZCZlR4TUlDbWlwYmVHTk9Ca1dNTFpxOURVUlZfVVZrWmFlal9QWEFwcVNiR3VGWjk1MnlzNk12TzNVQnpYNEFtMko2OXJXVEN5R08zMUdtanNQYzRleHBWZlVndnVvRnc1aTVadjNYTURRUkpDQU1TV1ppWFU?oc=5",
-      "date": "Thu, 03 Dec 2026 08:25:01 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "PMA : pour éviter des fausses couches, les députés autorisent des tests sur les embryons - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVpaMUs5YlhnSEVtdjlnbjh3Wm9hcDl5Mk5iM1pRWkFSdTM0UmxPUHYzV3dTd2NycC1UQWpobjVNYjZJZ3h6Q2VVN1hoQXZheGtLM21oNGJmRTB0Z29oVGJrYWtuOEpoWDVWNXZwbzExWlRReHZ6TXpvb2RCYk94MFVhUjh2Y3ZfM2RQSzc1aXJXbVZXZUpCXzBEYnZSdjEtcHFzcUhDZzVTbGY2UjRDbjVUWHNEaXpwaGZiUk1KazNiVFc0NEVieUUyeF92SHhR?oc=5",
-      "date": "Wed, 02 Dec 2026 23:07:25 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Banquets du Canon français : avant un rendez-vous controversé, samedi à Vannes, le co-fondateur prévient qu’il « ne renoncera jamais » - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOUUlEeHhKb3ZDYkRScnB3MEhEUXJLeGF0aDZlUTNCX3BncngtTUhHUEJjbHRXOXNDamVvZGotaGxEbk9XT2RYN05XMDMtRmEyZXAwVjloRG11ZzhyMTRUejQtcHZvel9sYWF0eTlidVBQU3l1clFUeVByOHJNT2tyYmZtVWxET2JZVEJtTDl3dFBuZWxsWFFYTXVjSWFpUUFZV2U0dkxaUHFjSTM4MV9HVklfckRwTk9nS3ZoMndpei1qOEZEaVdvamNDdVVBY3Z0dlFOUG5KNUZXay13dFo0WnBmYVBxVUpCMVJ1VllHSmJuV1RrZjY3bkNybThFZGZpYm9MOXpSV2pNTUxiUTdmeVRvTkpSRmVLS0lYMGl5REg0RU51Yk0w?oc=5",
-      "date": "Thu, 03 Dec 2026 09:09:14 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle : après un dîner infructueux entre les candidats de la droite et du centre, Larcher réunit les ténors LR pour sortir de l’impasse - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQjJFQVR5MUdNS0J5TE02eHAtS1N5TEd0bDhXQjkxMTljMnJqUnE4SWRfR1dKVkh0VndGaEJ0cmtNeXRkc3RZYWVnNnJCMTFwX2I5RGc3TkZLcmpHaFlOVnVMR1ZEUEMzNWF1T083X1l5dGkxU2hMQmZ3VnpmOW5QQkhBcllYTHo4ZTRwZ0hQNTJEb3NVVXJSMFZPSXJZY2ZiZnBoWENxSXhoVVp2LW9qR25nU3dndTNNWTB3N3VqdUl5WlBnR19lNVNBWkdGUUhJS1ZmOVBTdlNyc1c1SWZYVm5sUnFuS0Vyb29PMExmcmNUNnVVZnp6aHdYUE5kNmxOUDF4djViV3djTkVrNXZEMmZmOTd5X1ZkU3RFdElDb3c5TE5LSnlF?oc=5",
-      "date": "Thu, 03 Dec 2026 09:38:40 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "A Marseille, le préfet Witkowski annonce la création d’une BRAV-M - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcFFjMXFTcHVIVEdrMFJOeFR1akZwc0ZKN2tKM21RY1IzVGdYVVFIUUMxcmxMbEVmTkJxOUp0YkFZT2FaZGdRa0xRb2Juai1ZVDZjYXJXSms1cmV3dU1zTGlGT1hxa0NfbGc5X21HZVd4UGhwQXAxRDJnYmt3RWJTdEZtb3poLVpIaG45YUVabHlWbHUyTWp2NTBNbmd1REE1aWtyLWR1UmhNSWNxeGNnMDkzQ0ZJdzM4V1kwVWppa01FV0xsbC13clotQ0g?oc=5",
-      "date": "Thu, 03 Dec 2026 07:25:01 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
+      "lien": "https://www.franceinfo.fr/economie/impots/document-francetv-comment-certains-des-plus-hauts-patrimoines-de-france-ont-echappe-a-l-impot-sur-le-revenu-il-y-a-dix-ans_8311263.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 03 Dec 2026 12:14:18 +0100"
     }
   ]
 }
