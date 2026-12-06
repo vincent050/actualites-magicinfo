@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-06T11:57:47.879323+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-06T19:27:08.493394+00:00",
+  "items": [
     {
-      "titre": "Présidentielle 2027 : François Bayrou assure que la candidature de David Lisnard \"conduirait la France sur des chemins de désordre\"",
-      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 06 Dec 2026 12:28:40 +0100"
+      "source": "Google Actualites",
+      "title": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : « Si la France tombe en 2027, alors toute l’Europe tombera » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQdjE0Z0xPNEJzUXd4MzFJQndXZzE5STdDZlo2V2VqWWlXQURjcFU3SVVsMlpCeTZFbkItblVSZms0eGk2TXZ0bkp2UFBIWVRKaE1rWjhXOHQtbjFHa2hXV1d2X0RDd0pSWUdCODVSd0ZEckVGWmE0MG9LQU43Tlp5ZXF5UjVHYTZoa1VITnptajBVZVFGTHQ4eU1JWGdyOXNabEtPbWxYS1g1azdTamxWdUloUVh1eEZuUDFPR1pkZllEekFTN2Z0bFR2LUhkYS03bk5KMW9FT1UxSVJ0Vmw1dHloOEVRcl9uM29pbWYtbkpqbzZRa1V3WjY5YnhmY1N0SjEtbGM4blpQTk11NlpBU3V1SW9mdklDOV9OM3g5ZnlBb3ZldzFVSEdJWkRnbzlnN0owNVZzUGJsbndCR2tSMVZ2cjR3Tmhfc1VWRzNtbjJlTV9YbmZFNXczWkZSc2NLci0wY0E3ckJrTmFLbUE?oc=5",
+      "date": "Sun, 06 Dec 2026 17:40:47 GMT"
     },
     {
-      "titre": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 06 Dec 2026 11:45:31 +0100"
+      "source": "Google Actualites",
+      "title": "Présidentielle: un nouveau sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour et à égalité avec Marine Le Pen au second - BFM",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOV2RrSzhINTNDbmZNUzU2dkxfUmg2SV9KUXliNW1VWFJ0RERRcU1ESnNXTXJ1V3JMM0RCQ1JTeEVJdFZQQXA2TmlraW1RR2E2T1RST2dFUkM5d1RFRDdqbGtNM21mQW5NNTFWbTY2aTVBR3FSdnhpcW9FbHRFOERybjF5MnFfakp3Y3FkVTgzNm1WdUctc1plRUx1czJsRks0TGd1aWJjSHptVTBTbE5YYVFPLUJQOEZFN05fWE90dk1Vb2tqaDBaSWQ4VURGLXFQLVRua0Vhb1Y3T1c5UTVzbTk0cEhwRWlaVTAzdmJrNmhqXzRfTm9uR0V1NVoxWXFEaWNfaU5QM09tX0RuZUdsYm5QckJHWElCWXlScG01U3Z5NDFMdkwyZEhrUHpjUVZjOW56Y3ZqUGF3RmhXeVZfUUNxaGVaSk90X0c2MlRjMA?oc=5",
+      "date": "Sun, 06 Dec 2026 13:57:16 GMT"
     },
     {
-      "titre": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
-      "lien": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 06 Dec 2026 12:27:42 +0100"
+      "source": "Google Actualites",
+      "title": "Mort de Quentin Deranque, le gouvernement appelle Arnault à démissionner - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGtTZnV5WWx3TlhockFhOWNjbXVoZlFvMFduOThrdnJFWjBZVmRJNnpFZDJGRnhiZmtJMGZGbUQyZzRyZFNJdWJzQVBreHl1RmRtNnBRRzdkNEZmX05wc2d4UUpzMnhOTWJEUl9PRTZjLXpGb2gyUXEzRTQtYUpSUXUxM2lQckw0dGZJYUhEMWxmRzlYQWZCZXUyMGdvWS1yZnZvYmNPWlhhSmJGRDdFa0lvTWVSU1dNVkt3cy1XOTdSbjV2MUtIdzhHcjU0OGhoS3ZtY20zV3lJb2NLdzBpRQ?oc=5",
+      "date": "Sun, 06 Dec 2026 14:11:00 GMT"
     },
     {
-      "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
-      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 06 Dec 2026 12:39:19 +0100"
+      "source": "Google Actualites",
+      "title": "Présidentielle 2027 : Marine Le Pen à Rome pour un pacte avec Giorgia Meloni et pour un axe des droites européennes Paris, Rome, Madrid - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeW5NOTZOMGJWaFNCY19XcnRLdGI3cmdCaE1iM3FTQ2czdE90TTk1amdtTmVOYXhWS3dGNkZUVVZNOVZqSVJ0MTBCSGc4OUYxVktVWGNKX3U3UlNLWjRXaVpDdFktUjJXQlMxclFpWHdIVkU5YlNTaWVYenZ0M1lENGZjc3Bzdk16ZDdYY1RUbXY5d0FQUWl1bzQ1VHBLZ3pIcnN4ZngxdkpCY3dVbXJFREc3SzR3WHAwWlVFbmFUUmphQVZaOFV1ZFl4dm5XcDdUZ0pGellOSFVaWFpTejZSTllmWUV5VDl4d3F2RG8tVHBKbHR5b1M4ZklxOU8tNm1LemNUMnlUVXFGWXZ0ZlJmMHlZSFlrUC1Zb3hzV2V4LWJfN2o3VGJPRzVXNFdOcWRSNm9hYWtiNlhINWlJNEhaajBoSQ?oc=5",
+      "date": "Sun, 06 Dec 2026 06:45:03 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Un coup de froid attendu sur la France en ce début de semaine, des températures sous les normales de saison - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSlZEeGlNSmo4aGdSelBJTlVTdHVXSEI1a0JFTXZ6bGluS3RDZGZYS1VVUGtPb2xiaTZUMy1RSUxZdkw3Mm9IUEFjSlhxMFZYUWlCX3JKT09TX1prZUFlR2ZrWWcxRjNkN2FVWmV4Q1dqdVk0V2habHFVVnV6bFdTTkR3bVk3czQwTUZTdFdTTkQxX0M5dl9JQ1c5M2Jrd0RDQXZqMDViQmNmZTJobEVfTVVtQ29wZGpYZkpkNkRlR0xWaGpHUnhrUFp3Zkx3NEc0dUhPQ2tjd1g0c19PV3c?oc=5",
+      "date": "Sun, 06 Dec 2026 10:33:18 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "En direct : un drone des Houthis frappe la tour emblématique Al-Faisaliah de Riyad - France 24",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVRBVm9JQlQyQXhWdWRlMFg3MFZqNVowWWs0a2hvakxtcGZYVk1WTzRqYWN4c2V5cU04ZjJVakg2cHdEYWZHcWx1WVN3bkEtTzFZMWJxNS0xaHdvVXVGUUZjQ1ZCN3U5aksycURTUV95OUtiVmsycFpKZmtVZnMwUDROYTNWdUVzWjMtbXhLUU9mQXpDRDN3WFpHbWMyOU15Ul9uTXFZUi1CUFVZZzM3em4zUlc5bjJQMU1hdmZPc3hUZHNsaGlDRA?oc=5",
+      "date": "Sun, 06 Dec 2026 06:14:58 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "À Paris, cette avenue qui porte le nom d’un colonisateur de l’Algérie va être rebaptisée en hommage à Malik Oussekine - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUi1sS0Nkdmd3ZVhtZktkbHVQa1NTT3dTQWpUNGFpS0VmSXJLbGtaUUhQTzUyeEtkWWNTUWtsZ0lnV3dlbWlvbTVZTUw1TkZGQlE0RTltMkVtUUdiWjI2VTJqSTdpVi1BRkk0X2VkY2JQX0lqeFlZQWI2c2ZtdGVfZFk3REd6Q1lpR2kyOVh0RXotTVdQNE5DZ1lmZm53aWJOek54SzJvNk54TVVMN19tekZTUFBSU0ViN1ZVZE1Td3ZMNkxZTTRxTXRGdjY0VmE3VGRWTVBsOWJ1SkhoS2NDMWg4aE1LbjF4NlZ1UTd2SzBhak0wU19vT0dnRjdtakMtN0V0MTd3NHlNWHlhdUNwZ2ZpUjd5bklYc2lqLTBwMDFISTZUYndaeS1ORXgzZw?oc=5",
+      "date": "Sun, 06 Dec 2026 10:56:35 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Visite éclair d’Éric Zemmour : la CGT dénonce l’interpellation d’un de ses membres, remis en liberté ce dimanche - Courrier picard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVNSRjZTWE5JdU1nQU92ODNwYS1XcGhUUEpyMlNwRzhCQTNQMmVac1R1cVpaQTcyUnNRNnZpcE9aVTF2SU1CSUhHU0psQm13RmJCZVdZWkdqbjVhdldtblE4MUEtUGhPcW5CREhKdlluQ1JWRy1EcXJzTzZMSEhwaHMxWmdpdjkyRHVHNkVrVmd1R0VtZVBwWEt6b0pLUmVmTENmVmptd0QzNERYUFZIbk9EZDd2Q1VfdU5feXlhVTVjeEtmSG1SQkR0RnBybXVIRHc?oc=5",
+      "date": "Sun, 06 Dec 2026 09:09:32 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "L’avocat de l’élue PS agressée près de Paris donne des nouvelles préoccupantes - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzFnb2tMemRscGxlOUdJQ3JTQU1IeHpNWW5DMjF2U1ZaM1BIRDAyM2lMUjlnOGR4WFFpUldUT2E3blpUZGdtcktDb25XTjE4U2VaRTRLcTVzN2lHRTJCanhKQUZjVzh2dEVnd1NIaEg3SmlHZjdGdTJZVGNQYmpzMTdOcW9xMnRxWDRkODc1d1Z5clgxdmcwRHZudHRMZnJfcVYwSUhtQXh4R0xQRERMNFVDcXRVYXFscEgyZ0l2R0ZRaEJKaWIyQ0VvT2k0R0lRaDRxay1uQ3lJREFJZ0NuTTh3?oc=5",
+      "date": "Sun, 06 Dec 2026 16:19:58 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes - Mediapart",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcExrTlBIaTdhQXZXSDFHRFJWd1pTNEYwOEJsajFGaWpqUExMdXM5S3c4MEZtenAwX3g0YklKM3pIWWJCZEozTWFUcVNZOGJVSnNEeXpTT3VsM29FWmVfUV9rOUtXMU0zdmc2aWZXV3lpMjRMT0Ffem1nRWZ5a3VtWXpuYVRxNDdZZ1YxNTA0QnhFZkd6ZEN5cktHRXdaTHZEbVEteUluR1o?oc=5",
+      "date": "Sat, 05 Dec 2026 22:10:11 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
