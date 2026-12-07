@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-07T10:14:50.408780+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-07T11:22:00.438410+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTmhOMDFsVi1ST2kwdnlpRmwwVWtZZVB1Wl9KMXg5WUxZd1NWcElsTGhkeGNJcWtGaVNCM3ZWdGVsZ2stX2txa2QzUGtuUk15WXVoaUJzbzFGT09zeGRWUllra1pnUUFrcEFZUVVydmlzbEJDX2ZHLWRXZFFqanppU1ZZdVRHT3I3ODEwaF9EX3pSS3IxaUd5R3RsUXhnWll5aEh2U19nN0llMS1IeWROZU9YUzhWZkJhbXIyQzJLN21jeEtiRHY2QldYMTRxNzVqWXdqTWlB?oc=5",
-      "date": "Mon, 07 Dec 2026 09:26:22 GMT"
+      "titre": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo",
+      "lien": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 07 Dec 2026 05:55:49 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Notre-Dame de Paris : Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale, voulus par l’Eglise mais critiqués par les défenseurs du patrimoine - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQNF9hUngtTzl6VVJpZTNqZXpIcDg3alBFcUNwQXB2dVZCQ19wUkwzbHR1M2tLNjBZY00wNmhkczZzMHV2YmFxSW5uZW5fMTUzd0JlNTFlLWtWa2l1M1BJRjhxbmRkTnBWeUxTTVA0bldob1RXZnBpejl3d0hJZGJSU2tHUEJ3M1pXTU9rU0NwaVdQQUlsUzYwMUhWTzZEMHp6dnJiSmRwVDNQSHA5eWFsenlOc3g4UUlPOGQtSXZNM3cxWEJVblhPRXpOcDhJSmlKNVlUVnlsUzhxZXNGSFFGa0ZLdEV3V2k4cHY1MVdVd0xWTDMxbHVZbHg5aWRVb2xkQzhWQXJCS1RTbFl5Tkx6bnAxTkpQcmtfd0lHb2ZFaXRCRmhkVTNLbWdoYTNqOFNLZVoxeGdjc3pMd3NjazRjWnVvNVRmVVJER2tRRWZOdThuSjNTVXow?oc=5",
-      "date": "Mon, 07 Dec 2026 09:42:39 GMT"
+      "titre": "Présidentielle 2027 : \"Il ne faut pas qu'il dirige la France\", estime Raphaël Glucksmann au sujet de Jean-Luc Mélenchon",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 07 Dec 2026 11:59:12 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYmNzQ2EzRW9zWERjekhyTWFsRDMzaXI5d1VkLU1DeDFvamdCOWNGNjA4RE93cFpNS000T3czZHhYYmxfTnFlMHZHN09LNXhBTEQ1X2FkbVNXNXR5VEQtOE1pOXpXeXdaQjlNVWdwVGNiUmt0SktzTTJlTXczQVFlb08wWjVkOHhBUXNMdm5SaVB4UEQ5ZVpiblU1U3hHNjdmUWNJV2NKVUZCcENONVkwUU5sSXZKUW1EdksyTTlpelNjUGViV0dqekRjQm9PX0w0UktIeTZ5T3RqVm1EcW1ray1hR01fVjByRzMwdVlSQzlOZzYxaGtPV3F0bl91Wm9yQW9QTC1QUjlOUHA3Z1RMYVhFVFF1Tm9TS0VkaFh6Q3lXX2VHRnh0TzBrUDM?oc=5",
-      "date": "Sun, 06 Dec 2026 22:24:32 GMT"
+      "titre": "Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série",
+      "lien": "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 07 Dec 2026 12:08:27 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Ce que le gouvernement prépare pour répondre à la colère des lycéens et étudiants - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQW5PX3d1WjlCWE9oMFhpNmUwRHEyRjQ1WEtPdnh4UHBER3lLT19ISGlVakNXRTRkb2NQMzZzZ0EyeHVVOXpIR3NMcUVFUURkcWZXOFc4Nkk2SVAxanhQdENqZEVxcUxIMU1RdXRBZjlEVFI3Ym5DQmhIRkZrNkRCVndfMW91MTdfak5oMDk0dzlKU2ZQY0VOdDZoWHBSZG9tVVA4c1gzbmlpMjJlVEVfOERRYmxELW5xMzVfUkd4QnplQmw3alliZDNfWTQySnFPWFY4M3p6NnUzbzhiY3dWMGhwQXV1bE1JUlh1eGtCQS1zdHFWUTJFVkpSU0t0bUN1NzlV?oc=5",
-      "date": "Mon, 07 Dec 2026 05:20:05 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNM1RBUUxTdTRnOTQwVDdmOGp1aExqSFVXWkoxeXp1RGdSemM2aDNJSHBNU1E5T3FlSWIyMVhOOF9RWmhzQ0xUdGlUdDlzQ3gzMlJDSzlCZFRrRDJnc1paeENIQXpFaHVnTTdWRmo5VXIxZUFiS0dKZWtOeHJyWWVkdkFhZnNjOFZkaFZWNGNhZTgyTzJHVVpHeFNZU19IT0RiTTlCSGxQYVdoZnI0cUNhZ3BITWEwOU8zdnBBM2gzWjN6aDhJNlYzZ3JkSXd6bkc4LWFySmxlc3VaRUFJR2F4TVVUM21Tbkp1dDRLTDRmby0zWHR6RDQzZmhKMEZxNGJ5cURpMXg0Zl9IMkVvZkYwTm5hY3kwTEJoQjFFRw?oc=5",
-      "date": "Mon, 07 Dec 2026 04:55:49 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3 - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2tJWEVrWGVDQmFpQktSeXNialdFeWFmRlYtSUttY29PRGhpejQzVXpsRHVhNnNZOTJkaDlPVHVsakctVlItaHVDYzBhYlIwekc3SDh5TzJoeFJGenNwR2IxdWxpR2R4Y1dKT2tKSDlQNy1vaHpLYzBDNVl1TnlrbjFjZm5XSjhvdEd0LTBzYTFqM29iZWtkS1NwWTBhUVU3VWlFWHl1VUIyaUVtdURHR2ZNcGdqam9Td0VQUFNTUGUtTWU1dkNBMmU2RVhDYWN6OTZuYkN1ekpkZm95Wk9v?oc=5",
-      "date": "Mon, 07 Dec 2026 07:20:27 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Deux communes sur trois en retard sur le quota de logements sociaux - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHI3aUlGWVVUWXlXeWQ1blgtZVIyUTRkajh5d0pfTmpCOXoxdkp0YzdHUW9SdzNISWVOLV9yUW0zd01icmUtMGsyNnpqeWJTZFVHYVh0RkpuSzlEdGxlLWF5cWU1eUxZenFodUliZkdxVExLTDN0ZDhrZURrY0FrUGVEaXJiTnV0VkxPd25KM2JXc3llMk8xZXE4T0k?oc=5",
-      "date": "Mon, 07 Dec 2026 07:01:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort de Quentin Deranque : les appels à la démission du député LFI Raphaël Arnault se multiplient - CNews",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc3pMWGFhRVNaV0gtakdoT0d1QTFzOVo3aFhlX0YzZ1QzeXZQLV8yNnJTck9vcEcxbHlYLUNUM3NlY1o3RW80eWhzZWxZUDIxRVR5a0h0bk5iWU84SUpWajY5N2JXa1NMLWhMYmlNQ1NpRUtYVVczamV1a3plWVprZXF5UmpqRHozay1ZUmU5c2dkcGVCWWVfTWVyMTZUempJbUJvSFhEOENVcXROR3NxTzRDVjQ2cE10M2c3MA?oc=5",
-      "date": "Mon, 07 Dec 2026 06:10:40 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Je vais mourir… » : le terrible appel de Morgane, 28 ans, décédée après 1h14 d’attente au téléphone avec le Samu de Grenoble - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQVRBdTZZckRKcHhrY3BPSWFXeGs0WWRxcXFGeW40M2ZsaG1YOHk1VFpxdURGSkFlWXpJSWxUenpFRi1LYWtScGs5U3dkaVp0b0J3Wl9sRXJMaE1WQ2NadUthY2o1WlBfUzhjTXV3OV85M19OYjJOeWdGR0NpaUptcTk0My1BM3daUkNURVU0T2tIankwRnpOT0lwaXYxSDVHaTl4REl2RFBsd3Y2R0RJcXJyaDJ0cWZhcUN4V0dNanRYSGRLRkZveEhCU2U1SXZEdzhHWFBhUWFYZnI3S2o4YTJzZ18wdXM4WGVUN2taYy1pVWczSm4zN3NRaWQ4dUdGc0N5LVNCaC12QkZoMzl5S0pXTzZJcV9SWUlGclEzNXhKX2c?oc=5",
-      "date": "Mon, 07 Dec 2026 07:30:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY2o5R3ZQbHgyVXJZcjY1bEdzNjUzbFhUWWx3U1BBOElUYm9wbGQxRkNOOVZ3eVdrUkZxcm1ZSUhNV3VzcGdpanFJdEo2MmRpUklCcUlsNjdPVW1kbXBWM2E2SUpoSi1wZUo3dDJ6Z0MtcU1yR0ZiYkdUdXdMZHlFR21pWktlTmUxSzkwWm9SaVc0d1ZnellvejFkOFZqanF3dXF3d3ZQVDc1dy1DX3hOOGM1U2tnaC0wcXVCN3VVdmRHRTl4UGFFUjZmdmc1c3c?oc=5",
-      "date": "Mon, 07 Dec 2026 09:01:46 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Emmanuel Macron a inauguré les six vitraux controversés de la cathédrale Notre-Dame",
+      "lien": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 07 Dec 2026 12:11:13 +0100"
     }
   ]
 }
