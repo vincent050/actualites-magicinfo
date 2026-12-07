@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-07T01:25:20.099055+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-07T01:59:26.811266+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Glucksmann a surtout ciblé Mélenchon pour son premier meeting, y compris avec cette nouvelle promesse - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMXZMckhpUVpMcC1XR0JtU1d6MkRHMTVGQjg1MEZNc1NyY2FMaUVycEtqX1lFdGlGeUNQS2Z5RlltanQ5ZXk0dXpSSmVyTTF2bFhOMEpRZEJRSGx2ZVR1dnRUbXZET3dWc2h6Ry1NbFF6QlNaYlNfNGV2c1hPZjgyaG9zd0JMMlZrN29rbkxHYVR5YzJNRFk1ZmpRWEtXSDYyS1ByWFNMVDZuYnpaUXhMRjR5YmxnT096LWxodUJrT1EtVk4wOE5mdnZaaGw1c2toS1hseVg0N25PU29fQmY4?oc=5",
-      "date": "Sun, 06 Dec 2026 17:37:09 GMT"
+      "titre": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "lien": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 06 Dec 2026 19:26:05 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "En Israël, Gadi Eisenkot annonce un gouvernement sans Benyamin Netanyahou - Le Temps",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkliaDBVWU5DYjBYNWJDM0JDemtwTGZSOHJnR0hLOTlfZFp1ZFhHTnhjczlTWlhjVlR4SllRZnJNYllud1dsRXlod1pJSUxSUkVDM2JhLVR2TlJjOHRqVXE5WlBqd3NTOUpfdW50b2pQZDc5YmVaUGgtaXFiMFFKYklfclg5YzlaMWtXQmFnbmZZYkR0clFxSm56MG5pMGdmYkFiN195d1l6bUFOOFdDc0xCTQ?oc=5",
-      "date": "Sun, 06 Dec 2026 19:46:02 GMT"
+      "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 06 Dec 2026 17:39:53 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Marine Le Pen à Rome : une alliance \"pour une nouvelle Europe'' - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMldkN0VHN1RCcVRXaDdmX094N0gxLVRNTlNKQXZvRGpSNDZLUVpzSHNOdndScHZ1TGtvWVh4SUpuSXR1VFdxME1QQ3dZNi16N0t5Zy1neVdHbXZfUEN2anRkNlNlaVBOdEQ5eVA4MEtwV3VqYTJGZ2RicTZCWVpCRjIwNnZCTS1FNFRCcXlCNzRDS0tRckpGNmVVTEU3TVpWQ2hFbHpBb29acXVyNjFXb1YyWmV4bFRVTVlwWlpHYTA0T0E?oc=5",
-      "date": "Sun, 06 Dec 2026 16:47:07 GMT"
+      "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "lien": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 06 Dec 2026 21:11:29 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Sondage présidentielle 2027 : David Lisnard donné à égalité au second tour face à Marine Le Pen, vers un front républicain contre le RN - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdG1CUEVnb0JnYTlnUVhwQk1aandocmlSY3Q5cHc2d0pqT0JvYW5GaG5nby1SQTNadm5GdHNNT05rT2Zyal8tU3NNelNFMUhSZjZ1OWwtcFF2QmZHX0s2MVRaSFVCdmRnTmNFVHNCVk8zQkN4RTVFaHdiSU1Va3BIVkNkVW5wZlh0dE9BUGFBdzNRck8tSGtwdW1kai1uVGtyTVZLSVlsME9tVXZmX1JtemFNOTJKZTRvcXZ5cVVqemEzdkNjOEpicjVfeHdYZ1ZxZzFkV1h3NndMSVp3aUxnbzk1MWNsM2gwbUcwdGxjMGlxd3ROc3IzN1JjT2tNTUFrTFdBVDltRFE4dUh5VmlfT1FPczN1Sm1SRTZWVzV1QUZxbExWMVAxVGNWUHBpYjFzSUhxTWZSa1RRV0QzTGc?oc=5",
-      "date": "Sun, 06 Dec 2026 13:19:23 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort de Quentin Deranque, le gouvernement appelle Arnault à démissionner - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGtTZnV5WWx3TlhockFhOWNjbXVoZlFvMFduOThrdnJFWjBZVmRJNnpFZDJGRnhiZmtJMGZGbUQyZzRyZFNJdWJzQVBreHl1RmRtNnBRRzdkNEZmX05wc2d4UUpzMnhOTWJEUl9PRTZjLXpGb2gyUXEzRTQtYUpSUXUxM2lQckw0dGZJYUhEMWxmRzlYQWZCZXUyMGdvWS1yZnZvYmNPWlhhSmJGRDdFa0lvTWVSU1dNVkt3cy1XOTdSbjV2MUtIdzhHcjU0OGhoS3ZtY20zV3lJb2NLdzBpRQ?oc=5",
-      "date": "Sun, 06 Dec 2026 14:11:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Elle vit un cauchemar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPclZab0JtUUFYdWU2QlBRYmpFb2pqT05QcjdaX3RMSDVKaTFpd3N1X3dWOFFiT3ZLQy1xaXVBMTM1MGFhU2tYWld5Unh4ckFYSWhfRmRRVDZSWTFnbl9EY2JqaGplVVFtVE1YcWRXdzZMM1lVWFJZY2lVZ3Z0Q0djTkYwTzQyMG5oRHQzQ1ljXy1uZFNGRDhTLUY1TmZ3OVZ3OWlHYmtQOWlLTUhXNmhaN3JEWWlKbWM2b1pVT1JKYTFDeWdWVklHQWctam8yU09KclBGQkV6MVdOZmJvSmYxN2tZclZjOFRFNDJhNVI0RjdVZ25wdzBXeld0RmlvOUtPaWtnajNkWUVXZUw5bnRyT2tzcGwxU3l1blNqOQ?oc=5",
-      "date": "Sat, 05 Dec 2026 23:00:58 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Les deux octogénaires «toujours apprêtés» sont morts à 16 jours d’écart : derrière le procès pour assassinat, le destin d’un couple amoureux - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOY0pmLW1qdlZfUUVIb1E1cVM2WWtRbXlVWVVpOUNnR0p5R18wbzJhOTJKeTdxTnAzLWV6RzZCT3ROeGgtYTBQUlAyQlRTNVV3b2E5TTlkVzNUU2p4QWZPRGZnSlI2SDBCSUdzVGxXZU1zUktYSThEejdrM3hVcGFCOFY1VkVtMXFjNGQxOFhCVVdCVi1MYS1kaUNnVEF0b3ZpSDBabXB0Y3RsZkhpVEpXZjE3MzNZdTcxNUNEVkpfZ29HYkNEQWd3bEQta0wxR0lUQ1hLUUxFdktKSjlnLUdtUGNLYWt4WkI0TU9oWGhrcFI4bC1kMThFYWxhdjUwNzBQa3lvY29tZjVEUlFtVjdmOFpwdjhxUW5tQmo0cXQ2UXVqR1MwRXpQSnplZmpXd285UzB6Mk53ZkpfZw?oc=5",
-      "date": "Sun, 06 Dec 2026 17:00:15 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Météo : neige possible en plaine, grisaille, gelées... L'hiver s'installe cette semaine en France et en Occitanie - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSl9aS0t1UzZ4ZURHYjVDb3p3NlYtLUZ1THl5N0ZQV19ablBnYVZEUkhDOTB3SVZ4eVk5MDhBRG5rbmlzbTduaEJWNElhLXY5Si1qZ3lBNEdrUHN6LXpCZVhaY1ZhU1o0SEU3dU9NT3FsNFVnMjJ2S1V4c3V3M29SQnI2cUtWV3cyUzR2OHVhYUVvS2hnWVk4NkxPNDl0N2dfMnBNMVBpcUI5Y1U2THkySkRIc2hxYi1OeG1Cemx5OHVvVkw0dklKMVRyR3dlNkI0anB2SHpVQmhjdEFxUEFyYURHUkJDaGhP?oc=5",
-      "date": "Sun, 06 Dec 2026 15:34:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGFXU2d0YWFjVkUyeElCT3VSYjdmRUo2cnNwem9SSm8weWY4LVpCRk1tZ1FGZ1RDVnVhNG1QYjZVTy1LdWR4TmFNZkh2cURoNEQ0YmtrUGk2WWJ3RTBpczlpYTlpOGZHOEdPQmc5cmk3dHdYeWRLeG9RZ1JKaHcyeGtuUFhaZTdQRVgyQVU5em8ySlRoVl8zRFNsNjBrdjl0TmtRZDU5NlJfbGFFRFZFOGFUT0IwZlVzOTFaaDJtOG9oOUtWV29CdGlMN2ZhOUtvaS1FdkZnOGhHUmhVbHdhdkFveGNKR2RSSlZTZkJ5OE1MY2V2TFp2NEdLVW51RFdUWFFPUkhENktmSk5lSWt2S21vcThjUDl1bnRtRWFsM0NBUQ?oc=5",
-      "date": "Sun, 06 Dec 2026 17:19:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "40 ans de la mort de Malik Oussekine : la ville de Paris veut rebaptiser l'avenue Lamoricière à son nom - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTh3OTkydHVrVHl1UUY0QTB1ckQzd0RONkp1VGI5TmVja2dzV3NZUE5NQlVCZlVKQ1ZIOF9YU0xVNms3bEhBbXQtVVlDSTZkYldkSlVHdzFicnVBb1lLVll6bm1FSXZvT3BET1VYczI0Q0FqdEQzUnlHU3ZtVG9HZEVHRkZlSFhfWUhBcXVqQ0JRNlFCSWRiQ2dWWVNDeGI1N0d4YS11dGMwTmhHZWRSOVBVZGRwRkZ0bklj?oc=5",
-      "date": "Sun, 06 Dec 2026 12:41:45 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+      "lien": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 06 Dec 2026 21:31:53 +0100"
     }
   ]
 }
