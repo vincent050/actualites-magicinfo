@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-08T21:43:55.926048+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-08T22:34:48.864237+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, budget de la Sécurité sociale : Sébastien Lecornu engage, par un 49.3, la responsabilité de son gouvernement sur la première partie du texte ; le PS et LFI déposent une motion de censure - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxObFZqSXhSQ2haSEhXWWhqZWJvZ3B4S2Z0dzYzbWlMZWFDSXYyUi1URmpXbjZrLXk5OGYtcWFsU0pZWnVCcE9hTDJaYk05V2dzcHZVNnB1eWFNeDZaWVQ4bTJjYjZjZFZiYk9jbG5DZG1mc1NrS3E3VW1NVWlhSGZ5a1NnMlZiRlFmcWotZnFXYVFWOWhPaUNFbWpwdFB1U3dybE94d2Z3a203QktpYTdSc25peE5UX0dVRUNmRVNTem1XczEzbk1RNDU0Wnd3WTM5YUFSXzFWZnVnTWpIUlU4RGRfVDZKWGhxQU9rYlVBeWI4ZE5WMVVNc2dEcHZuX0gtaDNRNlhVSnpVbF9MdUt1NnlCQnRqVUFpcGRJYU5TN1BSLWFjaElKWDBJRDZXaF8tLU5teGhWMGJyeDV2SHNteDZtaGJDM0pfMElIa1ZiYXo1bVBiLXoyTU5FLTZMLXR5TlZGRUl5UXd4VWM0eXJOTkxSZ2hiQQ?oc=5",
-      "date": "Tue, 08 Dec 2026 20:41:49 GMT"
+      "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "lien": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 23:05:34 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau - Reporterre, le média de l'écologie",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWg2cndPcHJQOEZZelhEdF83b0doa3ZJRmt0X00xQ3FzNDNuS1dDaG9VeHdZSFRaX3lBR2xPVFJkUUc3WEd2Y3dpekxQanJoY3daMUR2YkJwY0I0NjI0YjBsbVN6NXVubTZBczFNc2ZfQmM3VW5ONHhqdlFYSjl2ZkdoNWxvbnd4OVczcTNpRkItX1VuLUJIZkprZTRTYk9YSjlmQWpGY0U2NFF0ckZkZDkzZXo2VEVXNGpoSjdKajI4b3FfYVlWV2EzVzM?oc=5",
-      "date": "Tue, 08 Dec 2026 12:32:00 GMT"
+      "titre": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 20:30:54 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Le Pen contre Mélenchon, « fureur contre fureur » : Glucksmann choque jusqu’au PS - Mediapart",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2JnUl8yUXRtUzBJZGN2WkoxazFPcXFEek5LOUtyenEwU2JKNUR1VHN6UTBaX3NxMGdxa0N4b3pfc0dLaWFvSGxEdkNuZFk3X3plOXJYYWttTW52QVUtTzdUczZrWjRzZlB6V2xPOFRNUWlGbmpvRmh3Q0psYTBWckZtMkVzemI1b2xGd2Y3c0lqRHhSSHN1MFc5bDBOWHlOdnhad0stekJJX3RzTkpqbllJcFFvQmQ3Y2FEazVLQmptdw?oc=5",
-      "date": "Tue, 08 Dec 2026 15:32:34 GMT"
+      "titre": "\"La machine redémarre et me prend le crâne\" : enquête sur les accidents du travail mortels chez Paprec, le géant du recyclage",
+      "lien": "https://www.franceinfo.fr/enquetes-franceinfo/la-machine-redemarre-et-me-prend-le-crane-enquete-sur-les-accidents-du-travail-mortels-chez-paprec-le-geant-du-recyclage_8320755.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 22:33:45 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945 - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd0xKcXVub0NqM19ZZlloUThmQUJNbGtpYlcxbzE1MDU2NW1VOTNPZ0xhYm9HUF9pNjRsTWZsSzdUV3puMlRiTmRtOXR1Q01QOF9jLTZoSEVReGpwOUFiZm56cG5Lb2xXQlpzTkxoeHVWd0RueTYwT2FLN2l5SW1uUndmek9zdUpHU1FyY3FNNmt2aEdyc29nU1lMNzVnUkxCdUIyUnlPQlMydHZhcmtHWGgzQW1EV3VmUklwMkpsQS1iZGZnMFBPaDhwVDIyOHNBV1U5bFdXMUtNR0o0NTF5R0J5bmRtc3RlazktWDgtZDJ2Zk0yM2U5ZDEwUGd1YzNyZUItaXcxc1I5SFlHb0owSmpVMHJZZHNiZng2RWJfMDFHNHdzOGxn?oc=5",
-      "date": "Tue, 08 Dec 2026 10:10:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Météo : La vigilance orange « neige-verglas » déclenchée pour la première fois de la saison - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbzFmaVBTRjlqRkxjdE90elBMd2lVVlFjZ3ZEbmdBcWtucmhheGNuSmVlcE1Qb2dMU012ZVJSVURlS3dtdjRqd2JFNlQ5UE5FTnR6TjhZdnFsbDJDNjRJOVItYzJ6VjljLXZBQUJFUEpWSnlrUlBXdk16N3B2c1h2TUpRVmRCOGVBZ1YwbTE2TnRBeWRBYkRiRnVHVnVRVnVWVG5sSUcyUUFFcXdXUVl4WnJCQ2ZNSXU2Zlk3OEF0cU1SN01jbXgyRTdwNDU2d3N5Ukh2aktnczNnS3E4Mkd3?oc=5",
-      "date": "Tue, 08 Dec 2026 15:33:40 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : les Français font d’abord confiance à Marine Le Pen, David Lisnard et Édouard Philippe pour la défense du pays - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPV1JSdW50eEx1U1FWcXV6VW8wTkh6MjdQOV9VWHhJcXNKTEZJdFhLMFd6c3JzeWNFRW5iVHhZWTZUc2dvZENVbXo3Zks1MTZ5VXRSR3NZMFNzQkZkdkNJRFZ4Q0JRaEdiamF2RTB0VVI0eXRfZnNmSmtoYnM3ZlNNQkM5NjY5YlhuRm55VDJsMjc0TmdWbUFvQk5xZlBnRllhaU1ONE8yY1BCa1YtLXFLSDNqM3k3Um1JZHBmMml2NDZvU1JSSUNncGw0anRhX1RYei1XdzRvOExrUU94WHdRcHFuTC1hekVSSC1tdGlicXBTcmhSQUIzNTVSTmR1UTBIcVpFanpHTlpQRVFsaXpBNGhRajlSUUU?oc=5",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : \"C'est nous qui en paierons le prix\" Direct coupé, élus LFI écartés des plateaux... à BFMTV, les syndicats prennent leurs distances avec les décisions de leur direction - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSXRnOFBacnBsV294THV5VlZWS2x4Y0Q0eDV0VGptQ1NMV2lmZ0VJQWhsRXJJVU1LZnRRZnJLYTdwLWNyMTN1S29lV3dXb0hjVlhxX2I4Nmx0SjRjV3k3VXdIYXFIZXFEZnJVVkZ6Z3dONWxJN3VIdHdyNXN6TWNheFBaX1NpQ2w3UVFIVVNEOGVTcHJiclRuVUd6TTNWdDE5d3dVdlVRdnZyTnpXNUlrdkVfVHgxcEN6QUdrZ29RUHFxQW10dFVsVzRyc1RrU0xZSV9ZWUdRVzdYQ1MydXhUZUxBSUFoLVlaRjE4ZXN4NVEya3RfX3pXdy1hMHVIdWUwbVBuSzh1c0lSWTkyNGpDMjdxaFYwME52WHJhYzVkVDF1WDQ?oc=5",
-      "date": "Tue, 08 Dec 2026 16:48:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Périscolaire à Paris : une quinzaine de plaintes, notamment pour viols, déposées dans une nouvelle école - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY3QyX3N1QmRjODRhVXplcU0xcnVyVWE2dnNEOVlJdVM0VDRyNGZrWjY3Nkk4MngtdkVpZk1uTzVaaF9YckNucEpZNTk3SnZVaGZZMHoyRzVwTkVSLUg4aTQ0TFo5b19Da2I4VGs2V21zWUVsZ3hoUU15SVdjdXFJWWdrcm05YTA2NGxIZHotMXNQenBsb0ZRRHlkcTJ0NG9NQnFtVGY4Y3dMZ2xxVklfU1VCQXh3bnUxNy03M0I2RU1WRVFpZ3REM0RDVlZ2VEI2R2dKZlhYdDVXZm5jMVFKaVY5U0g?oc=5",
-      "date": "Tue, 08 Dec 2026 15:11:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort de Morgane, après un appel au Samu: détection des urgences vitales, régulation… comment fonctionnent les appels au 15? - BFM",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdUN0aTA5eXZuMjh0ODhRd19PQjVJWnpGamdydkw4TWpPZF9ncVVqV2ZDUzQtMzRXUTVILXpqcjlocHhPdEhkUXRQdWotdm4xQS1NZUtFVmFOVWpDMW5fSGFKaEZuN21zcnRBcm1EaHhQQ01XUVYwenprQmlHeWp2N09CWHB3OTkzVHJSemlJZVFDdzM4WlJJa0htblZFR0xiaWQ4TG9PaFBNMjVlX3RIRmlVYVY0Q1h2czFZaWxYU202T3U5SllWaEJLb0ZXcDNBVGNlOE9INFZTUTg5Z2Y0UkFLNnZacEpfamR6TFhXbkRSazB2Y2VHMlJZb2xWcXdfNDI1aEFnSQ?oc=5",
-      "date": "Tue, 08 Dec 2026 17:04:20 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Les questions que pose l’agression de l’élue socialiste de Clichy Julie Martinez, à l’origine de révélations sur une possible fraude électorale aux municipales - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOMkhUdURnRF9kQkZYeThTSmtPVnk1YzB4N0Q4LTJXZjZ2aWpiMjcxem5XdDBuVEMyaGNJYkFnT250YnNNRVNyY2hxeGExaGVsNmRJeHVBZl83b1RzU2I0Y3VvV1FLb0VTZHc4OHFNZ3lxR0ZDMDE4aU5USXJrWHM0NnZKTkN4UV9lWWU5RHN6VFpGTmJoQ0N0TnFMYzlKOGxhQTBnSU9jQnZidFpoR3ExSW5LTnktT0dIVUdoT1lrbFN5N0ZXM0hGbGs3VE9oekNvdDNaSjBmQVJBdzMzRDFSZkhmSm1oZGFvSDlkM05JLW4yakRMQTU0VHBDQm1IQXVsaExOZk16WFV6cFFORkF5TW4xb09KRUp0SWpQOHpBQzAxTXVkQXppTk4wcEM4SHRiQ0t1a3VEXzdFUklKQ0lVZnJKQUxhU284d1E?oc=5",
-      "date": "Tue, 08 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
+      "lien": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 23:20:31 +0100"
     }
   ]
 }
