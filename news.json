@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-08T09:47:03.132078+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-08T11:19:57.504635+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT - Présidentielle 2027 : un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSm1mTHJNdXE2N0VpR3V2cTVfQ1pMSm9Wemh4NGhjWENHWGYtYW9wRGRldmQ0LXN4SWprVF9nc3k3TmZ1bjhQMWpCMmQtQkZBdGNBdzlhM29sQWtjVVFkemRlQzBGeDZhQkFfZ1dJTlV4U3FQcm0xT2UtSEdiM2x6UWgyZUJOTVVGWExOM3lJZ0gwa2hfRzVac3owZERzY1NnaGJ0Sjl3TnFEd2wtalhqVGxlem54aDBJT1U2eGxXZ0h6QVh1eURZSE9GOE9kTkZFSC1LWnVKZXdNeFJla3hpamR4UkM?oc=5",
-      "date": "Tue, 08 Dec 2026 05:30:07 GMT"
+      "titre": "Enquête rouverte, plainte des parents... Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+      "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 12:08:07 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement - BFM",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPb1VEeVVJZFRjd3U2UUdTcjQyVXp2SEQyVXZ4TmVFYkhKRUZvS2xRMUhRZDF4M09qQlZuRTFsT0lnaFRvRTFGNnY3UVlmanlwQ1ktMXZXWlhCTktZVldBekRYY0pwSHhGVUp6UzhLOVJ6U1FRLVJNTHlQSm9Hb0RlVV9RdEtSQ1p3aGpnMjA1TWdTQXlxQkhqM2FCZ1E5dVNzVGhmVGtfcnRuTFZUSGFiaGdTQU4wVVBxLTN3YXlQc0FKbVhEWEx6a0djOVh4c2ZKQ19UZktzTGFaTVU0YVREek8tMUVHVGM3cFlQWlBHUWdLYzR5dW5kQmItU3lwOVVsQk9ZbFczVGxiNVVjT1VHcTlMdmtjaHJfSEJwUk01X3pwSUExS1E?oc=5",
-      "date": "Tue, 08 Dec 2026 08:45:31 GMT"
+      "titre": "Face à la crise énergétique, Emmanuel Macron veut relancer le nucléaire mais attend encore un feu vert européen définitif",
+      "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 08:06:42 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Après la mort d’une jeune femme malgré son appel au SAMU, la ministre de la santé, Stéphanie Rist, promet d’être « particulièrement attentive » aux circonstances - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNU2RvWm1Sb2NnNHR2bC1tQWhXbDFRVENxd09WUEZLbUhwUHRWbnlEWHRHNGlEekZwOF9GVUFnSGlFOUl4MlM0LXRRREc4bDAxbGcxQkhmaDdPNjltUFNxeWVLZGxyQ1dwaGRjQlNkTmdJZDFSSDlqS25LNlFaaC1GTEFjakVMNUF1NVlmdVVobms4ZXRPY2psb3BwUF9TMFVLdnNNdm9zSWdFNFYyaENkU2FjeU1ZZU1IUGRoT3QtdU5mLXVKT2ZYVjVmQXpKOGlMaldsYTVoTmFWcEtEbUN0WTVXMnR0VXJzTDFGbmNsOW9ORDUtNFBsY0ZoS3lndEJBclVCZHNaREdFMDc3YUl0VTB6R1RwVVVaNE5QZk5nQ2VzMlFBQVZHSlZvYi0xMWROaXBqTGtZY1M2eF9FSjdqWDFsS3hNZw?oc=5",
-      "date": "Mon, 07 Dec 2026 18:32:13 GMT"
+      "titre": "Qui est Michel Bosio, l'homme qui a giflé Vincent Bolloré à son arrivée au tribunal pour l'ouverture de son procès ?",
+      "lien": "https://www.franceinfo.fr/economie/vincent-bollore/qui-est-michel-bosio-l-homme-qui-a-gifle-vincent-bollore-a-son-arrivee-au-tribunal-pour-l-ouverture-de-son-proces_8318637.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 10:46:56 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "A Moscou, la vie discrète et paisible de Bachar Al-Assad - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVGd6QU5UMU1JMGpJVGVnbUEzUVZhWmpnU0piTzlVYTc2RTNza19EcUJBWWdHRW80NmttNE54RS1LWjY2M2pkV0pUMnR4TXM0UXpJQ0VZSl9KbWZxdjA4ejFVSEFYeTdoLVI4a1hQZG9tMFY3eldOVTVwSDVDUjAwX1p1NHpVLUVGcFZSSUM2ZW5JX0F6VlhrQnpPWEJfbUdaZ0FuYzlIeXE2SE1rbnFHNGF0MGRqemN2TktuZWVwVWJfanBpZXRTVg?oc=5",
-      "date": "Tue, 08 Dec 2026 05:30:28 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQVY1aS1ZdkdzN3JBVmlUQkM4bmMxZmtscFJIVllmT0U3eE5CM0ZEUWZyMGZGWW1zY2RHS1pUMzdvWXBFT2ptUzlXdVlVNGVzdTl3dl9iLWlnSllwLVpZR3FQTW1aT0FhYlpOaXFmeThNVkRTSzl6MTRBVHFoa056TjRRMmtOa0dWV0ZuYUFaS1NzZllKNDJlenBKVXRIR0kxRVZJTVN0QkxrSE50OXZCcW12aWRDRkNzRGFzMGxkcUkxTkJidG91WGlzR3dBbUx6WDdkaF82bVdGQVU?oc=5",
-      "date": "Mon, 07 Dec 2026 18:53:10 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Affaire Africarail: qui est Michel Bosio qui a giflé Vincent Bolloré avant son procès au Tribunal de Paris? - tv5monde",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaHZEbFVjTy1jV2kydkp2azlpUUFveW5YWTdGcHZWMDRqV0M4ZWx4MElfSlhqQk42RU9IaW9GTW1UMFdwQS1EWTAxRlRDb091X3Fib1otcDhMVFVOejkzX2J4T1dNR29lb29XM3B3eF9XdmRZZ0lKd2ktR21sRzdwR1FRcXV4VGptQzJ4Y0ZGUE1BaEEwUm1lSFZyWXNjOHgzRDRuZG9ZSXJXSG5XTUlJb3VQMlVISzhmaUsydmpsZTd1OXk5UjJOeU8tNDcxVU5CMjBQSVVFZnRfUnhHT1JQaTFCQXliQ2RwM2xiSVFIYw?oc=5",
-      "date": "Mon, 07 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Nucléaire : Emmanuel Macron donne le coup d’envoi du nouveau programme ce mardi, les sites des huit réacteurs supplémentaires dévoilés - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOc3NjaEt2VnJkU3pISVBuTExBZVFzazVKM2xoTVA5cG1Sc3FiUGlvSlIxR1F5MGN6eDZUTUhrRnBzREZpeHc3clhpS1ZCeWNxWUplS2tURzMwLVVUVVZ1U01rZ0x1blB2RTNPV01DaFFBVkRqVnV5VDhyOTRoTGYzeGFsMk9sOVBtOTBUNWl0Z1g0clE4Y0NYUngtYjA4OHFTMU1LR0FSSzBSUHVHU2x1bUlqQ1h3ak9Hdm5yNnRsVzEyZk11Q2NfRXdLMGo2Z25QMGwxSTBWTV9vXzJxM1lXS2xFMzFraWw5U1AtNHVsN0pEdXU0LXZ6bHRnUmhuUUVURVFvS21ibWZoWkNLeGVwVFBIVWc1bjU0V1dYTw?oc=5",
-      "date": "Tue, 08 Dec 2026 05:21:55 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Les diverses tentatives d’entente des partis d’extrême droite au niveau européen se sont toujours soldées par des échecs » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNF9wS2VHTk1xbVYzeHJHSENWaFJPOXBQWTBBR2I3WloyNGtuMnJKLVEyb0dISkgzUUR5UVJ6dXdSNGlrMVBKcVFjVHEtWm13YVVkR0dudEUzV0Z5cEpQSEZIR1lnaVBvZEg1Zzl1Ql9SOWZ2VTRrWHpuMU51ZGFoWFhrbEZQajRyM0xyWW94akRqVzY1RmI4RzdMLXlOcWswM3dsS21XTV9NY292VC1Ka2RRWDF4bnpGV0FxNGdRYkhoSW9DQTF5Y25sbmk0SlZpRHZsRnlQLTVlVkR4cWdGUldPY2EydlB2eGtjS2NLbXJYWWFvSnlScl9rWkFzRlBPNV93MHA2WFFYV2ZxbkkycExiN295X1dUVi1SOA?oc=5",
-      "date": "Mon, 07 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU1Mxcm5LZ0RCZ2dsN2pScGQ1dG1nQXZxNU94dHZHWG1XS2FmaE94ZEJRV19USUhtWGdEOUxkclQ5WWVpZnFleGFVY0drcVVTYnFXUXpHNjhaa2RiV05jS09wdDVyYVh4YnNqWEN1OXFsSHFiZklYUjhmX0tVVkIwbWtNd2gwVUhHQXdYbmtybjdTRVd5aklRa1ZZQ3VGZTVoSmtCNi1JR3J1UFBuLW5TZjV6cXdZSXRZXzNtSkEyazdBTlp4bEJtdW1yMHlPdlhzdlJqVUg5a09ET1ZhbHlDR0ZJNXQySHIxUlNqS2tGTU4?oc=5",
-      "date": "Tue, 08 Dec 2026 09:06:43 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVEsycjd2SVZQSEZIRXhXWGlXXzBYMlRpcXBXUmxIYVE4SXMxa0FnWWtFN19fMEt1b2t5TTBYdzh6NkNEMmZxY0RSNV9JX0VIUjZ3U1BySEgzejBaU2liSVluc2Q2YlIyRlVWSXNYVXBENGhJcEJPSElMOXplTWs1RVExSkx2a3NrMmNfaWJ4UmNDVklCeWwxWFVUVjdwN3d6aHhtRFhZeDB3LVJnbTU3Ty01YkdvS3N5UWRxbnNGZmZQbEp3Q3ZGNTRpX015R2dxRkFQRmJGN3lkZVV2ajFvSmVISEU2MkIzRXBzcG45b3hYZi1rOER4Tl9pTDNhUEtWaFFuQmxSdjNuM3ZGelc5V2E5SFc3QQ?oc=5",
-      "date": "Mon, 07 Dec 2026 19:53:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "L'OGC Nice se sépare des deux personnes ayant tenu des propos racistes au stade Vélodrome",
+      "lien": "https://www.franceinfo.fr/societe/racisme/l-ogc-nice-se-separe-des-deux-personnes-ayant-tenu-des-propos-racistes-au-stade-velodrome_8319840.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 08 Dec 2026 11:42:43 +0100"
     }
   ]
 }
