@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-11T02:54:16.422477+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-11T04:14:43.782684+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Binationaux, Sécu… Que retenir de « L’heure de vérité » de David Lisnard - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWl9YLVN5T0xLbTNuTFRyZDM5VFE4cGM5ZFZFTWh0eEIxQmY2bHVuNU5wekhyYTJCaUxlTGF6WThzd1U3RHZzVXoyTUVMd1NRWF9HakhDMUlrNVlSWmNWci05M2JWU1Z5S2cydTVySkdnUXFZaDd6MF9janh1anlmM0l1MTZicnU0ZWh4TzlRZDIwTWJNbzgxSzVia3l0a3VPdUdySXEyMEhqcDV2WFVDcg?oc=5",
-      "date": "Thu, 10 Dec 2026 23:07:00 GMT"
+      "titre": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+      "lien": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 11 Dec 2026 00:13:54 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Israël : Gadi Eisenkot officiellement investi chef du gouvernement par un vote de la Knesset. Retrouvez les principales annonces et réactions. - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQb3BmQ2czUjBDd2RsVXFUYXVxcDJqLUJLeVo4NV9COFpVUWlfMzdqSnI3NGVqU0dsNEhMQkNEX2Y4UXBSQzNuUU43VUFWSXpTQXEzTXpvLWM2bmxpNEhKZUlUcmtxQlZYZUZla3hxTUdQaGdMMHV5NWtaODAySG1uakRZaFhGZ0gyYTBhTkVLMlZPQjNscV9OVEhwWkdSVnQyTng3Q0RCaGpiTWpVVzFaWDFOTlBuSlYzVF9GbXRRN2YxRUgzN3F2WlAzMUoyN2xxMGVVM3BJRXBxc3kzY1Z4dGVBeGxyT0pBV01DX0dyRlcxLU00WS1fcS1Rc09RUWVnRFJ4SlJHT3M1cnptdTF2UkFER0VIOVVoSDVCSVo1VzF0dGNNX3JFTDRGQmlMdw?oc=5",
-      "date": "Fri, 11 Dec 2026 00:34:20 GMT"
+      "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+      "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 10 Dec 2026 21:28:32 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Budget : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUC1jc1pVMUpOdExtNEpsdUU0ZG5hbmVadlhfV1V5ajF1QXVtQXdLd3R5bTVBRmFSTklfc1N5cmZCTlFWaFlnbHV6YkVyOE5HMU5xVGVnZHgxSXMzNnBmb210WjdodElTc0p0ZFRmY21uQmM2UzF5WDY0NkZoYTJydHV0X212SDkzOVRPS3d1TWEwTDlGeG1zRnFuRWJNNnJ4SFd3TWF6V1hCeHRjUVN2QXZKdjlNZThaVjVWRmdTbEtjYzg?oc=5",
-      "date": "Thu, 10 Dec 2026 16:55:00 GMT"
+      "titre": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 10 Dec 2026 21:42:11 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027 - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZXNFTmZyM08yOE9aUzVyWThxT3dFWE1QamZkYXFIOGVHYUV2dFBjSENEMzdZbk4wa3lieW9VV2x0NHhOYVpoNkJ3OWJYMlJ4S1ZoTXprY2plcFNrRTJfRm5DS3V3S2FyU29HVldrcG5YbTRQMHEzMTRCYUgtbXdPSlpzb2x4d2RHa1l0R25JTzMyb1BVbFZrblg1MjVsRlpaa3ZSNzg5U0pEVVFHYkpxejZraHRRaE9zMDk2aHZZNGp4YlJZazUybjhHcFZpQ3RWb1NibWlLUTNIdHBaRWdSVHA2NVpjS3Y0QzR1eU9VRWNQMGxiUGFvTVF0ei0?oc=5",
-      "date": "Thu, 10 Dec 2026 13:13:05 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Procès du RN : l'examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027 - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEZkSm5pN1BqeVRzZERrZ0cwNkhxcGl5X1VMcmdod3U2RXJrN3VreHYtbzdWMFVDYXJ3M2IyTkRBa3VmRnIxNXlTeTA0LVE1MXFwM2xtZzQzTGVaY2E2ZEk3bjUzdG9tZHlSX3BJcTFDYmhEZzhlSkFrOWI4MmxBcVQ5ZnZLdElQU0JVOGFUdlp2NjlBbkM5MEQyWWsxWWlWaFA0ZDU0SE5Rb2xxSlZnZURKYXFBbVE2ZVBr?oc=5",
-      "date": "Thu, 10 Dec 2026 19:11:24 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Bordeaux : l’ex-instituteur accusé de viols d’élèves condamné à vingt ans de réclusion criminelle - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUzA3dC1TYVU5WTQzbGEwaVRwRGVuSUhSMkRqS2RNV2N4MENGYW5XMVJDUzlEMmdjZlJxYU5pTEk5RXhTNFNibkxTQm04bzJ0U1BYeWt2cUtJTjgwX0xBTW93aVl3NEFXYmFSWmFXUi1xSzlURGFfQnlfZ3FEcnp6azlpXzFFSWtUaUs2MDlGNzBVSm5JTlhVSGc2M1BIdDZBTkN1cGxadURuY3N4VTFGT1B0UEtKQ2FLOWxGRkhLTUkxZHdUVXlQbklOYlpQdzk3MFZadXZaZVNLRUhHcVE?oc=5",
-      "date": "Thu, 10 Dec 2026 17:26:41 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort de Ginette Kolinka : le vibrant hommage de Louis Bertignac pour la maman du batteur de Téléphone - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRTczUGJmeXVranp2RF8yRkYxaGhQcU1FSlI1NmIwV1lzQWNsM1BCQXhWMDM0WElIZVdvVkNXM0xmcTZLVTEzN0lRS0p5WkJtQTl3bmlwcFdkcmxnbHVYQUNCRWxOOW8weHJremcxSk9DQXBiQzdxejQxUHo0QmJNRDl6ZlpiYzJDbXRFRUZsY2twdnlyWDgzVlpXbno4VjBOaEtDNlFFdXhjWnFSWTYwQk1vOTliUVRzWGVNVl95c3JNZ3lmZ2xoZmtLbXhWTUUzbFdpSTRIZ0pxSm8tVzZ5eEdhb0loUFdmVDNNZXJGR0cyMUpKM1E?oc=5",
-      "date": "Thu, 10 Dec 2026 13:55:58 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Voici le profil des 343.000 personnes sans domicile recensées en France en 2025, selon l'Insee - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnp4S1NhZ29FMkxWT2ZJVFpHQnRWMXpGa21Xd3VySzBnQ3hlLVVhcXlaYm1EOGNkQXVhbGMzRjZiM3BhWE1WSzRVYlNoZFFwTGxMV1Itak9MbHJvWndxZFN4THduQTZvNUxKNzJCd2ZkRGxCdHRSX1l6NktUdEsxTU1TU0wtM1FVYjZ2SEZid2M4TzBnT0d3YzJIcFpTa1NtN0tGa1dGUTZPUTBxX1k3VEtBMWVwRHVF?oc=5",
-      "date": "Thu, 10 Dec 2026 17:21:21 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Canon français: la maire de Grenoble demande l'annulation d'un banquet prévu à la veille du premier tour de la présidentielle, invoquant des risques de \"tensions\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNdVFUYTY4eDhPSFNsSUU3ZnFqOFRpdFFuRmpaTDA4X2xsMzd6ZG5ndWhsc1lkNWRUdl9xamtTSDNveGdWYjVnZWRkbFN6RDFXbHFlRXlNZ3pCNDlMWk52eGFNampMbXNrUU9ZM2tHZmtieERpeWItSlQtVnBGaTZVQzE1bEFhdHJKdm9QejFDdXdJVFpPaFFuQ04wMkkweGlQZjJ3UnVSQ3lnZWk0YnMxNkJKNDZnZnhkemc3bjBPWExNNlRwUzFHalpXbVdHRnprUHdNNVFaa29TNlJCVXhJQ3ktck5PdkU3OFJ3NnpaRjlnZGtOVGNPcVVoSERSZ2F3bjNSM1k1bmZNSmRrbTljMFNTRUt5c0dHOGgtV2U1ZTBvcVY3dXFNNEdSbHVjcjBy?oc=5",
-      "date": "Thu, 10 Dec 2026 14:56:50 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUgtalpkWnBtM0N2Wngtd0RnQzhrQzBIeHU0QW9JX1p5bWZqTWx3eXhIQkJLbHBubUx3RlhPdGhzaEJiNjIxdlNDN2ZFY09tMUJxZ0FFVTNrXzU2NUdIaGJFVmZLWGFPZGZDbW5GSmlQQlNxWlFtdHpWeWJ6QXpWN05DQXVYdVBQNERvQWNwNUpzYVV4ckFhSFI2TnA1QWsyUVdINW14UjZ3UVY1WHhIZmxRUG0xWk43aG5PazNWQ0xyb0d5WWpaVGRDaWxPTzhUbmFrSVJ6akQwMktOQ3A0ejQ2ZklZTFBjS0hPeTF3?oc=5",
-      "date": "Thu, 10 Dec 2026 17:27:39 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+      "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 10 Dec 2026 20:57:18 +0100"
     }
   ]
 }
