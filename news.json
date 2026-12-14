@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-14T06:04:10.406031+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-14T07:09:05.451106+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : à Lyon, la « vague » David Lisnard a déferlé avec un discours de droite affirmé - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaFQ2dkJ0X1JIMHN5dFBuVlFFU2M0THp0UGZ5THJBbDBhQmlwLWF2dFlNSEJXSVJ5a2dsNkdIbzhyZEk4MnBQYTJhdWxqa2dZa1ZjXzFJQWRObUJsYkZhcUZoeG11ZEZRWjFlbUZqczRJb2N6MHpsMmVncGZUNFZDdGxWXzlqR21WajJiVnM2bVE0UmxEbWZScDNUMmJnRmJSNjVYc0dDSWhkeU54NzBhNW1WX1BENEZFeUluWm5QVU9vV2dYNEhXSm9rWkVrdy1DcHY1YU9mRjRXUzN3TkVKallVUnkwVWtQTzk4QzRISVlJR29PSTB1aTNR?oc=5",
-      "date": "Mon, 14 Dec 2026 04:00:04 GMT"
+      "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi",
+      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 14 Dec 2026 06:30:47 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Sommet du G20 aux États-Unis: Donald Trump accueille chez lui les grandes puissances et leur impose ses règles - RFI",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVFJEd21UTGFkbktCZ2o5Z2V1S1JEQ1gyV0pLRDYycXFXYzVKMGY4Zkl6VUU1a2tPaWliOHNkUDNuMExTZFBTcG9PQm5vdG4zM056b3FRRkdwTWx5bTRtVmxTSXV2NF9jcXlKLTdFN3Frbjc2ZjhiZmViSFhxdkNhVGdxakRHNkFNWEdIUndHbUpSZm9nbDl5NnJobVNkaFhDZGtOeFlYOGE4NWVldGliVTczZEdDOWtuVFk5ZGxYaDNqMnBIWXpkVHc2SEFKdElKdXJ5Zm0zYUdFVGpDVVVNcG1mNWR3ZnJGZDl2N0d2YnZ1VVktN2tr?oc=5",
-      "date": "Mon, 14 Dec 2026 04:02:17 GMT"
+      "titre": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+      "lien": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 13 Dec 2026 18:55:29 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Budget 2027 : le Sénat vent debout contre les derniers arbitrages du gouvernement - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFdRdU1VZElvTXpDdVFodFdzMk13ZVJPMWhNYlVsRkZEeF93UVE2SUQ5NnRBdUxkR0tnNWZRanZqMjZhNzd5YncydU5MRDY0d2k4QjRzajJvUHowVktXX1dweWEwbWZoazRQenFCYlA2R2hoZ2NtcW5FVUswYTRqWWJmakw3MkVkUGx0ek80YklMbW5FZmZ1blBBcEZlQ0VyZzA3ZlBzOTdad3BRbml6TGRuUU10VmRjM1ZGRUpxZDhrZw?oc=5",
-      "date": "Sun, 13 Dec 2026 18:37:00 GMT"
+      "titre": "\"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement",
+      "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 14 Dec 2026 07:25:51 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "« Ce n’est pas étonnant de sa part » : à Bordeaux, le départ de l’ancien maire Pierre Hurmic des Écologistes fait réagir d’ex-adjoints - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSXhubF9qZzhYR09rNW1PVXQwVnlIUGE2X3k1dWV2TE8zYjBZOU1abHFKaUVHWTRNVDBfOGtGYlI2eWRHMGpEa01BR0RDSDh2T0h6eVRTQzFEcTRBWWVOeVdLVkhWUHJZMmVLTDR6TDkwUlNRRUtlWkdmSG1ENURDcVZmWjhQaXU3RmtSOGQ4SkJKWTNBeTNTbXhWTmNSdGdkcVZCZ3NSNTcxWWwtS0dxVVB4YVpBWExhTUpUSjhyLTNYZ281REVpbm5hQ0ppS1VNT0NDSVcxWURBZw?oc=5",
-      "date": "Sun, 13 Dec 2026 18:16:59 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Après les explosions dans une usine, la Serbie enquête sur un « sabotage » - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2hZT3NvM0hUSTRNUWMtTm1xNnpGY19KNS1qT0dqTE9VRVlyVDNsbkRjUV92OEFGZjVNNW5TV2RVOVphbTRpWW1FWENFd2ZjZXZoeVpfQ1N4WXozOE43N1FScmJXZ2tHQ0MtSGhRc1B1V3JtRkN1QWJxejFMNnl2SFllenpfOV9OaUsyWmw4eDZsbEhUN3liUjBmVGZwc0Nwa0N6NGQ1OUFmWXhxcTRXOVNMT1ZMRTlVR040b09iOTA4SC1EZzdRNnBEWEY1Zw?oc=5",
-      "date": "Sun, 13 Dec 2026 10:51:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pourquoi le père de la petite Marion Wagon disparue en 1996 en appelle à Emmanuel Macron - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemRhT3JUODVlZzE5N2FhaFZIMXNtTklHQU4xbG4xUWJHMVR0bUVWZ196M3EtSDQ2Q1pBOERDclpaclBMbFFHaE5YaUlGNkpTbjUyTVJEZEw0bGhYSDlHX1VQNzBnejZNQXBUTTVveldNZ2tyTjVmRmc1SHRfeFVEN1AyM3dGdTdjNU5MWVp3UDJlQmJsOHE2ZzlxOXNIZEZyazBubzdybDFoeTVaRVNQV3d2dDdlbmtiTU1yZWJ3SzNod2JmNExFOGhQRUZyMzRQS0lzcWIyWDFlc2dEeUE?oc=5",
-      "date": "Sun, 13 Dec 2026 07:43:05 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort de Valentin, 22 ans, à Nîmes : slogans pour la peine de mort, saluts nazis… Initialement interdite, la manifestation de l’ultradroite a finalement bien eu lieu - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZVJRVk1pVG9xcTkyQ3g1YzVFbWtTSTFhMmdOem5SWVVybFBWWkNhWUVGU3ZNVVgxSmtUemJzZ2NLalktMW8yVzA5MGhSYTdvMklGR1JaaU5LY1poX1lwQUhfTFRxWkJuU2N6UnhWQUtHWFdRbGFuTmRIeFlUOEd6bGJNYlFjTE5BUXpMNlpBYXY0VzJTSUxqb2Q1YXNLeFluMnhOQmtpT09tU01WRGJSUlJxcEtqOVNrT1l3NXdOM3k0MU9rZHBQOS1leVRTZ0htbkhjLWdTY2R1em5EU3h5T2IycnVTUmFvOWtpMnR2RQ?oc=5",
-      "date": "Sun, 13 Dec 2026 17:14:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "DERNIERE MINUTE - Prime : La cérémonie des Miss France a réalisé hier soir la pire audience depuis des années, faisant encore moins que l'année dernière qui était déjà un plus bas... - Jean-Marc Morandini",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNazlGemltN0QtdjU1UXk4UkJVM3J5bzZJNTRrTTJFNDJGWThEV3BlMDRIQVN2WFdzLV9wSzNLMmZJYU84UFV1RVhsRXRiWEdYMDdDdmh6OVhmMjZmUlAzdTd1dlZ0Qm1paXA5ajllV1FyRGt6MTdlUU9vbHpfc3VmbWI4Zmt3eDd5UGIwNDl5eWVhWGVxejVtR1NsZFUwaHEtRUk4S080SEF0ZWJCdFZtSjZOWXRfRDJPV2hidEk4MWtYVU5rZ3c0NzNxaUNhNFp6QlM0bWlIeGtuTzlmYWR2bEljQXNoekJBTElKeUNzQS1TSDgzdEQtVTRZaVdRMFZCNVF6bUs2UTFsMmxUZUtkbzVvckFydENwem40U3Q2cEZ1SGNaNF9pYWRWNjFuY1ZXTjE4ZWtsOTF1NElBNzE3MGZTMXpTRlo2eGFlbQ?oc=5",
-      "date": "Sun, 13 Dec 2026 08:09:01 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard… - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSzVrVEFCTTJkRFlNVTZIQ3M3Yl9KZHNIT2M2WldxbXVLTDRleVFSVzloZi0zbWpJSUE3RTh2V2xYSy1PRWRDSm9zNHVfdTM4dHJTU1FqWUttcS1KYW5vU1NHY1prYzZibG84Rnk2TWlRM2xENGh0R0pxd2NHdHFNOWRvdDd0TC1kN2RuWUUtbmRYeHhUbVprOWFxRjd4LWdaQ1lCemcxNF9ucUVlMmc?oc=5",
-      "date": "Mon, 14 Dec 2026 05:04:32 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : à Mayotte, Marine Le Pen s’embrouille sur l’interdiction du port du voile - L'Humanité",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWZEWHNJcFFNaUdMVFFOdnZIcUJ1ZTB3eS1rd0VOM1NicDQyQUhOdG5sck5FZHpEdXhCWlYyY190R3NsNEhaZTZieGMyN2FjT2lYcFZSVy1xQ1lUcWNXZng5V21MUXAzQjZzQlRZXzhnVjJtUUpleWRMczRjZHdLbEpGMHZEMWl1Vl9XTi1YbmlSUHBJdTFWelUzeHFXZkhGdU4tcEtlZGpWWExpcjVKSk5jT2dTMjhCZUREY3JycTZILU42Qk5lUEVDMGNzWkNBc1dRVg?oc=5",
-      "date": "Sun, 13 Dec 2026 15:50:57 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Instagram, WhatsApp, Facebook... Plusieurs services du groupe Meta affectés par une panne",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affectes-par-une-panne_8328318.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 14 Dec 2026 07:47:38 +0100"
     }
   ]
 }
