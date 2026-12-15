@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-15T20:53:51.382239+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-15T23:52:29.823702+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "« La présence du RN à l’hommage à Ginette Kolinka serait une profanation de sa mémoire » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX3FMUHo4QzFmN3pOQ0x4aFNBdmpRTU51M0hkTUNfZWY2bDhycEpsTWtkU1ZDQzJqN3hpNF9icHZHaTByNm9SYVBvQWpFa0g4ZUpHdzZ3TzVyMlhyell0cFlVcTEwMms2dzNkYjFsZWVNWjJMRnpQWWZSeW9qRDNfZE51OTFJWGpad3VPRk1Zd0dMdUl4allveWxCUEtlZ0l4NUZFNVNKQjYxQktYTVRqVTdibnU3NVZCa1Uyb25YWEZyUm9IbWFmRXJuNl9SWWM1QkJuYTd5UHV0MHdQdEZGaXkwbTY?oc=5",
-      "date": "Tue, 15 Dec 2026 17:00:12 GMT"
+      "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 15 Dec 2026 23:42:40 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "SONDAGE. La cote de popularité de David Lisnard s’envole, Édouard Philippe et Teddy Riner en forte baisse - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQanVvYjJtVEt5MmhqbTlLWlF1M1MzeVA3UG5vbDAyb3Z5RlNlVE9SX3ZtaE83dHVEOEkxdUpfdm5UUjI2eHc5bllOYkxURGpYTmhCZERENGJibWtRdVVRRGR1SllqTkF4bUlOMnIzUi1SUktWX3l0M2RndWdBMWFtV2x1aUZPdG1lUjNUakhhTEFrWjJVdDVTd1R0Z2tXSWRJd09scEV6RzgwaXhiNzRDWmpMRkE2STNlX0R5QllybHdYQzQ2cUVyVVREblI4bzJqLWpGekxtc0pYSnpvNkNmdnJvaEdNdw?oc=5",
-      "date": "Tue, 15 Dec 2026 10:59:41 GMT"
+      "titre": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
+      "lien": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 16 Dec 2026 00:15:19 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Au G20 de Miami, les Européens défient Poutine et affichent leurs divergences avec Trump - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXd3WjZ0cFRwbURjdmpWaXlHUUVJdkwzclBmbUlJWHY1eUdUaXc0a0UxUkM4UmpKSnFTU3FMQTFiQnVZdVVCQVB5d3JWQnJLMVUxc2RuQXRTSGlEYTd4eF9PSGMtRDRYTEFtc0o4TUxLUjNvbnM5eW05Qm9KSzFwRk5kV1dXUmgwT0VhaXFUQ1pBZ0VSbkFiLWg4OFRUZ240V2VzczU2bWZoX1pRNEJTU0VZZFR2Wmw1aW5hTkhIOA?oc=5",
-      "date": "Tue, 15 Dec 2026 15:42:09 GMT"
+      "titre": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne",
+      "lien": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 15 Dec 2026 21:06:41 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Le projet de loi sur la cybersécurité adopté définitivement au Parlement dans un contexte de multiples cyberattaques contre des institutions publiques - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMmxiMjdOTDlNT1p6eVNQXzVXRWw1b3ViMURJQ2N3S1NmZjlrbDA5dTJWcXotQzBZazA2VlpvamxkY0ZWWHRqTVdGcERrQjVmM0RjUjIzb1ZDSFRMckRQY2laTlVETUg0NGNoZm1xcDk0ZmhOQ3pIZktFQ1pSMUxhWkpUbC1sbFREZF9VcDZHaDFNYnkwc0pDZlFMOHZ6UXQ0TmJ4VWk3emFpOG9OMW01VDBjblBLOXNmNlZOTU4zbER3bTlkUlJZZ3lwdzItTXl3ODh3ZGNHMXpFQngxa1A0WlhUMno4WmwwejhSNmx1LWJfdjU5aDBaMHV4UnVJc2g3UjhjMkg5UGR3Q3BISlBPMkF6TW03TU5RNXphX3FIZEdsNHdkdzQ4ZXBRcUxpd0xlZlVFNm1NODZ3ZElxXzlpUzlGelQ?oc=5",
-      "date": "Tue, 15 Dec 2026 15:55:43 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "«Noël gratuit», pillages, émeutes... Le renseignement redoute un samedi sous haute tension - CNews",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3Q2eEdocDU0eGlRSXp1dC1SaFlGUlFGMFAxR1VsYXZtNnVrU3JDVlcwMDJPU24tM2c3SU9mSmpEXzZnSXdETF9MekZsQ1h6ZmRSakZla2c5cHVKeTBRTGtHRlhCR05pa01pcDJTWFIyVkthcE1DT0JzUUUwNE1Lb2ZvQnhxbGxxTDBpdENzYTd1V29tS2o4cWNIU1lGTUstaU9OeXYtN1NmbEhLRVhIVG1KeFM?oc=5",
-      "date": "Tue, 15 Dec 2026 17:44:53 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQTVFFa3ZaNHRqZ1lDVV94UU5lM3NXOHl1c01TckN3NG1BbTN6RVctMS1LUVNBdGVzQmE4NFJQQ3JqeGJiWlJwT0VGQ2prWGllbzhUS1BoMzAtRmRRWHFWNTFNY2JfaUw5b2VvWGppSVU3ZkFEQVFHNEZmY2tpN08xUEE4aDY0Z2tFZVVubUpROEdkNlRFQzVUZFdSd0plN2NlMUxLbTEwV0ZHVzdrWGVkMW9FaDB2aDk5cmpCZlBtVFJjcHhjajNwa2M4b2JBTTFxV01HdnVlYUpZaC1PT2pNcEQydU9XN2V3SEU5ZXZ4S0lOaFMtZ2M4QjFka3R0bzljT2EzU3dzZ0ZNalU3RU40UUt3OW0talJxR3FqaGVFQi0zUHpJNVhSSkdfcWRSTkdBUF9YSU96RjN1QjF2T3EtNXVZd1pvdw?oc=5",
-      "date": "Tue, 15 Dec 2026 19:26:35 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Manifestation d’ultradroite à Nîmes après la mort de Valentin : \"Refusons la récupération de la haine\"… Un appel lancé par plusieurs personnalités - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObUFOLS1CNTF6OEFKNEtKcVFRMkFwcUNXa3N0M1pPcDZqRXFDMWJfamg2VzZMWFpSVGFDTnpYODhfRDY4c2FoQVRsdklDS2N2Vzk5MXNxd3otWFFicHRPR28tcXpvcHhOQ3d1dGdwWE82YXkwa1d2TnRDZjhjR2IwTTQyUjRpYk43WjBvd1UxeFhHLWd5LXRwZnRhWUJPZUtIMlRwZjJSTWs4RVI2NmZoa1Yxd1BjdEsyak1WZlczR19SUHpYTEp2eHNBZnJhOFRPNTlrZ2xGS0FESlNDaEFLdk1YZGNKM2FZcXAxSU1icU5FUXd6aTJGV3dOa0tXVGVFTUVSUkljNVlKM1FkcEZKdUxkaGpyNlZpOFhqRQ?oc=5",
-      "date": "Tue, 15 Dec 2026 11:14:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : David Lisnard défend son porte-parole accusé de propos « révisionnistes » sur le régime de Vichy - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbHh1VVV1UzNERkJldjlwRlJ3UmJ4Q3FQUTQ5akVWZzU0bVFzVDNNUHZ0S2piY25FU2NTNmlyRjNzSnlMNnNLWFR3N0hzaUhucVAyOEdHaFNfYTdLUHZ3NGZMaG93RGhMTHlRNjBQQmVQQzVVN1BsN1BoZlQ2aUZKVVZMNGU3RVRobWdiRWFSaFdIWWI1bm1Gb1pGNDFFWTNyMTU1Ti10V1Z3MzJzM0pkUjc3aVp3WUpYeEhUZTE3czc4aTdFb3lTMTNaa3JFeW1UYXJBSGNyTTFQYS12M1hqNndySHJXamVhOVpGeW1WMWtqUlVXdXNqb0ZRMEVabWJNZms3dHBiSzZHeDR3X21EX1E3QXNuNE8xdkk5MGowZ25lNm5NdkxadkVKMml6Zw?oc=5",
-      "date": "Tue, 15 Dec 2026 15:32:50 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPSUJuWXZQN21JZ004YXM5WUh4SnltMG42MU55amdnTzNWbHVEZWxNUm5oNmJIQmRYMUx0ZGRiMENBWUIzR0hKNU9FeHoyR1NFaC1sNjRYc3hHMVhjMG5PWFo1WXpYeENiN25QMU5LRzZ6VXAzdVc3NFlaTUpHYkpScFhVeHlHLUc1TVpmT193M25abk0wUGd5WEI2TlYwY2VFdE9rLTFBTnRpbzBoTGoxNTJLOG1qZ190MlVMYjlEQjk2MDQyQkJqbXlHTm1jWFI3Q3ltVXdkOXhGb2xMYnVIX3B4RDZEV3VWMjVoNThRV2tBaUljcWZseEw2NU43NmxfYm00WmhHNklSZFRzeTBia2tyYk9zQkh4MWdtenpqeDhMbUNzUHJYaVBpcVNYbkhLMGRwWTFCRmttQQ?oc=5",
-      "date": "Tue, 15 Dec 2026 05:01:05 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Avec des vents allant jusqu’à 300 km/h, une tempête va s’abattre sur la France pour le début des vacances de Noël : la Côte d’Azur sera-t-elle concernée ? - Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWGRZRjNrV0tpZ0EwR0d0dmJwTmRjR3Fnb0xsQ2J0LWhxZG04ZG1jWTNrSS12V2tVZmpoX3NqZVk3TEppYml6UkFucFgyM3pWNVZaNVRKaW45ZnpxN28xQjk2UnJCUFNhbGxSRjI0bmF1bktSNy1lY0c1TmNMYnpCVGVyQ2syNkFKTVRfUGZfZ1VtZmRXSS1RSkhhZkt5ZGNmblVoR1IwSjduRVlGVkpYREhTZ2dNSnpicDQ2LWsyVjRQaWdhMzYyamduYXR3VEZpelFOYzRNRmw3QjFlSXBwRTVydFVSazNKQWtWUjV5cDQ3YlN3cUdWejk2WmIyQ3JWNWdrVmI1LU9sQVJ5bWUxRjFDV0ZQVEN3VlE?oc=5",
-      "date": "Tue, 15 Dec 2026 17:05:07 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "L'Europe est submergée par un \"tsunami de cocaïne\", alerte une agence antidrogue internationale",
+      "lien": "https://www.franceinfo.fr/societe/drogue/l-europe-est-submergee-par-un-tsunami-de-cocaine-alerte-une-agence-antidrogue-internationale_8330814.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 15 Dec 2026 21:36:38 +0100"
     }
   ]
 }
