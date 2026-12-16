@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-16T19:34:30.977106+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-16T20:24:00.275060+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONDZuWUMzNk1leDUtMkFJRzNjaHBzRFg3NGFMS2ZvRzZyaVV6ZmxlUjQ1MUhUcEhqZ0UwNy1HTmJtaExabHZTRnFBYTVJMWZZNGZhRkNlTmlSczhqMFdqWjVOWlFQUFRjbUJiVnNHRVFtSHp3MzE3b0pPRkY4WWFfWjBMY2dySmxoSk1mVjh0bVFOUjhGUG5PNnA5T2FDR0w3cEp3c1ZpOV9kd2xVbWh1VkZCMzVTUkhCVDAwajNiYm85aGRkZzNsblhHSERyWmlpVlY2Ykp4M25ld2NxZHdOWXpnS3BBZXRaQjBKNzdYNk5fQ0lfcVE?oc=5",
-      "date": "Wed, 16 Dec 2026 16:30:38 GMT"
+      "titre": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas",
+      "lien": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 16 Dec 2026 20:52:24 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Procès des assistants du RN : premier round pour Marine Le Pen devant la Cour de cassation - L'Humanité",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZGZsbkJRM2N5M3F2TUg1WGEybVdJbXZxZUFlZTZKaGd3djVqNXhDZ2tXTzdZRG0tWGF6dmJJZ0hwd2dhNnF2V29XTVgtUlhMeVJ2V0NmcmdCSXUxYlhZVEJGdmZHeF85Vkp5RXBrV1IyY19fYUVndTdIckxNUmo5NFF1VF9rRHRKVk9aWmZXVmluQzlwNWdVOVlwRHVfcnBoTUtIOFk5SjZqMWJvLTlYLTdMRk5yaElIWnhFQnozNjAyRkxuYVBNd2k2bVM3dnFI?oc=5",
-      "date": "Wed, 16 Dec 2026 10:21:07 GMT"
+      "titre": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+      "lien": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 16 Dec 2026 20:45:42 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "DIRECT. Présidentielle: Marine Le Pen estime \"crédible\" le ralliement de Sarah Knafo à David Lisnard et le désistement d'Éric Zemmour - BFM",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOGZzLUQ0ejgtbUVGQlFWSmM4eDRzcjN1LXQ4bUZiaDluaS1wdmZPZlN1LXBrWWpMYkZqQ295aU5NclJfNDEzX1F0NDJSUGJkakpIXzRFVVRQTjAwX0pROFltekxVTV9ZS1d2T0xJUzk4S2FQWXpzeThDZHZZdDZzVmhuRG50QnNjSkdjYVppOGFDb2tmSURFN0w2QW5lNmdaWUc5YjRmUjlmd3FGYW5UV1NfNmpiZkFiZXkxVTdSX1BlNlpWS1hvdHVrUjJsM01nUnN4ckpQY3VqdUNOVWFBZE1WRUJUekE0RFhDM2J4empkal9uUTB5UjNDX05oOUZRcGZ4Qy1ETnJKNk0?oc=5",
-      "date": "Wed, 16 Dec 2026 19:17:49 GMT"
+      "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 16 Dec 2026 20:30:13 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Une alternative aux Patriot américains: Macron annonce que le système de défense antibalistique que les Européens développent avec l’Ukraine effectuera son premier tir début 2027 - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNOGJBdnY5V2VkRHJ3MFNkMkFzV25jTjdoZGk3cGRhZGZMeXBGYy10NGNvRk1ZUzU4d3lpT1FUTGRCdTZHamYzZ3VJSGVjd1RsRDVqNENCZmc4M2lPbG40eVFDTllwUTRwQ1RiTWpNRks3d0JYV0ZlTE1qX1k0emVmS0pCcVBjZWU4VERWbS1oaEpDTlFiSGFmVm9ORXBWcUxTVkFrZVhZY1ZKTFhDYmVtUWVNY2JBbjZIQjJ4bE91MV9uTEVFTEFnZFd4aUpmbHBvRDNVWnVwNGxPWEM1RlJ2SzVBbFJtUHFqS2tKODF1b2dUck1DbFQwZ3EzY3k3T1VVNVNrOGRONDhHbFpHTktleFR3VnMxWDBxNVhvUHVZRGV1QWR3RXp2dkJOUWVzbzE0Ql9DMmpBNjVtOXFWNkxzclZJSDNYTEc2azVCRXJhdEFsUHBwc0FqSWpfZ1Z1Vy1pdnp5Y28xT1A?oc=5",
-      "date": "Wed, 16 Dec 2026 13:25:03 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n’a pas décidé si elle défilera - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSHQzZzRrUEZ3TENxc1R0TWFURkt5Z2l0dlJxczgzUVk3cUVVbllrR0hldU5ZV0RWR2lFdlMyNUtoUS1icFFWSkc2RXJKQnF5OEE4ZnBDaTBWWDFDYXZ2eDI2cF8wWWNQWVN3OHlvdHRGb2JfSUZNcTVWdGx6WHU2ODZqeF9pbUl3bXp5eEdlNzZKTGJ6dHhNSVljb3A0TUVIdHBfZzNveWcxZ0R6aDRhWi1NWXQydXF5N3VWeXdFZW1WODBidGlnWXNXZWxQWWdvVFd3UEZVcE9WZ0gtLXpxeTZCTkE0NG5fd3NQUG9CT09vbWd5SWFMeUFBckhnTUE2ZGltbWR4Q1lZS3RndThKOXZKM3BBd1hINGQ0eEhrb3BMYy0wMXc?oc=5",
-      "date": "Wed, 16 Dec 2026 09:15:24 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Vincent Bolloré risque dix ans de prison pour corruption au Togo, le parquet dévoile ses réquisitions ce mercredi - France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNmhnaHVWX1hRSko1UUdtcXZiY2w2YjNBVWRSN200WkxZcmd5WVd2RjQtUjdHR1I4YjZYRnlMeHRyUVYwdG5INXRrSWNCX2NLWUhqejFSc1BxVGFGSFVVS0w2aXgwTldPRjRXSjhEVFdMUFdGRHJBWGxETThERXNPRm9yN0dYTkswM0dicm5ldkVSWWRwYW5WS2RFRUkxN1ZjM0Jjb0Z1b3dZaThSLTdwQTZSdFZ0RHBDNWtsOWlyWU9CR2cxNGxtVy1yVE1acWJtNkRpU25QNlZ2QjhwY3RrQ1Nfc2NyWWw2LWdXaGhjcE1aOVRhS0xNNE9fSHViakZZZmI5NE5mc2trWnE1djBuWklRc0RUY0JHMUZMOUVVblY?oc=5",
-      "date": "Wed, 16 Dec 2026 06:56:13 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Les Français ne se sont jamais mariés aussi tard, se marient davantage et divorcent moins qu'avant, selon une étude démographique - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMExrelYtOFJJNFU0NkpNbnNERmRDRDRpaDNXZG91SEJnUnZxeWhWR0ZUTk5CVHpzZU9BenBRUWhNTVViOWJuYl9Kb2pTSk84dW9yQThmU3RlTlAxVzl1OUZqX2pDanNNdGdhdlZyaUZ4TEg5RmpIOEYyM0RjNmQxcDhmYWU3MTBORXZpZ1BfN3dmOFBvRGlLZDJzTElOYmt1aVktQ0xvMmlUNWVEMU9ZYTgySmMwVUczQkNKYmU3ck02QzlINkZiT0VDeDZIZU1OU29aUENsTFU2WWprWDdBU0NfN0g4VDBPSFo3YkV6LV9nZzliVVducE4yb29CSXFvM2M1ZDRn?oc=5",
-      "date": "Wed, 16 Dec 2026 06:51:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement vise une application au 1er avril - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcGo4WVVDRmtkWWpaa0dsdjVQT3FCU1hBZFF6QzlWTzV2aGw5XzhrdnB3Tk9CR0c4by1GXzVMX1Y4ZFpWeTNXU3djcG9ORFlJVnRhUVBySUhEcHg5TUlEMmg3WnJKUjNzWWxTWEQ5d1pja1g4QUpSTVFqTm9MNVpJRk9DLXVsRWR3ZXI2S3RyNTY1c2JncEZlQm51UmZyMTFGZkJtZXo5U0xfa0Nxam9pXzE4X190aUZEbGEwbFRreXcySkY5LVRucjZvZ09ITHlSYjAzUmxJeDg4STNFRjBuRkpydEpZZFl1?oc=5",
-      "date": "Wed, 16 Dec 2026 18:26:01 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : la percée de Lisnard ouvre un nouvel espace de conquête pour Glucksmann - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkd1SVZ5SGgzTlNlRDBzbV8wZ3UtVGw3NWNlOHpETGFUNW94c2VQVkFNN3lidVZEbFdaUjhaZERsb191Sl82RlAyMTd2QU9VaE0tNnVzUmJYeXVpWjFSa3FxX1Fic3dDZFl6ZnVMZW5yQnNJdVh1Q2lESXhjOWF1LUxZb2RqcjNZZXM1NEljZHpIR0daamRmd2ZNdkdmaEhsVGNWNi0wRkNuZmx5UFJubEx3Z2I0T2R0Y1hDZDBFbnpScjN4cXM3Y3RIUFQyY3NNcVRETWR3YWFpdEt5SGJfMDZn?oc=5",
-      "date": "Wed, 16 Dec 2026 16:42:29 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "L’un des plus gros narcotrafiquants français relâché à la suite d’une erreur des juges, la chancellerie ordonne une enquête - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTW9BbFVFN0Rqc3Q1V0ZNc2YxMXloT0FfSWU3UGJiVXZ4dEY3QW50Qks1TmpiUmYwXzFZbThhdU5YbExsZkZnSFlQbjVERW1XU2xDazF0Z3NqU19uUjF4YW5SbkVoZTNiVk0zOV9QeElrM1o2d0hNb3h3UEZtdnZnOEVfeTNOZ0h1THRFa3VIWlhzNkdiT3Q1bEVJRnpIaFF0LWFiQWMxRE1IUGU5aHB1QjQtR3F1RENmakY2aTB5ZlIyMVlVU0Jka00tb3NJcjZVSzFwWHhFZ3Y5UTlNVDZNVnNHTkJjV1Z5?oc=5",
-      "date": "Wed, 16 Dec 2026 07:58:27 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+      "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 16 Dec 2026 17:17:28 +0100"
     }
   ]
 }
