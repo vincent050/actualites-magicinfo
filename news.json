@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-17T22:56:52.670321+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-17T23:06:25.244584+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Etats-Unis : les Républicains bousculent Trump au sujet de l'affaire Epstein - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1V0WGdOWVJCYnk2YU1zNnhQQWRib3VEOWtvTWFKMVJUMjNYa3Q1a0pYTGo3N2J1LWhRLXpEb0NiVkxKdHNaT3JqaG44d2NzMVVIQmZQVElHYm0teWI0U2hIaVEtajNTTTB0NW5iTTlITjRrSklOX1FGMzYwTWk5c2ZOM0ktM3gtWFphaDVBVjRJYWVKXzBmM0p5VnJneGtGUXp5WF9MX2RaMi05cGJEU09OdlhtR3lZeENSZjVvWQ?oc=5",
-      "date": "Thu, 17 Dec 2026 19:53:40 GMT"
+      "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+      "lien": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 17 Dec 2026 21:50:53 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Le gouvernement met le paquet sur la sécurité en vue des manifs de samedi - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX3MzeTZxMW1ocUMxeFNYR1RKanlEbFhZd25Nc2NGOGgwRGhJSW5Qa2NFUENYeXFzbzJqbUV2aTE2S0JHb21WbVFqQi1oOUQ3MG9VLTlLUmhJckM2MzNDb0dDSFBpU2xTVV9aclJlcXg4VW92NFlRZU5KZTBtYTdBR0FwRldBT2tlY0daaEpKOWtJd1JBRkNZYkZkSlhfY2ZqRDRaemlGNEtjN05hWW8wYWQ4c3hYSlowdmdyeGl5T0YxUjVGeEI3NGg1Q1JkeHQzRkQwbzl6LXZJY25VYWk2Q0hB?oc=5",
-      "date": "Thu, 17 Dec 2026 14:54:00 GMT"
+      "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 17 Dec 2026 23:59:23 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Hommage à Ginette Kolinka: le RN porte plainte contre l'Union des étudiants juifs de France après des collages sur le siège de son parti - BFM",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN1RMbFBGaWExd0YwWTU2ck5WOGt6QjNBS3hSM1hXZmFVUmlrT21rM1dyNlpyQWo1aVoxRmhqTmVlbXdqZ2RNWUNZMi13cEFRR0E4OWVad09RS0Y2UGdOeWtJUUFJeXI2bzZMTVJyZkRqWlFLc0hvemlLNEY5QkRqYmRVREZWWXlEckVMTS1qVFBneWFLcC00OVd6UTVyNGNLTXJvOExyWDJCM3hWYm1Ndkl0RXRWTm1KRU80bXRUY3kyS2dGaWpxMG5MRW4xNnJMQTY2ZVJuTjBKSmI1MHN1LUNZbnZHRUFBdXdfOG4xMmo3Ry1NZTFtY0dEV2dZanpjNFFTLWxlR3FaOE9HQkE3TzAtbE9YUEdMSDJSV3daZVZKTmhTR2VsOTFhTQ?oc=5",
-      "date": "Thu, 17 Dec 2026 13:55:52 GMT"
+      "titre": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
+      "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/onvousrepond-course-a-la-presidentielle-pourvoi-en-cassation-decision-du-conseil-constitutionnel-notre-journaliste-a-repondu-a-vos-questions-sur-les-prochaines-etapes-pour-marine-le-pen_8333844.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 17 Dec 2026 19:39:00 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes - Libération",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWjRHeXREcEUzd1FvcFFseTBBYURWc3ZqN2RRdXRDYy1YXzVXclo3U2h3dm8xcEw0UlpuUnVtU3hJY2dnbGo5eC1BZHVmU2N1UExNTG92OXhFZ25yU0lsa1RVbmVsOGpkME42ekF0N0RSRkJGVm9LaDZlWVAwU0I3aldpM1B5WkJrckwtSzhBSzFfMDRMOWRMT2JjRi1aR0dHVFZZWjhMZi1vOFBzeVIyLVdScjc2eUZucWY0ZTBoMFMtdi1ZVndkZWJ2anQ1c3RPRUExbEV1dE1OSW1TWnNQMVh5X3dRT3JablVpb0hhT0R2TVJJ?oc=5",
-      "date": "Thu, 17 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Jean-Luc Mélenchon craint que le parcours judiciaire de Le Pen « pèse sur le vote » - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVGV0ZV9MTE9VN0tfS1A4MTFJc2xpcmNJYXZRMmt2akp0bmdyM1VkemNEMTAtdFQwaXZyTXp6a0g2ZU5hUVJWckFjaklMRTJ4eEFMVDNtUXNhTlVoX2tvZzJZdUV6a3A0MHg1WnpPVEJ0VTdOOW1BNzdZUlFwUlRkUFpXSWpoVnJlTW1PSHpNTXR0d0Vrd0NhejJMRE1ia1hZWGh4dEpyT2lfUmgyNTBzNGhDYjh6LVI1YWZ5cVlZTFhqS2tqWk0zUXNNMlU0OGd0MzdqUVlB?oc=5",
-      "date": "Thu, 17 Dec 2026 11:00:13 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel - Public Sénat",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONURvck5Uel9NSmw5QzBGMWsyRmF5SnRRSHk1OGwxSzNUVDZGR0I2YUVRX2VFSlFtQmNfRk1fQi1pbmhaNFc4Zlo3RkM4bHhPX2hOTmZidkYzX29mUkszRXZEVWFRY3pjQmk2WjJ6b29zS0NHYTQ2Qk82MUp1OGtabW1rV3JhRHZYYnQtVFprWmtETU1lVjgyOGV2VXpLZXRTZzQzTDVBV0hVN0lCUFZZT05YTXNUenN0aWFlamdiUlB3Y2lQeTJXdVZfTU1nUnlreXV4aTRDbnFDeGo1aDg4?oc=5",
-      "date": "Thu, 17 Dec 2026 16:18:10 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le Parlement rend imprescriptibles les crimes sexuels sur mineurs - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1NqVG9UeTBadC0zSFgxMXFtdVVyNzhMelV4aVpSQ1plQUU5WHI4a0h0UWtLVjBVQmJja0hna1NMQ3NZeGZ4VUg3Zld5aDU2TTBEZTlFYmFEWTg2aGdXQnNCdWZCMm8yd1ZuUXJXN0hsNHhxTUpqYkp3UWNRQTlIZ0QxN3lSX0ZhMV9MbmQzMzRRVFA0S1JWcDZlbTQtUG9mc1dIWjd3dDRtUW8tb1A2d2NoZ19Za1NP?oc=5",
-      "date": "Thu, 17 Dec 2026 10:53:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNV0dtOHdyeUgzU3hSR3FCT29qbV9IQXZmbnRxT1paeXFJaWJDSjExUUtYYXVRa3dBRk11Z2M3OUlYNEdCaVlHTWwyMXpma3VnblpZR1ozODVOWmR4bk85bmx2eUlSU3NOVWw2empEak05aG1TTHo5SUttcXkzXzVvQ2dTQWtFalJ2V21RVkRRSExObHU1YmdJbGNfWElRbnUzR3JtaWd1NkFVTklVRGVuTUFzQjZJWFFkTDlLVkNpVEpDYkhwUXkwdXpXN1pmRVNCNkV0Z3BUVERQLU1NRm8zQ3ZneURuRjBNTjhBT2JlTlBNRjM4ZHM2SUdKZFAxX013OW8yN09GOWFDZEtSMmNWMnhNT2xoYjFjc1dBOWxkWlV6UGJLd3c2bEhwN2RnUmRnd2d5QlVLZ3o4OW9SMXc?oc=5",
-      "date": "Thu, 17 Dec 2026 15:12:11 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Ils ont été réveillés par une centaine de CRS » : à la fac de Nanterre, les étudiants qui occupaient le bâtiment Ricœur ont été délogés - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNN0RJQ3hDdWNHdkdwVVU4QVdsOUFtM2ZsOHNXdUtqOU9Na0lUMnpNWk40d200NlNLMWJ5NC15MHZKQzB1cW9ObHJZN3pSMmFTWHVqSHdwU2g2Q05TVzZ6Z3h2Mk9OZFZFUTJNMDFjQi1Ed3lRcEFKMEFfZDlCTVZoU3NMUTVMZkx3Z3gtY1NpbVU5RzF1WEplVm16Nmk4RWVfS3lEYjdIMF9JU3NtVjZWR2FnTmsyaElTR3hiVVpLZ1BxRjhRSWY1Znk2OThGdXlJSl9QamR1WVdiZ25yeDdlREZXUWNuOW9JazlLNHI4NFdyZGxWV0RKWTYySndSaWttamFQcXozSU5yekM4dktORy1hUXlUUmZSRHc?oc=5",
-      "date": "Thu, 17 Dec 2026 11:18:45 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "«Je ne viendrai plus te voir à Noël» : sept Français sur dix choqués par le chantage affectif de Mathilde Panot - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUUMzam9JS0l4LTJkNkFBang0cG1GcjdFOUFMRFVjVVFKb1VzaHEzbXNEQzZUWXMxaVRQMWpLQzVtNmFoUGt1dWF5RXV1dDl5QkFEOHVrZG1ZTUR1TW1RVTEtWXFTMW9Wejc2SzE1ZVRFSjY5NzYxaVZ4dmpLZjcwaHZJTE1XVGhYeTFvRkZjN1M5RXpwUUViQ1QwX1lwelpNc3dUbU9QWlBMaU5uUm1CVW1qWm5XQTFfNldaQlR2S3FrTDlKNGlWcjRJT0JrWVNoSkI4YVR5TE1VcU9uQnpDaEdUTHpNRE5oeVpXeTVlLThMbVVUZ1dBRS13?oc=5",
-      "date": "Thu, 17 Dec 2026 17:14:34 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
+      "lien": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 17 Dec 2026 10:41:57 +0100"
     }
   ]
 }
