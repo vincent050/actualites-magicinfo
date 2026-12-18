@@ -1,26 +1,35 @@
 {
-  "mise_a_jour": "2026-12-18T15:23:09.764074+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-18T19:17:53.523907+00:00",
+  "items": [
     {
-      "titre": "Budgets de la Sécu et de l'Etat : les députés entament l'examen des dernières motions de censure avant l'adoption définitive des textes",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 16:12:44 +0100"
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
     },
     {
-      "titre": "Mobilisation du 19 décembre : \"Ce n'est pas la journée pour créer le désordre\", prévient le ministre de l'Intérieur",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 13:34:18 +0100"
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
     },
     {
-      "titre": "Mort de William Sheller : six titres inoubliables de l'orfèvre de la chanson française",
-      "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 11:21:16 +0100"
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
     },
     {
-      "titre": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
-      "lien": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 16:06:22 +0100"
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
