@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-18T08:39:38.160610+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-18T14:42:36.535289+00:00",
+  "items": [
     {
-      "titre": "Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 08:01:02 +0100"
+      "source": "Google Actualites",
+      "title": "Mobilisation du 19 décembre : l'interdiction de manifester en centre-ville est \"une mesure liberticide\", selon l'Unef - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOWctbzQyRDdBRDc5bGlzZkNwSlRvRDBGX3luQmhIeVdkekc5c1o3UEx6aEQzV3M2dGxGY1dFNWJNTjQzOExoUmVjZzNkU0xzaFpZajkzVTJQNG5nZkl2QmxZbXlOd004VHpSS2UyYjFVSXVuUDhQbHVQVU5xdVgxM1pGamY2blEzektfdlIzWWVRRE5xS2lFd2tlaXE3ZDJDR3NNcUVObTgxUGNtU3VzN1RYYnl1d290Z19POVMzcTFBN0l2d0RiX2p2bEQ3dWVSVklMTTBSRktnWjhrV05FTHR5QVc0d3hfRkhjN29LUVRwWmx2NS1PNDA0VGJSVGY2bmFhWg?oc=5",
+      "date": "Fri, 18 Dec 2026 06:34:09 GMT"
     },
     {
-      "titre": "En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : \"Quand est-ce qu'on vote ? On ne sait pas\"",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 08:20:21 +0100"
+      "source": "Google Actualites",
+      "title": "Le règne sans partage des républicains derrière Trump s’achève dans le chaos le plus total - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa2wwNGJXZmlzZFppdEJmRzVCTUlJQWdQMjJBd05NZUdDVnVZUnhfeHdhbFZ0R1JqSTZOWXFDWk5LcTNsQmJpVllYOEhmNGtveFVSSjFLcHFSMl9ONUNfY0piUFJZdUJyOV9QRGxuX25sMVhENWctV2NrUjFzRUJxa2dzRGxBN1dVeU5BNVNaUFJBM01rQVNTTlZmNU9XSHhPZFh6X3AzSDN1dVZ6ZkMwLUxtcnNEeV91WGg0d1BhQTR2aGxHQ3ZuZWtYTGk5eGZSWnFCQ2ZmV2RNTmRLQVpTMXc0Z2ppallfSEE?oc=5",
+      "date": "Fri, 18 Dec 2026 08:54:04 GMT"
     },
     {
-      "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 08:14:04 +0100"
+      "source": "Google Actualites",
+      "title": "Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQM05HZ1JKT0JVQUlGNEQyVjd5a25GSUpwNjNYeTBZMjNuUER6NXRWOWdxbFd2a1VNQk8yMHlNNFQwT0p6dHliSnBhTlE0NUxWZnE5bFF6NlZfVzNhYVdOOGtTV1p3dndaaFJha2ljWGRhREVkZm9hb25iQndabHVnN0lLdGJyd2NUb1ZmX1RKeDgzeUthNWVGbjd0akdlX0VhN1dlSzhUNE5tb3FHbHhjeXRibXJtZkt2dF9jeXdYbER6MWNTT1MwQXoxYjRybE5sT05HQmdpTEdfVnJnWWJseS1tQUtRQ0hVX3FLY1NPVFZaWmNMZEEteW14LTUyQTNmMzgtNXA3cUUtUzI4?oc=5",
+      "date": "Fri, 18 Dec 2026 12:08:12 GMT"
     },
     {
-      "titre": "Le ministre Edouard Geffray ouvre une enquête après des révélations sur la participation de lycéens français à des activités de l'armée israélienne",
-      "lien": "https://www.franceinfo.fr/monde/israel/video-edouard-geffray-annonce-l-ouverture-d-une-enquete-apres-des-revelations-sur-la-participation-de-lyceens-francais-a-des-activites-de-l-armee-israelienne_8334639.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 09:19:05 +0100"
+      "source": "Google Actualites",
+      "title": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQX1pxRVVvc1ctd0NZamQ5WVlHTk1JcmVVaWY1WEZET29tOUVCY3d0Yk9Bc25kWjllU3RGNFUxaDBCQjBFQV9wbFU2TlhtcHRDOTJBdzktLUhDZ2U4aVlrX0dFMDBHYzNjekl5ak16azlHdk1fdVdVSEV4UExqNFEwNjBzaHZMUVhQbWpvSzFrdzFQejZOS004TFhtLXFOQnJOdmVuZFNsb3djbXhlNGU1aWMtTjBWSEJvTlFHTE1wWG9Cd3dGdWlyT2NvOGlYZXJESHVCWDYtMGNDeGR4cGhER2ZHUV9rdDdmSmlsckpacnR2ak1MblBfUTctbTRseHFhSF9HYU5sWUEza3pRV2p1ZkNfeHFVV1VENEp0cjgyU2dTanB2TVZtU2liekxzbDVZNkU3cVVR?oc=5",
+      "date": "Fri, 18 Dec 2026 14:33:17 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdzVhakt1N3RXM1pBbFdoTXZFX1pxYzNIN0VmQURld2ZUR0NvY2tzQzE4NFkwQzFiYVU4Z1hxazJlUXlrVUFRSUtEQWdmLTkyRGh2OHNPcWJ5eHg4eTZkdmZkTDhvRk1qU0g2WWNySk1DaEdhakQtSG8tTVUxcUx1Y0w1OGdjZEhmTTdOb0ZseG5JZGFsenVCSl82V3daWDZLc3JEbFJuRVd0MkZUSnFmRkktTlR4QTQ1Tlo1SmpaTjJFMVlYSUwwSXFmTXoyT1dJdEc0OF9DS3VSbjNQakxfQ2tMdWtPcURLODlmdDU3WmZYcm1aVUhxRkRVeERwd1M1aDI5RjdoUExWOTRHR2NqMHg1bUgyTUZXVGhwMXFRVkNoNVFNOVRn?oc=5",
+      "date": "Fri, 18 Dec 2026 10:55:53 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "«Prime à l’irrespect», «délinquant notoire» : le potentiel stage d’Hamza la Douane à l’Élysée suscite un tollé - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbTdLekxpemhNVlhodWFZOWVUYkhUYzVEXzRES01DbGsxclpQMHA4cnNjYlVKVjYxbGdvaGhzcGxhYjlLMVpDVFJOZU1vMDU0OEtNdEROclF2d1JVWE9uYVJOR1lsek5UTFVvak8wNmN6dWxtbTlSb0VaejkyMkxMbkhGTTUwTm1uVF93eVNrYm8xc0R0MjFlUGk4NHRPbmF3MUZwQzZ1bFVoeXBXSW5uRS1OZDRvUWxKSzROcjlSUmpYeVdOZk81aHgwcTQyUGZEOEdpNWlfbmVrZllTYmMwcjlHaTBEMS1xajQyZ2prM0VGMV95NldIN0FZTWxfcllzS3ZRX0JTZkUwZnJYSHc?oc=5",
+      "date": "Fri, 18 Dec 2026 06:50:52 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Tempête Diane : fortes pluies, rafales de vent… Plus de 50 départements jaune en vigilance ce week-end - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUkNCWEJ3M2JKWEplTy02YVVkeGZWR1hoUkY1RWU4Q0U5aTRta0pKQnBLZGx5NEUySHlXVmFpVHNzbGQtUjBXT0thTDFtU2tETTduZDVmclVRc0M1b2dUYngtTmUxa3VvdUFhZldrNVhqN3Uxa05nNHJrWGx2cnFuZkYtZm1MRGtHWUdEdWxQSFBaQWlSdWRkTzV6YXpOMHRNa3pONUdrUkJnekRrZHV2OHRQY0ZqVlJCalpUcEtsNVZyell1bkxBQ2dPREVnLVJkdFpOZUQtVnFSSUpaVkNHWVZtTHdEMnFaZDR3WUJkY19GeGYyR2w0QURtOUJqWGMxY2VydklMZw?oc=5",
+      "date": "Fri, 18 Dec 2026 11:54:07 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Accusations d’antisémitisme et de xénophobie... 48 % des Français jugent le RN dangereux pour la démocratie, selon un sondage - BFM",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdUtnNWIwYUk5LV9UWHJVYnlDX0lqQ25zVlIxbXYzTV9WYmhSRVhCMEpxemlyelUwLVdiajNocVVkc0lvckF0MlpJR3B5ZklEeDRGZXItVXVEbzlwalM1XzJjLVhTRlhSb3duZEVvZTBiYVE0Z0pjQWJPRngzQ1dWU20xSU9vLXh0UzZSNnYtU2REMW1wQ2N5VnJGZU56VkExTHdMZVdRbVlfOFA5ZUZITlJGamExdUV4X3BDYkF1bk5QWF80UGplZ2FOeE9aLVNFVzBiNDJIeDhicno3U1R2UEZrYTV2WUd4ckJWSTYwWkFsVFdmaWJKeEJITWhFMy1rTUhEWk1Jb1dlR05FTlozN0tTQXQ4Zw?oc=5",
+      "date": "Fri, 18 Dec 2026 07:19:37 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "« Tentative de viol », « La Fiotte »… 250 voies d’escalade posent problème - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVVWdHhaaGtzQTlQWXU5SWZHc0VCODBXbWNNS0NURXFNRGxGR1BWc1lCTUhZcmVDdzJmcjZfWHhNdXBoVURrN2htaURRVmhtazM2bi1BY0dzN1dUZmFUQkVLQjRxR2tvRTdUZ3hFbUpWT0NCM0Fxb1h1OV9vZ1hpRXNOTE9fTmctendFU21CaW8yaUNQWXhqRzFlN1RrejkxZk4wZ1ZhejkxNk5iZXdjeFFPZ1VhODhqM0I4a3ljSUI?oc=5",
+      "date": "Fri, 18 Dec 2026 13:09:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "« Pardon pour le bruit » : l’hommage émouvant de Jean-Louis Aubert à Ginette Kolinka - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2xmakJrSUFTV0hsaWh2OThXdFBUOEJNTEhjWjRuR1BFdERwMnpXd0RTX3piM2RyQTZ0R1dIZTlpOEt0V3QtQlFYZ00xYXZpeS1BOWJHQW9tSWNkWkFITUtNYjA4NlJDS0wyb1M5QjZNdDBKcl9DajVJSlIxRU15bzRZeGR2SUw1MmZCYW1OcEE0UExUc2s2aEg0YXpLTzQxTUh1bUh2SU1lTWt4T29WQ0NYeC1ZSWRzTG9Z?oc=5",
+      "date": "Fri, 18 Dec 2026 09:25:18 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
