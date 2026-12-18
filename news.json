@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-18T07:55:56.960370+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-18T08:39:38.160610+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Mobilisation du 19 décembre: Emmanuel Macron convoque un conseil de défense ce vendredi - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNUppVzFxOFB0SHd1eWdydXNxT2JQT2xZc2xXd3AzVlhoNWllSzRxUDJlZGVPMlE1TTZnNWNZNFlPNURjbGFiT3NvN1NtekR4Z2QyNnNqa2lwajJrd2QtWVdOM2VRNHdLNWVWeGhyRWI3U1RMVkRxWmxzNkNqLTRqVUk5RkVVTE52aGtNcVBJeTM0Q25KSTVCNThhek5zOGtPaVplY3A1UzZvUFZGYkNGOTJSMUlzeEIzckpZbmo2eTlxaW9rWW9kN2ZOMGlTYmlUckdQeGI0ci15UXVEYUJN?oc=5",
-      "date": "Fri, 18 Dec 2026 06:01:03 GMT"
+      "titre": "Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 18 Dec 2026 08:01:02 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Hamza « la douane » a été contacté par l’Élysée pour obtenir un stage - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTkZaX1R0UXRjMTh1bHhnd0pDb0U0Zk03VGNIdlk1YlFMc0VSSWJzNDVQTEh1aFY0Mkt1b2YxU2ZFLTVLbHVjR2w0ZGJya21KNTZnUDlQWVZJQTZMUzJmTUdJNE9hRC1nOUtCaS1WZm5ISVB0YzJRVGFrUVZGb0RSTVRhY09QRTV4c1pPTnVBeVRCNnl6UFlKb0d4OHczcTJ1dFRnM1BFR3hCaUpyT25IZi04S3I1VVJuRWlHTEo1MWlMRlZQcU5abXpR?oc=5",
-      "date": "Thu, 17 Dec 2026 19:49:00 GMT"
+      "titre": "En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : \"Quand est-ce qu'on vote ? On ne sait pas\"",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 18 Dec 2026 08:20:21 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et en imposant plus de transparence - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQQWU0M0MzMDdwNDhzWHVlQzB3VUx5NG5VbGRhTzNMVlA4eU9WYTNHZE9nLWZ6TmxyaUdvTzJhaGRCS2NWb0ctaEI0THZSakpSNEF1R3BiVC15QWVqTzNTVHBNSnhNaVJLWmJKbVVoMnJ5T25fLWxDMnhneGJSNGF4Q280QVRrWENtZkZ0NWF2RTBSanJ6RkZUNWRTNXg3SDRKaDlOdF9keTV0R00tQk5zZHhkazU0c0s0TGhaZGw5VnJHZGhHcTV3YVRrNGx3Z0w2M1AzRC1mTDhheFQ2NG14eHlxeTd4dUNHdjV4NHdQbU5SM0oyX1Y3OG5zVUtSSUNyWFgxZUNCT0huWjk1UEg3MjJxcEw2SDE2Tl8xUEJB?oc=5",
-      "date": "Fri, 18 Dec 2026 07:41:16 GMT"
+      "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 18 Dec 2026 08:14:04 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l'offense insupportable » de ceux qui ont voulu réduire « les chambres à gaz des camps d'extermination nazis à un point de détail de l'histoire » - Public Sénat",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOaWVoY0FrWkxpaWMtTkxoM1Y2bU8yUHJLNkExMjcxd3dnM2RrbUxxQ0ZwTVBZQ25SdHR2SElyejlJRl80djN0bTdmbHpkaVhETlNGUUl6VElyMlR1VzJOSTdMZkZZVUtSYW9UOUExUVFucm5RMnYyODdFTnI1Um5zSXd0cTA5Yjg5b00xblVtLWhrSjU2SDJLbTlvN1JhdGczRHZyanVDSkFndmoyZG84YmtfVGIxQWZUUnFDTEcwa2tjdHdTbEgwS09NUElyTDdET2g0a1hFYUVrRG9hcTlxR28wX3VnWHF1OVZieDBEQTBjYXk4SWNoYU5FVk03VnVBWmxrTGt0Q2M0UjQ0RHVpZnpPelJHM1hFUXhpT0l6eFlReFdrVW5kWl9qekJudWlOY0FCOEd1RVNHZw?oc=5",
-      "date": "Thu, 17 Dec 2026 12:32:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Toutes les tendances de notre compilateur de sondages, à quatre mois du premier tour - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdm10RHBzaEN5SXV1UFN0YWtxcWszeWh2aXZqLUlkNFZ3QTFMQjFpei1RSVBzQmRfZjFPN0FNeE9rc1I4cHB6dzk4aHhxUWVtNHFEMXVWaUZxY2p3NGtjOGxKZzdVQll5OHpCTFFPbktvUUlKWTU4WkZ3bEs5cVNxdmd2ZGc3X2VXZUFjVHZUSUIyLTQ2T1E2UnJkVVVRTHFsUnVheUNBNHQ4dXl3Y0Z0SkR3d0dNQ0dMM3pWU0hOZlJyaGJ6MzQtZ19hZnIzaGxQWEVBRkZQbFNUQnlYdDVzaF96X2lPRE94VlZjMkNhWVo2dkdjZ2c?oc=5",
-      "date": "Fri, 18 Dec 2026 05:00:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Jordan Bardella n’est plus un atout » : l’image du président du RN chute et contamine Marine Le Pen après ses propos antisémites - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQWm1URDN0cXFEMVlHR2pKaEhKbG80Q2hVRV91dTZoanMyVmVJd0wxUU1OOVFLLTZtVDNwY2NLMDNKcHJTV1Nxb2NJYy1nUDgyWXRDVUYxeVF1SElScnFsWHRGSFNrbFlrVG8xUXBMUmdvb01XUHUzTGk4d1lFV1pmUnAwcTFqZWUxdG9UN2U4bG51c1BQcklMSm84U0FTNEtLYlZCanFFc2o1emNnOWphWVZwaWE1TXVvWTNBT3pCS2YtVVNBOUUtaWI0M012VnFHZmlDSGI0cjVuQkdDT2VhdDlRUE5lNDRuM0xPTnR5UjNKQmZhYXlPTkc4ekViM3k3Ym9BV3VrZFE1LVVtTGJub2JYOGxOc2QxbkZyLWhxZ0MzUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 06:50:20 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Dans « Valeurs actuelles » et « l’Express », David Lisnard navigue entre extrême droite et droite extrême - L'Humanité",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQnFKcDRjUy02S25BN182aHFGRFJNdmlTRzhfYlVZYlM5ZlJmRzUtazc3X1p3X2Nnblg4c1o5TGRET1JSTFJ1MHZxa2NwRHNwalJIMzVIR1hIWkZuOFJER2RqUEZwTkNaTFZtcHFkQ1FlNzFUU1dyZG55V1Y1T3pYejZKREtsdDc2NWstQ1BJN1dCaGUtclN1UFN5Zng2b2VlYmpxYmVvN1ZDQ09NeTNKOEhydW1TRWhpXy1EQnMxRGRCZzBnUzFTOUdneEdRWTQ3bTZibldTZlpSRXM?oc=5",
-      "date": "Thu, 17 Dec 2026 19:33:31 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Et si l’on assumait la maternité joyeuse ? - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0tJVWN1NEZfUG91bWFuZUdBUUlrdUZFY1VRcmNWVXIzVkFSR21WVlA2bERuUVJONFdrNm9pS3E0c041azYwY2QycU9RaWJmd2w5N3NJSG5MREREWWZDd3AtQXhlZTF5SWN4R3JkdXBiOHpKXzNxQlhEZ29RWGE3TWVvR0t2UEFXU04xbTZGZ1hWZFo1NWRFaWI2aWpDNDk2dDlhSkZtS0hId2dKN1Zkc1g5NA?oc=5",
-      "date": "Fri, 18 Dec 2026 05:00:27 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Après le déraillement d'une rame d'essai sur la ligne maudite Paris-Toulouse, Jean Castex évoquent des \"dégâts très importants\" et promet de nouveaux investissements \"de 600 millions d'ici 2030\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU182ZnBkeVRxUFgyOThjRjNneDdXZHRsTlJOQUpkV1dSVk0zclA1WE9sTFppQWR1d3lTWXVGdEhWenFsMHRiakpJbVEybE9WWlpQOUF2dnRNT2NxdWFzRjI2LUN5cklzd2l5WUVIajl5NUFHbklVT3NGdUd6OVEzT1puWTJvdFBfcHI0b2xoWVVqNmI3UUpLODE4T2N2RGw2UXZkRk1hQTRrNVBDckE3bHMtb3hobUZhQU5YR2l2M0dUaGt5MVpCbU9KWVktNm5neS1aS3pwaVpvZUV6emNjcWdLRjJCNFpnSkVxX1lDZy05dkNub2tZSTdqZE5ISnZ0dWFHU1FxVFZpNGk4UnBqZFBJcjdDcERKQlA4cU1PLS14TEdxdmFFMmozZXVxREU2dl8wNWk2MnY2TEN5aFd0Yl9LWUt2Y29RNUVRbGVkWEFiclFvY1ZTTmJMaU8tRTRYVHdad1ctamRfN3o3STZEWHR1UnBQTDJsdlVGWg?oc=5",
-      "date": "Thu, 17 Dec 2026 19:35:45 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation sur Marine Le Pen - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSnZYWHlKNWxFR3JFeEVKc1EteXRDUGJ3UXQySlBOLUdEbjRPMjE2dHB3Z2JEWTdBZ2J0UzdXRWZSclF3dGtIdnVZcFFMQVdpZkcySnVtTGpRV0tDSzVVdTlETl9lcUVOVzItdnhYb2c5LWxTWHRrZmFUYV9NWDNubEg2WEhZbEdnWUttZmdDazBYdTE4ZWZ0eWhHZEdaOFRNVzRmSHpadi1qaFk1eU1RZWEwNk84UXNGUFZuSldlMW9NZlBrOFd5cDZCWmZEekIxNGRLY3FLUlJtbTFnM0NnYjFmZUoyU3B3eVVxQ0NtR3hDWTZKR2pzNFc2cHJYUzFvbGlOQWNSOElpeFppUUtmc21vUWUwUUlheWNmMnk4RQ?oc=5",
-      "date": "Thu, 17 Dec 2026 19:39:03 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Le ministre Edouard Geffray ouvre une enquête après des révélations sur la participation de lycéens français à des activités de l'armée israélienne",
+      "lien": "https://www.franceinfo.fr/monde/israel/video-edouard-geffray-annonce-l-ouverture-d-une-enquete-apres-des-revelations-sur-la-participation-de-lyceens-francais-a-des-activites-de-l-armee-israelienne_8334639.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 18 Dec 2026 09:19:05 +0100"
     }
   ]
 }
