@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-19T17:55:11.822353+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-19T18:53:24.078945+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN IMAGES : Manifestations du 19 décembre à Toulouse : malgré l’interdiction, la mobilisation prend de l’ampleur - France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUTE0aE1Vajh1SDREenJ5bU1YUlBvazkwRndLb0F4ODByYnhTdzN4a0h0RUY0MEdrRE93bjBGYkhveFVkZ2FBVWh3N3pwMTF2SFZ4WC1zaTJPU19nbG1lQ2ctU1dvUnNVNFQzc2FaR2wxYTFsM1YtbzdJN1hKMnJQV2lkU0N4R0JSUHQ4Vy11X3dGTnlDZEdGckxoM2hwVnpyR1pZZmtPWUVDXzJkU3c4aGZyTHNSRUJFTHFmakpwM1BVLWJJN2p5QlBMMlEwZzkycUZSZ3BUMVNQS3dyTGZycTNVUE43dGlzQTcwRnhHRkdsRTVFNVp2SWthNUl5djRodGhmNlY2bWNINlBmYXFRRXp6X1pTNm1naHBB?oc=5",
-      "date": "Sat, 19 Dec 2026 15:55:11 GMT"
+      "titre": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 19:35:29 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Bas-Rhin : l'incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDNtRzBuVnVwT201MGhsRnhkSFJuVmhlcUh1M2w4X25RYjg0Q2szT0FVR1Y0aF9keEJhb3IwT0tJSFQ5dElFWU4xbWk2OGc0c2Zmb0dTOW1ESmpYRVZtd29CQTBKMzJNWHhmekZadFFJcmdha2I4SEhxbFh4aFBjdlg5WVZqTExpeFQ2OWdRUGpOcmVSdHNMcWRQb1g2eFJqU0JpMkpIZWVwSmt2anJkcnFGeTkyT2lOY3d3?oc=5",
-      "date": "Sat, 19 Dec 2026 14:50:38 GMT"
+      "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 19:03:07 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Cyberbraquage du Crédit Mutuel Arkéa : le vol désormais évalué à 220 millions d'euros, le double des premières estimations - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTGpGVlk4OTJGcEtnY3MtUXFSTG01UXEyVHZYenZVME80d3BvUFRFNDN3LWFldW5Ualh0YWRPOWNsYmRsYVdJaUhNdzgxN0tSRC16eDRjY2JHV0NIVEZ5T0NHTlVWWG5Yb1dIUkpRaGRJdGFVbnhZeVFhbnRBSV9JX0lTNE10bjJvU01TSS01ang3b0ZSdGtkNGxkUkQyUzVXTlhZQkJ1dmZWY0NnNlExaVUtMFlKYWV1b2pGZ2pPRW11NkxyWDBHN3dLTHBBVEt2U1FtYXdiRnVDSWd3TjBCT1pjVndTS2lwR21iSWtOWQ?oc=5",
-      "date": "Sat, 19 Dec 2026 13:30:04 GMT"
+      "titre": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "lien": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 16:18:05 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi - Reporterre, le média de l'écologie",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYUpOZnJDa0pTZjM1a0VvTGdnbWJLNlg5aVRhWUJxQjlIOW1sX0pteDRkRzVTSVlycTkzT2sxZ1F0OXpqZWlqMk4tTnJybm5HSE5udmlRbWZ6WktrTHNkd0h1TUsxTHpnTkZFa0pVTmNpaXZVRnNOXzBCXzdxUTRLc214MFVZcnczWVk5SEFrLTd3bENhbEZzODUxVGNhVHlaYlY2dGppMVJ5clpJSzNOelJQbm56NVFERFJBNHN0dEM3YkwzNUhoZ1piWQ?oc=5",
-      "date": "Sat, 19 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Hamza « la douane » en stage grâce à Emmanuel Macron ? La polémique pousse l’Élysée à répondre - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLW1VU01meVFOR1JtS2V3QXFkSWFwV2FRcDRrUWNWRERJLTBVQThic19TZDFySkRudXZwNWVzZjI1eGQyZ3M0LVU4bU9SUVlmcjBKQVBFdWxXMnNpMUF2UGM2TmhkSF9nUjk4ZjlWLTAzRXFrclNpRnNPOE4xdGRYSUFHaVlBWmhENzVPMVJYam5ONi1uY2dGSjBXVF9MbW12VDBINlRnY1pjbEN3UFJtYkQ5WUpkRGdSVEZQWElTcFZNZHJ1VC1iajNOZkFITm9NV1l2Slo3bnZsNVJocm9Yakt3?oc=5",
-      "date": "Sat, 19 Dec 2026 08:22:14 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZjk0TEhsVm5BMF9EM0J4N1VOM0Y4eWt5R0NQYkFfVUx4Q3pwbkROY3NqOV9WU0pac19DUHh1STRKZ2hlbjNPM2FEeTFGRXlJSkJqUDRTdW5wdm9tX0RjTGk5U3pKek43S2RzVGR6bmdNWS14dFFBLWlSSHZydER5cFM4RXljOVdoeXhMYW00SnNDSmpzcllCUkMxTGh5elNLNEVYakxrb0JuTXNkZERtRGFCcHZ3ZGF6b1EzQkg1SHNOd2NVa2FBOFZ1amN4MlJIZndycFZLUGdDZXJqVWRaMXljZ2M1QkEzNWdzX054VzBWMEhJTFI0NlpnVGxPLVVVd085M2VUcXh2WkhtRzNIMWoza1Y?oc=5",
-      "date": "Sat, 19 Dec 2026 04:30:06 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "INFO RTL - Un gendarme de l Élysée percute mortellement un piéton qui traversait au rouge - RTL",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0N3bGh4bVRLbE5VSC1ONzU2bEdHQVZwZjlDYmdMSlJXUXptT1J3MHpNODFQSkt6ZndjTVlpalM3U3FoaWpMdEhPdHpIeGNLNDQyMndsNFUxQk1tdmZGNEZfcTV6STVTeTR6YnI4cDRURVVMMXBtdF9uNWd2WVN2RzJCc29jcHdrZHZvVUFLbVNFSGhxbzUyVk9kTmhDV3hvd0ZEWXp3Z01EUDhOYmdEaVZMZUk4ZGlkLUV4VXJ1STNwbUdES0ota2p0d1hUNGdGOG9TcFVscnY2anM?oc=5",
-      "date": "Sat, 19 Dec 2026 13:05:29 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Placement d’un enfant de la communauté des gens du voyage dans le Morbihan : un appel à manifester - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMHROR2QyX0tXYnBNRmlDNUhPWDdwWWNYQmNRcVQxN3dfWXZjbWdqdXM3di0yV0hhd2syU1A3UVRBTTg1VF9xcFlURVQ3S2s0cUVyUm9TeXI4SkRSWlV4UVVwMDBOZ282dG94LVpHb1B2SXVpS1BkV195cEZLdktPaE40b2RVV3dSMFNUNm9tdW4weTdMOGItaGhjYkJXRVVZWGk0ZHdHbFppMVltTmtKNFNtTVlpbkpXRTRoenJacFY3eGZKblFBaUo4MzVHWTVpTHo5di1FZWxqeHlodGc?oc=5",
-      "date": "Sat, 19 Dec 2026 09:19:54 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Disparition de Luka, 21 ans : une battue organisée après l’ouverture d’une enquête pour enlèvement et séquestration - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNlZqMHVDbEhxb3BxWUZHSzhBbUktRVFFYTZMMFNka1lDQklxd3ZLalIwSUhnMmV5dGotY2Q4Xzh5VU9FV01rcG9od0FEREdFajE2WFBvSHhMWlA3X0pNTFRVeVFUWjlxWlZYdExsWmctMjRkNTFyYVJDNkhMWjNNdXZKSGlBNW5mQkdxcFQxazY4NkV0aWNyaTRyd3RyTGZGREhOdzFURlNmbDJ1RF9CMDNpb3hfS0YtcGRETHphLUQxNUtINzhRd0llSkxOSWZKcTh5bmx3UTc3dERMTzhjcEhCbjdheHl5YlRxRzlyN1E?oc=5",
-      "date": "Sat, 19 Dec 2026 11:24:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "VRAI OU FAUX. Manifestation lycéenne : Maël G., 16 ans, a-t-il perdu son œil après avoir lancé une betterave sur les forces de l'ordre à Tours - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQV1liNVNsRVAwVmtVd3dlWmFEanNlX1BmSU1xb3FBMEliXzlXUXJJZEMxVXoyeGh6OXNzQmpoUkpNby1rT21adEZmX3NMTUw1Sl9QTUxhUFFnRkJSYkJ6aVpqUmkxZDUtNXAteG96OE1SaHpNRWxXajczSEtMbV9fOEVDcG5uQzVXMW1YYWF1eFFJTmFwdjc0YTRzRk9UaFYtYW5rZWw2X0xnS2FsUThrcV9tNnBZOWRFY0tKV0dJOWE1eGRRYTE0b3o4Ti1Ra1ZiSFdnRlI2ZEV3UzhBaGxWN3VrM25xWUo3LUVLU0pCdzd1TUtwdlBQT1c4T3lSRktrZTdKNUxGQWNJcXJNTUJJSWg0dw?oc=5",
-      "date": "Sat, 19 Dec 2026 06:16:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 18:15:49 +0100"
     }
   ]
 }
