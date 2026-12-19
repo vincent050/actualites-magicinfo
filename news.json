@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-19T18:53:24.078945+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-19T20:52:07.830119+00:00",
+  "items": [
     {
-      "titre": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 19 Dec 2026 19:35:29 +0100"
+      "source": "Google Actualites",
+      "title": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la vigilance « toute la soirée et la nuit » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVXZsSlV0Q2ZOXzFkVkY4bjVPQy13OW1SZjBQV25oM3RkWnNUTEk5bHd0dVIzMmFUN0NmTlg0cDhmYUhSZldJS1FqQkp3TVJXNjczZlNfODVHcTB0M3h4cWFqMVljS1J1OThtRzc3Zmo4d2ZweEJrdVVwU21jc2V0NmVEYUdvQXo4M2FMZ25qUHdoRkZRb2RDZjhaOE9BRXZaUW1oNTFvV01TZTRZV2U0NFFhMHdLUG9IbEZoUG5DWnVMZnZOMDkydFJyeXZ5NDl2TDNxYjJfM1dxUFZoXzRacjI3VFpabnlzMFFDYWk3eFl1amZETEM5bUpQM0tUWl9FVEF0NEgxLS15ZVVqVHFvbXdzWWFNOGhNNWNXY2xpaGRuY3VPQWd2QVhjaUdBRE82dngxc2NOS2FQNks0Y3NUbU1LVFZFeUx5SklDMDFIellZQQ?oc=5",
+      "date": "Sat, 19 Dec 2026 20:32:37 GMT"
     },
     {
-      "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 19 Dec 2026 19:03:07 +0100"
+      "source": "Google Actualites",
+      "title": "Canon français à Valenciennes : un «contre-banquet» et des appels à manifester organisés par des opposants - CNews",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEwyajB4UjJBdXl3TlhkYVBFeXlYMWRQWERhdGdZaVR4WVFGYXR4NmxWLWFpdUhPYkRWQWp4ZUlIdDZlZlFRZS1mczNObmxFY05HT0l3ekJDVVZTN3NUZlZIemhhM2dxSEtTUjljNkJIaHktQ0RxRXNGa0ZkUEZCUi10cHRSMHBMc2gxU3dJd1YtUF8xcDUwTXZhXzFrUDVzQVhfejNveHQwNWVwVHpYOGZXQlZXVTkwY1Iw?oc=5",
+      "date": "Sat, 19 Dec 2026 09:58:54 GMT"
     },
     {
-      "titre": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
-      "lien": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 19 Dec 2026 16:18:05 +0100"
+      "source": "Google Actualites",
+      "title": "Hamza « la douane » en stage grâce à Emmanuel Macron ? La polémique pousse l’Élysée à répondre - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLW1VU01meVFOR1JtS2V3QXFkSWFwV2FRcDRrUWNWRERJLTBVQThic19TZDFySkRudXZwNWVzZjI1eGQyZ3M0LVU4bU9SUVlmcjBKQVBFdWxXMnNpMUF2UGM2TmhkSF9nUjk4ZjlWLTAzRXFrclNpRnNPOE4xdGRYSUFHaVlBWmhENzVPMVJYam5ONi1uY2dGSjBXVF9MbW12VDBINlRnY1pjbEN3UFJtYkQ5WUpkRGdSVEZQWElTcFZNZHJ1VC1iajNOZkFITm9NV1l2Slo3bnZsNVJocm9Yakt3?oc=5",
+      "date": "Sat, 19 Dec 2026 08:22:14 GMT"
     },
     {
-      "titre": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 19 Dec 2026 18:15:49 +0100"
+      "source": "Google Actualites",
+      "title": "Pour éviter que Noël ne dérape en engueulade politique, ces lecteurs ont leurs techniques - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSTFWTWlmSmpFUTExcTIyN1VDS0hja3F6MGYwTnFzd0c2NUlHR0t5VC1aVUpNcE5EZzZsS3VodU1nSV9WM25FZTZmRFRhMHo5WnN4WHdkZFBUcWozNy1nNUdXalBYUDh0Wm5uMXZlMUJoQjc0SE01b0stRklsZENJc1VORWxQbDdmX2lwaHVTT0RRbGN5RklKckowUEVkclBReW9pVVZPTUtTMnNUT0VXZTA5LWRhV05nMUZtY1JvaTYxZ3dMZzNablluV1JBWDNlSmFvMkpTNG9wdzNxMGtTVDYyelZIMldybDV2ckhCank?oc=5",
+      "date": "Sat, 19 Dec 2026 07:30:03 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Incendie dans une usine Safran classée Seveso à Molsheim : le feu est maîtrisé, le confinement de la population est levé - France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcW0xWjdBLXptRDZkbFd1UzBxNkU2VmJnZE1ic3R5MXBNNTBQenRWc0RRb1k5TTgxeVB5SHZISUpMblZibVNiWHN0VGpyYi1PdXlZSjliMlpRVDZ6TGVXRE1ET0VsekM2SjdRbFNOMGQ3bnBEajhhdjJocGRIdUJGYm5iZTlxNUtSSFlFN08yWWVEal9GMGZoNXZpUV9jcVBBOVYwNFdZWkxTSDlVM1RiOGtOYWdzT3RmSnRkSTF6VkI0NVZ3SUg3eUd6ekZ0ZVVZeWlzV0ROQVJyZGNNcGtMNkFnYVRFc2xWbExrUTlwLVpBZmlEbzJRWjZNTjJrZmZ0NUZDM0VLT2REcGZtVlgtakprQmVadw?oc=5",
+      "date": "Sat, 19 Dec 2026 09:39:26 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi - Reporterre, le média de l'écologie",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYUpOZnJDa0pTZjM1a0VvTGdnbWJLNlg5aVRhWUJxQjlIOW1sX0pteDRkRzVTSVlycTkzT2sxZ1F0OXpqZWlqMk4tTnJybm5HSE5udmlRbWZ6WktrTHNkd0h1TUsxTHpnTkZFa0pVTmNpaXZVRnNOXzBCXzdxUTRLc214MFVZcnczWVk5SEFrLTd3bENhbEZzODUxVGNhVHlaYlY2dGppMVJ5clpJSzNOelJQbm56NVFERFJBNHN0dEM3YkwzNUhoZ1piWQ?oc=5",
+      "date": "Sat, 19 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Un piéton mortellement percuté par un véhicule de gendarmerie qui venait de déposer Emmanuel Macron à La Lanterne - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXoyWEVOR0h5Qlg1T014OTFqTmUxVmlKenY4aWJyUm0xQzlvSWpFS2RTT0F4V0J0LU9VbFlTcnFKVF9MY0xsT0NVVHNxc2NVQllrc0ZYTU5FQnZGSEJtc3RGbXh5VVBEZ1c4aFk2LUVydTQ5VnZDYlhLSGphOVllOG5PYW5XWHNOWFNxd1BGWG5aRE9ONUtlTWxGeUUtUjFzU3dFV0hGbzluMWpYU2MxcDVINUhTdkZYdUVqbEN4Q3RGaUpzRDd4dldIZGp3Z2g5OGZ6WWxfQVlkdEdaOUpCbVAyX0NMak5WZnJkRndBM1o?oc=5",
+      "date": "Sat, 19 Dec 2026 17:54:17 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Caserne attaquée par des gens du voyage en Bretagne, gendarme blessé, mineur sous protection… Ce que l’on sait des blocages en cours à Baud - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNekYyYVNneDlfQmJCQkloM1l5UnJJbmNWVm95MjVPc3lnM2dfcEU2TlFoRC1WbktQcGtDcFE2TG5yc0xvR2JlWXZoVWNHbjRzb1NYODF2MWs3ZERrbW1LZDBtWmhnLUFGVFM3cll6cjBCaTNIWGNrYkFGeVFDTEZUT2VkVTk1eGFubE5aX1MwaTFBaEhJWDFua3hHNVNVdHdVakliQjgyMUo4bVRCbVg2cjZGcjE4WWp6Nkp1c1JjMzlENnp1VVdWTEhSN1FJUHBsRUgzbWV6NTNENEFtekxHaEV2aUZPdUtlUGtLdDU0c1I4eUdnVlNhMlRBVmZ2QXA0NEN2RWpSYTZrdmo3dDlxRW9nbTZ4NWRMSmc2bjBDelBiWjVSSVRFMnAzcEdqV1E?oc=5",
+      "date": "Fri, 18 Dec 2026 17:51:35 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "EN DIRECT Présidentielle 2027 : « Une fois qu’on a renversé la table, il fa… - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjI2SkFULUt2WDVQMVdKaVdJT0cyY09HVThYU2ZUMUMybjViRmVSdjhHRzQ3V1lXNmMtdnJYRkpXYlhmZEtsNzViVnB5dmxvM3FQRm1sV1lMOHlOT0RNcHlieHpCLU5DT3ZPeWIwUWxzaTVyMWp0QW9rbXQxaWREOVkzOTFVckRsZ3d2V0x0TlBVWjFoZ3lBdmFsRTR3SGx4cnlHMzdDdGdKVEdvMjFPNWplc1Z3SFQtYmc?oc=5",
+      "date": "Sat, 19 Dec 2026 08:07:48 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Orages : voici les 15 départements en vigilance jaune ce dimanche - CNews",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEhhcHNCdGd4cDNHZzV3amZjMGlWMXZmU0NaRVpGYW9FRXlqQ1NPbjBsQk5Eb2o5TUpTb2dFeU9VTW45bWVrZ0sxenBQOG1ZMm5GRzMzaXNpMDc4X2FHMVpWOHN1UDJjQURnb2RiUjlzMlVLNFBpTjJvdFkyZFNKeFJmZ2k5NlBXMVJYVGZqM19rZmt4b0RFWFpSWGdXZ0pxaFhkajVfOGhubE1ONXhZ?oc=5",
+      "date": "Sat, 19 Dec 2026 16:43:30 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
