@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-18T23:32:47.245147+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-19T01:57:05.057734+00:00",
+  "items": [
     {
-      "titre": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-      "lien": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
-      "date": "Sat, 19 Dec 2026 00:04:54 +0100"
+      "source": "Google Actualites",
+      "title": "Abattement fiscal des retraités, allocations chômage, surtaxe des grandes entreprises... Voici ce qui va changer en 2027 avec l'adoption définitive des budgets de l'État et de la Sécurité sociale - BFM",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxONjhKUy0wdnVSQ21Uc21hYUNpOURuYXlEVmtFTFhSYXBYZXF3LTlhdzRWanRMVmpYaHdXWmVSbnY2RWdYV3dEcjV5TW9KRi0zbXJwaUtHYjhtSW44MnJ6c2hSWm82UU1DVmZjZVRxdF9MdHAtR1lkdWlFNnR5VXN5Y3ZVMTBQaDhHQ1gzMXR0YVJqS19mVkNRTkFDSWxzakJaS0t3NWsyVzRVWFF0bTJvS3ZTTVZDMW9Xb2hfbFFEdTZKeVcwQVBZYkdLMTd3VGNvOC03bUVSVkxqMDM5cWZ5VnF2T1lpZGNtQTRyZ2hKT3otZmY0VzBTSURraHdfWVlKbFpEMUxiZUdPWkJKdGo0V0NFYUN1eFRYYmotU05UOXFwd200UzV4N1J3YnUwQmU1S2NRaEQ2cHl5S3hOd29sOG9nQlZHQXlQeUcwYmJQZXVJR2NuUVMtRGZzUnlzaXlVQmRtT2d4c0VnUHF6RHk3aVJja2swUkRvNU9wZ1ZRWjNsRFd6MjNrcVV3dVFKZw?oc=5",
+      "date": "Fri, 18 Dec 2026 20:31:29 GMT"
     },
     {
-      "titre": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 21:44:17 +0100"
+      "source": "Google Actualites",
+      "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024 - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNMVlZZk93ell3dXI0WVdKeXljRnVuSlg5TWhHZ2V0MTM3QmRFczc2YUVvdHhtQkV1TE9SOXZ6TzVIMXdDTWdBUGpwb3F1YW4zVnBQVWVXaFFvdmhxM042WVo5dXRSYlZoSm5SZHp2d2xiOHR6bkRmWjB5NDNUdEpyeHpTdTEtcVExUVk0dVNmNlVPazgxTXE2QTRaaWN0NzFHb3NKdXV4Z2d3dmF0Y2liOGd1ZUk5QnlodDJpY3FYeEg1enRVZ2I4cnhsdVZoWE84NkE4Wms1bWxJME9TU19ueWN2QWJvSjlUNV9PbVE2cGh3Y0JiYm5wY1Q0em1YYVpkSHJNX2FMaTdfQXZJbDZqeURXdTFkeWhlS2dPWVVfcHdYTnhlSnFWeDNKd1JuSll3Zzk1bA?oc=5",
+      "date": "Fri, 18 Dec 2026 21:55:26 GMT"
     },
     {
-      "titre": "Euro de handball : les Bleues réalisent l'exploit en éliminant la Norvège (33-32), meilleure nation mondiale, et se qualifient pour la finale",
-      "lien": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 23:58:44 +0100"
+      "source": "Google Actualites",
+      "title": "« Il y a le camp du chaos et le camp de la démocratie » : tension inédite au conseil de Brest métropole - Le Télégramme",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWC1KNFdOSmZ4dExrTktJOWtBd0oyb1M1eEFjeDc0M0pMZzFQNzdLRXRLYWJOdmN4S2ZnUXVXSEhRdmZNUHFrZjM3Q0EyVV9jREFhbnY0ZVhfVUJPLWxlbkNNT21LakxQQ2hnMDJZQ1pORXB6UnFpNXlBUDNsM1FMS0phU19nTDFNT3Fkb0k0TDZDcDM3d3BMMlJnbEZhUk1zWk1GVzhiS19YY2VadUt3eUNQNWpWYVZ2OEl6Vzh3QkpzLTZLQ3BqeEt3c3RsMllqY19RdnhEN3o0UHdqTWVtRGhRVWp4UEc2MkhPbGFZVWw?oc=5",
+      "date": "Fri, 18 Dec 2026 12:59:56 GMT"
     },
     {
-      "titre": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
-      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 18 Dec 2026 22:51:19 +0100"
+      "source": "Google Actualites",
+      "title": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann… Le résumé de ce vendredi 18 décembre - La Croix",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnprS09LNTRWMXBsdlhnbmtNQm0wdncxSElLQ3pLYkdUZjA2Y2Q4eDZTajV1VHU4bHlYZ2pnbW1Pb1NLWDVKb2FkdDF2dG85Rm80VnAzYklIekVkdWp5WmM2d1BlVjg2MlM0S0NEb0RyZnRsQ0ptUHhySnNtZVBPMlpYX2NfMTRVSG9IdWdLM3NJM1ZuM3VlaFJqV2d0ZFMxbTlrY0czR29UUUxLN3duS0pESVVnc0NHdWJlRjUybGJNc0s0?oc=5",
+      "date": "Fri, 18 Dec 2026 09:10:18 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "\"Aucun passe-droit\" : l'Élysée répond à la polémique sur le prétendu stage d'Hamza \"la Douane\" - RTL",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN0Z3bXJaNE11bmkzcTRxeXJYdmxidGU0azU2aDB2aDBRQ21IQ0NFUVJ6QndkWHgtdDY1WnZQUkdLbVpyZXYtQzAzVS1ocGtRaXFJU3ZZOF9JTS1MQTlteWU0WXlPUzdFbWtCWVlYUXpXX1pWZnB1RzU0WEtkakZEdVFIVTdVLUJ1WXVfV19jX0Q4RFpoQUxDYUZRQlJ0a2pVTy1ocWk1WEppbTBfNHRlXzh3Q1FDeWwzWUtYaDRha3dsMFlwaTh2RDdMS3NYQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 19:23:17 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "« C’était mon amie » : Jean Lafaurie, 103 ans, et 128 boîtes noires poursuivent le combat de Ginette Kolinka face à l’horreur de Das Reich - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeGtyTUlRZjdRN0JNVjNXRmVwVXprLXJUalNITVFCNDRCNGkzaUUyQjRsQUVIei1vdkxYZkxGWU5fWnFuZHpKY0ttV2ZUZFFCMTU4WEpWbWwwcnBNMy1rdmkxWTNfM0tNeTVLU2FLZW1JYy0zMVRITUlpWVg0bTFvdmJzaDItTzRmR2s3MmZweEp4RXJ6ME1jV1ltZVpseFF1MGZqN2RISG5Rd0FGM1FvQVpnUXdMRmkwcFQ2YmdVdVg5Q3Qzc0JETTNkYjhYVXZWSE1PSmN3eUlXb3hiZDFkUnJ6NEZRZnplaHc3dElLVkdoTHRLbkxnTmU3OGtPOG5qRkVrWTFHWHFxZ2I1LTVEazd3?oc=5",
+      "date": "Fri, 18 Dec 2026 19:18:56 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Tempête Diane : pluie, vent, neige, fortes vagues… Les prévisions météo d’un week-end agité en France - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPX1dkTHRmdGI3eGQtUDk5VWQ5RmRSLXgzV0loTlNPMS1pdVUwN1dDSlVwa0VPSERUSmVkSVJwbmVlbW4wR1ZkZ21HTFRLVnRMVHdHZW9FV1c1Umo2bXNHU256b0tybVpZX0NVbHpqeGtpc2V4UHFKUmJXTWVZdEFKMV9iSC1sX1ppdHFieDE4OGhtWFpwMHVaQ0hIdV9iYlJsRkw4VUZZaXVYNkd4SDVBd1BWSWFjQUhzOGZiTlNpOG14akZyTkp6RmxjSmx1X3MzSzRpWlU3czk4LWN2ZTFoVndEcnJXNzd2M2JwdnpuamRNQ1hRc05DMTFldGprSFk?oc=5",
+      "date": "Fri, 18 Dec 2026 17:02:39 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle, une peine rarissime - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXZQUFhVaU5ab2d0YWdQS3owXy0ySXZ3eWNna1BwelRUWWR2TldXWDdTci0za2lxUm93WkNwbzlwVC1qYURYRURDeGktRktQUlJSNnBCNkxWc01XUUV3STNlM3JMZUdyY29IWUlaMW9MY1VPZnRSem4xZUdudVhNdE5HYUhrNlg1Umt5aFJqWXBKTUVNY2hnWS1fU3A5T1FJSEVwdEhsX1ZwN0pxdzRLSXFzVFAxREdFV1lQbEVHbXFaMzhCeXA1dXAtZEFiVlQ2T2NncmtLRGtVOHBmT2o4QXZ1VV9NMTlUaXpsZ3VCN2RRZk9NVGcxT3Z3?oc=5",
+      "date": "Fri, 18 Dec 2026 17:32:26 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Jusqu'à 225 euros pour 4 heures garé dans la rue: Paris valide sa hausse colossale, plus de 10 fois plus cher qu'à Lyon - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUWp1U2w2RFV0WndwRG1yZ1BVS3hJRmg3MkdNTkJxejdDSjlmMnhWdmZZRkN3UXVjLTRSRlItVmwtakE0Q0FNR2hpbEVQN0cxaHFBdU5IZU4tM2xNZGJKRS1NWU9pT2o4NWRFUUNkemVNbkpVZTFWYXptOHVmMU1iMDJSX3BrYkRoU1AwQm5nT2txY1hNeWFIa1JIVzV4V0NOZVgyUVNMVlNjSk9HSXB6ZktsWk41SGVDdWhvZGY3WXpXMDUzbU9mWXNWR0VTYUg3SGFDQk84YjVPaG5tbjJuRDgzb2tNQk5WYkZmZHZvTzVCa3ljVER3Xw?oc=5",
+      "date": "Fri, 18 Dec 2026 15:39:10 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Hôpitaux publics : le Sénat vote la gratuité des parkings, mais pas pour tous les usagers - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc3pBSVFpcjEzcFVrQUt6VVYxUTNHMnY1SW9qVUc5UmRPNFBoNzR1cWNyb1VWTGFCN2lYN2lrVnVKN3pLNlRnd0t4dTFrUDlLRzVDbkhEVU9Rdk81MHJHYmRwSzhqWGhKZVh3enh3bFZBbkpjNW5FbnlHV3R0WHh6XzBYMTUwVkdBemg0Um9pazlzdUJpUkVnblppcXF1S3VWQXl5ck43MmxBa3JpakJZTS1CeXA2ZldrVDR6UG93bHJtVV9KOW1nSVpwdw?oc=5",
+      "date": "Fri, 18 Dec 2026 16:39:39 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
