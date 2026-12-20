@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-19T23:42:47.975340+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-20T00:39:12.815308+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la vigilance « toute la soirée et la nuit » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVXZsSlV0Q2ZOXzFkVkY4bjVPQy13OW1SZjBQV25oM3RkWnNUTEk5bHd0dVIzMmFUN0NmTlg0cDhmYUhSZldJS1FqQkp3TVJXNjczZlNfODVHcTB0M3h4cWFqMVljS1J1OThtRzc3Zmo4d2ZweEJrdVVwU21jc2V0NmVEYUdvQXo4M2FMZ25qUHdoRkZRb2RDZjhaOE9BRXZaUW1oNTFvV01TZTRZV2U0NFFhMHdLUG9IbEZoUG5DWnVMZnZOMDkydFJyeXZ5NDl2TDNxYjJfM1dxUFZoXzRacjI3VFpabnlzMFFDYWk3eFl1amZETEM5bUpQM0tUWl9FVEF0NEgxLS15ZVVqVHFvbXdzWWFNOGhNNWNXY2xpaGRuY3VPQWd2QVhjaUdBRE82dngxc2NOS2FQNks0Y3NUbU1LVFZFeUx5SklDMDFIellZQQ?oc=5",
-      "date": "Sat, 19 Dec 2026 23:33:19 GMT"
+      "titre": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 19:35:29 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Hamza \"La Douane\" en stage dans les cuisines de l’Élysée ? Face à la polémique, le palais présidentiel met les choses au clair - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc2ZobmxzMnFLQ1hkcFNLWkxqQlRlTTItY01KMW50ZUQ5YUt2SDVPZE5pZzZ3c3dLaTZMRHI0WF8xU1g5bGFMNkN5RjNFb1ZtNjU5RVB4NGNBc0dCNTNNMGp2Rzg3R3o0N1FSS1FWcnlHeF9nSkk5Q3RzM3FKN0dCdUZWcXc1RTh6VklMWGZUZWlCLW55SllLM1loVmp3NzlYX01OQjNUT202bGZ3SG84LXlBbDhCU1VVRmY0c2Ntc01QRXRpNVh0dGd0em1UTlJSUUx3RV9vcXBqWlBhRDg3S3ZWWmVaX0hnckVXMFhRWW9SYm9oYUNmcFdpSEY3QQ?oc=5",
-      "date": "Sat, 19 Dec 2026 16:36:00 GMT"
+      "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 19:03:07 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de s’y arrêter - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMmZMZzJ6c2xPT0hZb3JzY2JreEdDRWFwNHlST1ZtVkhuUVdKQlQ3alJFWWFROWZrblVJeEhVSy1NWmtsN1diSDlxcmloeUtpaGdER0c4VDdJUklhdjUzWkpKRVhaclQ4TldxcnhxZ083bG04VTZrbzkwODI0Qmhtb0Z0eTdXbXdTVVpISlpMZnlONDJRN0o0cDEyNktwZFpRbWVkZlFwWFJ6aW5Nb2REWXh0TXc3d3NkNDVUekxZb3pXRkhTT3d5THpVcm5BeGZ4Wnh4OFVJLWVYNXR4VHRPbUhEQzMtVTFYckFFSFR6Ym5iODVoZUNzUXZURFNhVTAyeWlfbWVn?oc=5",
-      "date": "Sat, 19 Dec 2026 11:52:26 GMT"
+      "titre": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "lien": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 16:18:05 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "BAROMÈTRE. Lisnard poursuit sa percée, Glucksmann progresse - La Tribune",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbnltanU0dU1LQ2FOZHNCejdvOHBiX05LYUdtOU56a1kzWmhOb3BuUUVGRGF4SjZhNmNkMG9ud1VtU18wSDB1NHkyVDdhR3h1LU5xWE5Ndnd3SHpwRUg0cldlb3NrbFRpRkhFRVA5ejRCc09tQkpqUUQtb0pVb1RPX1lxbGk1Mk5wQmZIZU5vWDU4WW9jQmVuVklBYXdySno5LU1yQllCVTdBUmQ5dnkzd19ZNVFKYjRYR3JpRXBPMElyZWRRb1VyOU5ncG8tT0JK?oc=5",
-      "date": "Sat, 19 Dec 2026 18:58:57 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Incendie sur le site industriel de Safran à Molsheim, classé Seveso \"seuil haut\", quatre blessés légers recensés - BFM",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTGFRNXpTTG82d09ORnU2eTF6Y3dWMm5RUXRqbW9VSDhBcVBXUkcwTDJyTTZOUVItREg4WXlKN0VHUnBoWG1Ea0hfRl94dXJOeC1pd3BtWW1GOHl5SzNnV0NFdTZQUWVPRXhudmVTY3F6bTJyaDVzbkhNc25RMEdIaFlmWFU1QVNiUHU0VjhfYW52V05vamttVzlJZDdZcHQ2MXRhR3lqQ1BidDRmcUV6UzJ4UjBhNDZZeks5ek1JMU5rTHhJc1V3RVlzNnU4cXdzdVVYV29YdUlEZWRBTjVkbnhLU1dLLWlubjJCVWpqVG02RGx1eXBKR2NuWDdDN0FmS0FaekwzSDlQSVpnVndoMDVB?oc=5",
-      "date": "Sat, 19 Dec 2026 22:37:01 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027 - BFM",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOR0xRcjdSUDQxb21nYVFuWlpaWW10WlUyME15aExXS3F2SWszVHpEQVFTVHJkQ0FfRU5wa0ZlaGZwaGhBWEk5Y3dsZ3J0c1VuTnRlTDlYb3Rna2tJLVNuNFJLUTNfTk9LUmJSU19VNUJ3NFpQT2VTdDRCUmwxVThJRmhVT1YzcDdJZEdtaE9UcHpJTlZLQkNCQkYzM3JPT093N1ZFVnB6Q0N3YUN6NGpBcFUzcUF4RVRndTQ5U1pfSUFMMmtJQjVnYWRybTJRRWh6ODlvWF9NQlNjWklEamEtemNRcWpDQXRhbkd0TWRUaG9BS0RYR0RScEhJSkxYS2laeEtsQnNONV84ZUFWb09kZHA5MnlGbm1aNW1TNlZuUjNoaUtDRk53ckJNUDRlMjVKVkE?oc=5",
-      "date": "Sat, 19 Dec 2026 18:06:40 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Un piéton mortellement percuté par un véhicule de gendarmerie qui venait de déposer Emmanuel Macron à La Lanterne - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXoyWEVOR0h5Qlg1T014OTFqTmUxVmlKenY4aWJyUm0xQzlvSWpFS2RTT0F4V0J0LU9VbFlTcnFKVF9MY0xsT0NVVHNxc2NVQllrc0ZYTU5FQnZGSEJtc3RGbXh5VVBEZ1c4aFk2LUVydTQ5VnZDYlhLSGphOVllOG5PYW5XWHNOWFNxd1BGWG5aRE9ONUtlTWxGeUUtUjFzU3dFV0hGbzluMWpYU2MxcDVINUhTdkZYdUVqbEN4Q3RGaUpzRDd4dldIZGp3Z2g5OGZ6WWxfQVlkdEdaOUpCbVAyX0NMak5WZnJkRndBM1o?oc=5",
-      "date": "Sat, 19 Dec 2026 17:54:17 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\" - Orange Actualités",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQXB4eUJLZk9qQzJPYU9NZXByaU56YVpjSTgtMUhHRGNUd2l1MFp2YVFoOV8tWjJmV3M4UV84NDFRSjVXOWpNVnZ2bGktYVJwejRORVM1ZEI2RjRSbkhLaUZIVlMyVTFQSEh0Wm5UbjE3RXR5QjJ4QTlKelhFdGRSM0I5YmRqcFVucDRSM3ZLeWdZWFJEb1JTUHJHM3FUN3hHaGRwQ2tjU1pMRzZkc2VIVC1vZDl4ekxCUHp0VlJlMW1ZRFRWQ0h5N00zdmV3Q0RDNjhtUVBFYzdoNTdzNWptWERB?oc=5",
-      "date": "Sat, 19 Dec 2026 18:39:01 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Dépression Diane : des rafales jusqu'à 100 km/h attendues samedi soir sur le littoral atlantique - TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZVRiSzB2NTdQdmRoTlp2SjlYYWxBRGplVTB5dXk5M2xOLUU1OUFtX3dkV25tNmhBSHpqOWh6UDdZWnFmcElXMnlRcm5OX0oyLWZ0aV9RY01TMjlOSjdRUjRpdGVEcUhBWUxwWlBRMU5CQ1pmNml0ODVIS3hPQmtwVkR6cFcyV1p3NDZ2VWNISzJMcFdBSlFjYVEzY1JhS1JvVUpDTjNFWmdfdTlCazhCZHVLcTM3aktLWG1yTmVXOWJtTHdtbUZRVC1UMzE1RnV4enY0dVpZUVk3NDl6UFpRdVUweUMtVl9Uc1Y0ZU9wcWhvWEdLUUtocVhrQjE?oc=5",
-      "date": "Sat, 19 Dec 2026 10:53:43 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Caserne attaquée par des gens du voyage en Bretagne, gendarme blessé, mineur sous protection… Ce que l’on sait des blocages en cours à Baud - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNekYyYVNneDlfQmJCQkloM1l5UnJJbmNWVm95MjVPc3lnM2dfcEU2TlFoRC1WbktQcGtDcFE2TG5yc0xvR2JlWXZoVWNHbjRzb1NYODF2MWs3ZERrbW1LZDBtWmhnLUFGVFM3cll6cjBCaTNIWGNrYkFGeVFDTEZUT2VkVTk1eGFubE5aX1MwaTFBaEhJWDFua3hHNVNVdHdVakliQjgyMUo4bVRCbVg2cjZGcjE4WWp6Nkp1c1JjMzlENnp1VVdWTEhSN1FJUHBsRUgzbWV6NTNENEFtekxHaEV2aUZPdUtlUGtLdDU0c1I4eUdnVlNhMlRBVmZ2QXA0NEN2RWpSYTZrdmo3dDlxRW9nbTZ4NWRMSmc2bjBDelBiWjVSSVRFMnAzcEdqV1E?oc=5",
-      "date": "Fri, 18 Dec 2026 17:51:35 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
+      "date": "Sat, 19 Dec 2026 18:15:49 +0100"
     }
   ]
 }
