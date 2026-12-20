@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-20T08:34:11.422788+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-20T11:13:22.804321+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT | Suivez la manifestation du 19 décembre à Limoges, sous la pluie et encadrée par un gros dispositif policier - Le Populaire du Centre",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUhkUjdKVk9lVzNLY1pveEpoSzVQaFJ1Y3lBLWJ1VzAydXhyS0tYZGtJTnl2R1hFZ05TNnViaE9VRjRibnJBNlJGWWtOZGxEMVcwNHFBTExoYi1FX24xakhqQVFOZUE5VGg3WkpITk5XZmxzc2VpTXdBVXo0cUNRNUkwZ1hnX3FubU9WZWJkYVM1SDl5TE43VzhFdU1VQ1ZfcUttSGVsankwVWdmY2Q0Q1g1RXNsRktLZUtF?oc=5",
-      "date": "Sat, 19 Dec 2026 13:17:00 GMT"
+      "titre": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 11:29:20 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOEVXZnFCQWttcVdjOGhfLVdiZy03em40U1NxaDVtVU1sdVN6ODRaRklUVmlPVkJoSnNBY3VOMWN2bE8yUGJJeDM2WXV0eDFKRzRuaXNGNDFXTk1GTmpOYl8zQmNmNEsyNlJ5ZkxyRXUtUHdhMkRlcXUtZ3d0TTV1M1FLckQ1dzNoTG1UdWcxYnE3TmFLUnVud2NBYUZsWVYwcm01aVV0NmZrTDdYcHZkNExuc3ZfTDVjRFppbmtSX2trSDdCS1BxeGliVEZpXzZneTFDbnh3S05Cd1RaUlpVeXZMdC1HM0JoREptaU1QMFBBOEFaTGtRUEhGWUxVRGVPbXhnTlRQSnRqYVNDVDVIUjRPSTRKeGZ6eVVhOGRSSzBmaDRLTGxCWndjSnFGWl9ZZjdWZy0xdmMtdw?oc=5",
-      "date": "Sun, 20 Dec 2026 07:35:54 GMT"
+      "titre": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 11:20:01 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUV9yVnp6R1BmaVY5UGxMNFNaTmtfdVd3YXlpSUxwdHRiOFFtREJFX1dCdzFrSTA0N0VIaG5IV0pDRVN3akYwUEpvMGxqMnJ3cGtFckRWRzJqanpicUJ0Smp6RWxfbUVNbHVCS1J0cUZjNDdZR3hvVVk5QjJESm9tV1BlcGxJbE9JZmdEVDRsZUh1a3IzZTdvTXF5c0UyQnNJWHgyUUJocXhhS0xGZjBvMm02TU90VUxHcWU1WnZtMXktbVd2MWtPRVE2R1JEcUxTQ2JCME9YRm9WbE9EMHFMbW1lR19KYk5FdlhtN2wtU2gySDNxYWhQNUFkc3pTS3hCTUFv?oc=5",
-      "date": "Sat, 19 Dec 2026 21:07:29 GMT"
+      "titre": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
+      "lien": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 08:35:23 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObVBxNUVkOUQ0Y0NzLWk4LVA1WjA5T2RVS2JmVXZLd3dUMEFRWXNEZ3ptMmw0bzl1NmVQUVgzN2RnSkpUY3RQWUJUbWhBc3dLNmR2bzh4LVh4V1JreVJ5WXF4QlhBdXoyRzJCd1BnVERPaGx4bUZsb0tUMXNKWndPZ2MtQU9mcmx1Y2dCX1BfbFptSnlnV0JvVHo1YXN1Y0ZYZHdoSWg0RE1sZlRlY2M5NGV6aVJFeENaU1FKQUZoOWRIWEI4RGd6b0ZBcndxRTBWSXNpRE9WZ3gyWGgycVZta19LMU9PVmZGVFhqalFXRGE1QXFRb25iNkhLZWRhYXlJOVE?oc=5",
-      "date": "Sun, 20 Dec 2026 04:30:10 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : le pont de Crimée de nouveau attaqué par l’armée ukrainienne, selon les autorités russes - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPNUlsbjVtREZXd0s3YktvT0JDVXJPZ1J1SEpoRTVfWFN1TXIzQTdjRHRVeGZPaUxBNGxBdURLckU4MDRvUWwyZE5XYTJINk5ZZW9JdERaY0JvV0hIRUVOOWFSRDN1b1MwaEhJOUlLV1YwTVNtTUxCdTIzVHhsQVBHRlloUkVCUUpFWHZET0J1eTNUaWRzU0VFZVhOcGhUeDhHcmgtSm9fbWg1VWswOXhGZERkTThtakwycWtjVkNYUGFhbWExU0VaUXhLb0pUWmhJSnhwcm5zaVhxQzlVNURmbjRSWEdpMXlabVF4MjlUNzV0ME0wRUdGYlhoVlpaNTg2VGZacXdwMm00STQtbjluUGdMSU1YMGM2UHRCVXN4dlpXUTVLTFlTYlBkR0VkMk1kRHNkNUpTZFU1ZVBNOHJGbXhPbWljUQ?oc=5",
-      "date": "Sun, 20 Dec 2026 06:40:05 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot - RFI",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUjFOWFhwZmhwbGtNZ0xqa3M4bGZjYTZoZzhHSWR1VWwwWDFQU28xUmpXLTRpUzJKakVSYnh3YmY5eGhDNjM1UXF4SDNVRTJWeGVBYmVNdVpucGRCZmYxOU14cmlLaTF4THU4dzdmelpWN0RpZzhXTHYzMDNFdXJmREQ0MFJ2b1NjSjNpdXUtYzd5UnVmNnhxcnpSNmxMNlJBNTdqdmlNeFdVYUpicHprdUM5eGRzOGhlS3hJaWt4TVZXY3FzQ2xVSy1nYnVLLVdFRHNldTMxZkxpOFJnRWRDdTNleVVxRHYtOXZaVWlKWQ?oc=5",
-      "date": "Sun, 20 Dec 2026 00:03:42 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Incendie dans un site Seveso en Alsace : comment les risques industriels sont-ils gérés en France - TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY1R4N3JHNldVWWdUZ0pOa01iUU9rZk1uY3RUMUhXeE1MQl94dXlvSlJhYWdGN19MSGM4TktJV1lRS2tXRGplZGhPSXRLQnozaWs4MEZPbHp5QmNrSGlJSW9CVHFJdWdBX1FTNmstXy01LTdNdE42RjVrQlkxSDRQdVI1ZWtSbk9kZXhscGNsMlJESU8yOVhxNDd2U1ZYY2pkUHQyNk9BeWpkMmc5Zkh3NjItc0Q2NkFHeXpJTkxfRm52TFFiUzNteUtHbmhDenJmYmlrbXRuaVZuV0VmR1FORmU4eHZQdnFvd0txVlhMRUtfemk2Tmc?oc=5",
-      "date": "Sat, 19 Dec 2026 12:40:35 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Hamza \"La Douane\" : après Master Poulet, Michaël Delafosse déclenche une nouvelle polémique à Montpellier - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMlpMeTBQbUlodkxoUDZZdGlBX21aRnlQeEhfUi1sMW4yTjB2OXBXYzJUc1R2ZTF1V1R4LWNvWUN4X3RWeDBZZUNQbkNlbDJwOGwwMmtSR1VmeEpSYnhMX2RNMW9CMmdPS3M2NmdYWkZ4VDNtUG1GWGluczFSWlY4SUhXTnVxcVA0Mi1VNk9UYk1BNnFYeFFJR25NWldPYmNqa08tRDBmXzV1SXp0V3ZLYUJ6WnZSc0h6YWl0NktnaS1yaUR4Vm9nWW9vMHRvalpWZmZFYVVOaWlkME55LWVGb1Bacw?oc=5",
-      "date": "Sun, 20 Dec 2026 07:25:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« La moitié des retraités touche moins de 1.700 euros » ? Oui, mais… - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0pSU21MOGZfdlRKTGZXWU9tcy0xbkpTMTZPcDlFQmVwc3VEYldLTXZYd3B1REYyNmVDSS1aM3NHWVJMNGdhM0ZidC1QTVZoSTVQb3cwMG5NcEsxaUtHekJSaWI4YzI0ZVFYTEpUZW9lLXlyS0YzUVNQZmxwTHFmOTRfOTZhVF83b1h0SHoxcEFrY3J1Z1NoakN0dThwYk5EdXBZbm03dFBoRzdS?oc=5",
-      "date": "Sun, 20 Dec 2026 07:17:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Neige-verglas : voici les 5 départements placés en vigilance jaune ce dimanche - CNews",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0tZQ3NaV2xxLWRNdEk1Y3pxQ3hKaHZyR0pqaXgzNzcwZzRvZlBRSDZrY0JCQ2FsMm1PTDRtOGFfb0VIb3FxaUJyWUZZa1lKVkMxRmJsejlqUnh5WmxHXzM2Qmtuc3F0VEN4bXppQWYxNjhZeUlPSGZpYjVFeDI2Ri12aFJGZzM4dkVQdzV2LTdiWlNDcGZzU05wYlkySUNnTXBRVmsxWll4N3hYeUtSQ0pHVUNuUQ?oc=5",
-      "date": "Sun, 20 Dec 2026 05:42:38 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 07:01:47 +0100"
     }
   ]
 }
