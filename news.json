@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-20T11:13:22.804321+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-20T14:51:03.919987+00:00",
+  "items": [
     {
-      "titre": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 20 Dec 2026 11:29:20 +0100"
+      "source": "Google Actualites",
+      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZUdhS0tiMDdsWHlRQmt2RGtrNC14enJMTE5XRV9wS1JDTGFhbXFwdm51ZmYwajJhb0RXblp5eUlpM2JoYXRHa2FBSXRTbnhidlR3TlFCZ1lPNmdIbUlVal9tVnNXUTNRdVhPckcwczRrbmkzNGpjQjBVY2V0dXo5UXZuWG5wdGo0djRlOFZ2dGN5Q3BNR2oyUlhhNVN5b0Z4ellvRDM4S1g4RHVGVm95a0I2akNJYlc2aU80ZjZ2VE0za0ZremEyUmJocV90Zjl3UGxma3oxRWExSlAwaWFzYXU1U21EVGt0RGNrZVJCSEdVZGhqOFBkV1Y2XzFnMFhiVVZjWE9IemVnNUNocUx5LXZlOEFsUFZ1Wmxz?oc=5",
+      "date": "Sun, 20 Dec 2026 11:27:20 GMT"
     },
     {
-      "titre": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 20 Dec 2026 11:20:01 +0100"
+      "source": "Google Actualites",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon et David Lisnard tous deux en progression et presque à égalité pour le second tour, selon un sondage - BFM",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNOVg0NmR1bEpZV3hSbThhd2VqUVVBdWJxNnRoQTRmVGdtaUtHWW9LYzBaSUVrdFR0WTBreEVkS0Y5YW44d2dadHFKTFg1MjFTUTFzS29sUlVXc2RxTG4tTHUyOVk3NV84eTJaUkRab080MW5CdF9lUzIxbjU1WnpYVHBOMEFMT045azVCRzVyYnBVOXQ1cHNGNGJNMGE4UXVRdUFoV1I5ODQ5YTNycmMxTEpDTjZVMWF3UHN3NE5hdm90Um9Lc1dVM1JxMnE3Y09VNFdzTDNjOHE2VTV5US1CUUdLQTY0bFl6Rm12VnJkdFRiSUNDbVgycHhfODVqTXU2WktvYVUwTldHY3diSGRUTUZOZFp4UGhZYkxBN1RUU1pmZk1pMmEtMmNuOG1vXzhoa21lc2dab3kxcjB4?oc=5",
+      "date": "Sun, 20 Dec 2026 09:36:23 GMT"
     },
     {
-      "titre": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
-      "lien": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 20 Dec 2026 08:35:23 +0100"
+      "source": "Google Actualites",
+      "title": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPYnF5bTlLb2c5c1luMDc1S0lpdzJnRXgtS2pWWFdFWFd0Wm5iT1JFNDBFUUhoaVNRM21qXzliN0pKS3NQN2hIaV9FbU11YUF5YjBOZFZXXzJ6MEpSX3d4ZklCMjVza195eW1MajROMkVUN3pGYjRTQjFLaU85eVNiM3pHLVg1MUM1eUJINHV5YnlYci1hdmttWTN4SjVJTm5NaEVKNjdoSHdFRU1jSzJrX2xNcmNNMF8yRjRjWGtaSWMxZmRjNGk1RENfb0xOYjRSN3BCWnN4a1VYYTZ3a0xueTF4UHRXVjI5V1Q0Vy1PUzRlaGFsMTJUS2V1UV9UYVZNVjk1RWV5bXFRYkEzSmVOUFhTRzMyREh3WWtkejhFUWlHd2RiMVhMUmN3?oc=5",
+      "date": "Sun, 20 Dec 2026 06:01:17 GMT"
     },
     {
-      "titre": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-[lestitres]",
-      "date": "Sun, 20 Dec 2026 07:01:47 +0100"
+      "source": "Google Actualites",
+      "title": "Au moins 29 policiers blessés lors de manifestations contre le gouvernement à Tel Aviv - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFExcE5iclFrTFdiN1RLblFmaTBXTXB4bkRxcmNjRXlwb2wxc2ZRVlpXdDhCRHdrZWxVZklTX0hvbG0tM0VXZXdjWXZDQVBJNVlUSVJSV2NHSElxQmFCODhIOWVCZE9ZN0VOcTE5NkhxbDJnRklXRXgyWTB2OWxzRTM0UDFERTM2SUZfeTk3U041SUtOQzNVeTJHR2FZMmlQTTItN29pXzJ3QUVrRFZVbXYzdVNBNTdVaDlKNnhB?oc=5",
+      "date": "Sun, 20 Dec 2026 08:49:13 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "« C’est à nouveau un samedi pourri » : à Nantes, les commerçants exaspérés par les manifestations à répétition avant Noël - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdnd6V3BMSjFwZndoNDF0YVBDQjNuN2JBS3VQdGVqZEVMa3FCSDAtMzhXaS1LaUNid25JVnpDc2dnX1BLRnAzclpVOGg5NWtYWXZLWm9WdkdWT1BSZmxoWV9PZy14VlFTcmJEYzM5WGNWWWF0eTM5cl9fUWpLZ1RNdGR3eENKMC05WHRzRkUtNjFaWlBnemdiNlFiQm9tNmRZbVU1RHBnTFpRMnBkVGZaaDBoZk1tSmE2RjRJVFRmMTM4TTNrLWhYbHNVVm82WE9Ockc3QmFuSUQxamxmMHUzUUtlSDQxLVg0SUZfN2M4VzlNVXpsVFhSMUdXVXpDODZCdjl1Q1BONnJEb3ZrcURKUEUtWEJhMlpJbDhxMVJJcTRJeW41SFY3aXowTklfNllzVXFz?oc=5",
+      "date": "Sat, 19 Dec 2026 18:47:18 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Dépression Diane : des rafales jusqu'à 100 km/h attendues samedi soir sur le littoral atlantique - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZVRiSzB2NTdQdmRoTlp2SjlYYWxBRGplVTB5dXk5M2xOLUU1OUFtX3dkV25tNmhBSHpqOWh6UDdZWnFmcElXMnlRcm5OX0oyLWZ0aV9RY01TMjlOSjdRUjRpdGVEcUhBWUxwWlBRMU5CQ1pmNml0ODVIS3hPQmtwVkR6cFcyV1p3NDZ2VWNISzJMcFdBSlFjYVEzY1JhS1JvVUpDTjNFWmdfdTlCazhCZHVLcTM3aktLWG1yTmVXOWJtTHdtbUZRVC1UMzE1RnV4enY0dVpZUVk3NDl6UFpRdVUweUMtVl9Uc1Y0ZU9wcWhvWEdLUUtocVhrQjE?oc=5",
+      "date": "Sat, 19 Dec 2026 10:53:43 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "EN DIRECT | Suivez la manifestation du 19 décembre à Limoges, sous la pluie et encadrée par un gros dispositif policier - Le Populaire du Centre",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUhkUjdKVk9lVzNLY1pveEpoSzVQaFJ1Y3lBLWJ1VzAydXhyS0tYZGtJTnl2R1hFZ05TNnViaE9VRjRibnJBNlJGWWtOZGxEMVcwNHFBTExoYi1FX24xakhqQVFOZUE5VGg3WkpITk5XZmxzc2VpTXdBVXo0cUNRNUkwZ1hnX3FubU9WZWJkYVM1SDl5TE43VzhFdU1VQ1ZfcUttSGVsankwVWdmY2Q0Q1g1RXNsRktLZUtF?oc=5",
+      "date": "Sat, 19 Dec 2026 13:17:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "En pleine présidentielle, les critiques fusent entre Lisnard et Bayrou - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObS1TMHZEREczMl9rZXFHY3M5dmUwbi0tdGpPVEFOc19RZ0FCV2VIT3VIQTh4Tjg5VGJlN0lFV3VSWUJKRDlYaVV2YUdWcXI2RVVyNjJuU0VaMFpwNGpnZEN1M1VEeVZrcUJnRlc5eUpPSC1GMDdCb0RoMVcwa3V4LVJMZ0g4eHNkcXlIS3BGYmpiNHIwMXhfWmdsaU4xT3BPXzdOVmU1dmkxQ2VFMGdjT3VaTUlSZy1Rb0RHaTNqTnJLYUk?oc=5",
+      "date": "Sun, 20 Dec 2026 05:26:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPOC1VaXFRVUdGX2d1d05qaDV1UVVEd21wRTFMTnRFeVQzWU10ZVhvZEgxbTJDaHNkTzdSSWl2eXlXRXJvNjFMSWE4R1FBYXpuLUZ4Qy1VcVBsaTVEdjdrNDAzNm5TZmJ6WmhFcHo4NmVkWTZTaUVYSE16ZmtIQUJtRWw3S1BTVzVvQzRDMFVhMUxKaDJKWXlSMjB4cGhKNTFfMEdsbFpoT0tteXNYQi00YUlUZGFHaEdQX05EY3VENmMtSklwblp1QmlDbVctZVdqQi1SR3B1RVhFdGp3MWFuY2xKc1VnMjQxYzAtYzlUeXdTcDd1dlZQSUYtSWxraFlpeFh0bnZRQXBKNXMyNnF1d1VnZWxYNXJhRVRCalRyWFp6b1p1WjlB?oc=5",
+      "date": "Sun, 20 Dec 2026 09:09:04 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Gens du voyage : gendarmes attaqués, routes bloquées, enfant placé... Ce que l'on sait des violentes actions menées par une communauté en Bretagne - CNews",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ19kRmMyUmUzdkRFZXpCU3hid0NueVJkZ0ZHV0ZaaGJIQmdRcTVOZVRTQmZMRmViVG00WXlod3lCeGk0MS02MU94T3ZNVzUyblJZSUtxOTNMZmZmU3F6bUc4U2RDWldfLUVHTk42LWgtekZTdDFaTE14Ti0xYTE3eFJsV3o4YnN1R2Z3Y0FISHNWdDRjZnAxSGlZSjdNdHlHc0p6dXlCT1QyTlJRNE43VHRrMnBoVldQWjgw?oc=5",
+      "date": "Sun, 20 Dec 2026 11:52:48 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
