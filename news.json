@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-21T17:14:45.074966+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-21T19:42:41.767597+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWUZ1MUFKR0lqQk43bmFqNXJJejBGX2pvU0NwZnpEWWxkNEtid3hJMkQ5QmU4clNhcm5PS1ZYZG0xeGdhT2IyX2J4U1huQUdsNDZxUGlGQ0hhejZneEEwdXlKS1M2cGR2MmMxNTd2d3dORFlma2hBU3lKenl1ajcxaTZOaWc2Qjk3OTU2LXByYmRyRWZ6ZGFQNzRuOXFjZEdZdXhOa2NNVXNNbFViWWRfQWk5Y3FJclJnVXlZUmE5cGk5XzFqZmVPWHNUQXFIc0lsVW5JWXZlaGtJeDA0bDhBRXdkSV85MmxuLThucGFYUy1fek1NeF9wVk90OXlSME04Ri1jWUZzc2t6VnBfczVHZ1MzQlhma0FwcGM0bVJtd2t6UjdPcTd3?oc=5",
-      "date": "Mon, 21 Dec 2026 16:33:09 GMT"
+      "titre": "\"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 21 Dec 2026 18:33:38 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT Présidentielle 2027 : Après l'accord avec LFI, Amine Kessaci quit… - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN1VUbjVrTVllRWQ2ZUd2eUpkX2ZXRzRfUHIyVDZzR3Vwd1ozakRmSzBDeTRwRXBYTTdOSVhDT29zVDV2U3ktR2pSUlQ4ZVNJZ0RMUEdnUzRTWFpOZ3pFUTk4SFVnTjNVSkZIMFNhSTNLVGl6VzFuaE40WVVDUGZReEc5MVZLRG9XQUVJRmtHVjI3ckotTmRkYld0YV9qMEVUREFZV3BlZ0lQNWM2WDRfUlFPSi1rcmRtUEhSTERQazRVZEJMOXRN?oc=5",
-      "date": "Mon, 21 Dec 2026 06:59:40 GMT"
+      "titre": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 21 Dec 2026 20:04:06 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Violences physiques et sexuelles, enquête ouverte... Ce que l'on sait des tensions dans le Morbihan après le placement d'un enfant issu de la communauté des gens du voyage - RTL",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNaDhWZEJSOVJTZV9CYnRqNTRrSXFIb054MWZEQTVpWHFleEhmbjMtdWJrTDRaM25iM3dBNWhVM21jdE9WdUxrbTRBRXFUZ0x0NjF0clVuTVBaNjFSdGZ0N1phWFcteGVQZXU2RkQ1Y1VoMGtHMkJnS3ZmMWNzelB3TW51akFkN3JaaXFvRUxBZF90cmE0T2pBUzB4LVg3QnZTcDBSR3FSbVctM280Uk1hZHpOYmh3WjdzYnp0UEJYVHpNZFZibjhWTW5JUjlCLWwwUFlsRkJDakFQX1pmRDJ5ckN4WXBwYXpjUTF3YTZDY09QZWdNVzd4eUF5R2oybUo0ZlVWT2pyWnhTUG9EOWdjOUtWQTFLb3ZvdUVDQ0Y0aDIxeUctd3dpOW00LWtXbzFWVEFLYmJQVE1DZw?oc=5",
-      "date": "Mon, 21 Dec 2026 13:35:05 GMT"
+      "titre": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 21 Dec 2026 10:49:48 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre - BFM",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPc3lrUENDQjloVFBTd3ZXUGVYOVVva2ItNE1LX2MtYTRGSl9jd0pFZlN6RGZveXZtYnZnOFNDd1VHUjlNRzNFdHVFcjVWSXhSV2w3QWdaWlE2VWxKZEdRVDZiRWlvQXdZX3IxUVNPVndHLXRBREptQWFrMVJKRTQ4dkFNbktPV2o0eFNNWU9kMjVIRjRXeVpTZ0dITUFmZnc2SFloZS0xVUFUdXNBYzdCOEE1TmRSbjhaaFhJSWRmOUw4cWZIa0d4ZEhQTlVLQjZZNXo5NmxsbDItTXhjWFZ5TFV2YjQ0Yk9WbUI5dm1jZ2V4SVBKUjRMMUFXMnUyR0MtX3dveHAzaHVmb3JWa25KYnJMdE5BOENKN1cxbWJjNEg1Qm5fYWtwdlVzY3dkX28?oc=5",
-      "date": "Mon, 21 Dec 2026 08:05:48 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Royaume-Uni : Philip Young, ex-mari de Joanne Young, connaîtra sa peine dans une affaire de viols sous soumission chimique qui rappelle celle de Mazan - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYVJFX0w3eU1BZnAxQ3V4NFdCTGdxYVExMTdyZlBZcUM4NWt2cks2RjRmRU1DNWVFX1NKRjQwZzZxejBuZzNnXzRNTFc0emJzNFNuMmxCdlRYdE5kTWNXYi1TeFZla3Q5X1dxdXQ5MUdPVkhpWUk2RnRBVTJpSTVvSFFxcWhnX2JaZ2ZNRmRBZUZkaEF5Q0xsLWxkODl1RXU4N3hoWFNKNFBlR2dZekZjNDNxNUM5aGdqd0RKaGhTNnhMaTFMdWJxRG1mZTh3ZFB1bS1GU0lMLTVQeVhRZEhiLW1ZZGRTdnJZYmtsSkdIbmZGVDJjaUlNWHA0cDhlY0pjWUlOdDFsa1Uxd3NoRVdhTFZORWg2akV6YWhybklnMXZfR0R0aHZRTXdLSTgwSDU3OGcwSFBHQVNNUW0zRUR3TUR3?oc=5",
-      "date": "Mon, 21 Dec 2026 08:12:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObVp4bUVNcHlWeWVBMnQ0ZW9nQ0tJSFBrVUsxMXE0MjBiUElTbVZpM3BESmMwUVlhcWRsdE9kU0ROdU16Z0ltUVhEU0l5aU1Za3dWZjkzMFg3d1NNd05hMHhMcHlyMzNFZWNldld6T20xaG5oa3A3X2lJSWE3SlFORzdCZmFoejZpS25ManFIRHpiSWZxU21lckxTelBoR1NWN1ZheTlQVURnWU5jVEtOdk9pYTdmX05VVkRLR2luRUlZRElWWW5qaWtHdFRJTmpEd2pManlLMDBvUUlaVlpETVMyUzVOb1JqaFRwQnZ3?oc=5",
-      "date": "Mon, 21 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Adolescent de 15 ans mort après trois passages aux urgences de Mont-de-Marsan : une enquête ouverte, notamment sur sa prise en charge - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxON2FKazhPcDRrczBVLUdQRlcyMFVLMy1RWl9PR0M3U2VwVlBqVHRSMUplSFFoRHpQQnpNQ0FaZzJDZjdta1V4NEFGRl93cHBsWmZncmJhb3dYSlRJU2p1SmtqWVRNNGdLUjY4YS1DOE9sSXRCUERQUVYzM1ZMb1Q1UUlWOVdqWmh2N2loUFJCMk04d1lWVnJfeUc1MVRxcWwyUzVyMjNTYlJNMWowT1dqb0NSaW83eDQ2NHVHSDRkbkpEYWJUbFRUMzJleThFaF9WNm1HT2FTVjljX09ZdVRWMEowTWN4OTZXLU9RdWt2aGIzSkNzaG94V1AwVHhJUDBvbTFxTkZfWFFVQkIyWnloZk9jUHhfWkJRUldjajQ5WDl5RGswZWI4Nk9DVks3cDlnQURMckQ1QmZtdWto?oc=5",
-      "date": "Mon, 21 Dec 2026 15:21:40 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Je suis très sollicité par les partis » : pourquoi les maires de l’agglo de Quimper sont peu enclins à parrainer un candidat à l’élection présidentielle - Le Télégramme",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPLXlKQ2FSXzI1aGt3SzBrOFB4RF8xbGJqclIwYUlHdGkwcWVPN0ctQkVQQkVCallxSk1HbS1iOFRydC1zUlhseGxydlNVYUV1OGRDR2JOeV96emZzd3NNcm5JSDQ1MVhTTlpzN3hXUlh2VGJDMGMwRWszVl9EaVlOTDJVTkwyeGRvb3pjUmdQcDZtemlDdWpfcTFyUms1cVc3ZjVadGZrRUs3RGtnTkJSOWZhZUlQMFRqNFBzajFGdlBLMTlZX2tkTmNrQlJoZ3dQcGViTFVvVF9Fa1lWaV84OEx0YlBWS01fdVdabzVZajl4R0ZkalRoVFNpd3pjbXhLLVhQNXRjSnZzMFJUT25QYnFtNjVVMS1Wamx4SDJDell0LWRUQTl6TkNycG5nUEVTUFJkSw?oc=5",
-      "date": "Mon, 21 Dec 2026 05:00:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "VIDÉO. « S’il faut bloquer le dépôt pétrolier jusqu’à Noël ou plus, nous sommes prêts » : à Rennes, les forestiers mobilisés - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOWlJHRUk1OTNNU21hcU9RamhDVnhEbjVNNDBoMmR4dlFYZk5ITDhoTTJLYW11UlZqa2dKZjJ5cUpsMFJXQ1dEeGV4cGNzMjM5NEF3OTdPbnhyMTQwRWxya2UzZzlGSlB4MmUzX05UaXpzVjhwZEtSY1lWdmJnZ3F4ZDlSb0p6NTZUSkdScGh6WFEwM0JSNFpVUmpsUmxsME5DLVRhMmtQY2V4QS1ySGNEWkdCWEhpeHpuM3VCQmFZcFQ5RzY1MFZTQkt4QjBNQmFiMDhHWHY1M0hYaTFySmlDU2hnZkl2S0thc1lSV1NQanhmeUlnX3lTdWRQZWRtV19ZeUJZa1hzcHp4UWUxTjAtaGZTZ0toWHlEa2ZvNmFZTmlrY21hQzJjeGc2dm1pNi1wM0NKZzhn?oc=5",
-      "date": "Mon, 21 Dec 2026 11:02:46 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : l’écrivain Pierre Lemaître appelle les « boomers » à ne pas devenir une « génération indigne » - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdllZcFRQZzk1Yk9VVTJHYW5XeFh5NVkxTmhOVlBMdlFmeHAzVkphdE1wVDl3NXI1dXVET3h4SHY2ZGNkeGFoVzB2bENrSG9Wb3pDVXhORWRGZDFPemphaHFyZkMteU1GRThfd0hhcTVXZG9IcV9BS0FKeWkyN05nOVgzelI4UU1oUUMxa1lqX3hITW9mOWRuOW0zSll1MExPakJWT1p6WVY3UEFFeUpvY3h3VXNDcDFyT2V0bjV4cktIVDhqSzJMM2pVbFNEVUVEY0VrMDlKNWZwSWgtUE5LQjJxUTZVc1NuQlY5NVQyVHJ5Z3VSMkJr?oc=5",
-      "date": "Mon, 21 Dec 2026 13:09:02 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre",
+      "lien": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 21 Dec 2026 19:57:21 +0100"
     }
   ]
 }
