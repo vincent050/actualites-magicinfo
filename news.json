@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-21T01:27:17.979152+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-21T02:42:21.506032+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias - France 24",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa0FqcHVHdXllMUhvVXBuQV83OWZHZC1Fdlgyc2o3RFpmZEJINzdlQlAzNG0wRElqRTA1aUROMTFySVNsLS1wdnNYZy1DejVjZUt5aGFvNlR4MkxUaVRGWFlIc0VLSUVCZGZCMEtFZWJIaE82S1Ntd0k4anRONGwzMHhxMXg3UHA1WXh1QVFWWmdORktjaWxURXdKdFN3Zmxvd3NvSVg3cHFqSDd0RjdJMmltY05PX2ZZeExHTDJyYXppaC1yMVppS0dkeWMxMDRwWV81V3hUVlhWUzh1WUZRandIV19WMXI2akRxdk9n?oc=5",
-      "date": "Sun, 20 Dec 2026 13:27:12 GMT"
+      "titre": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 17:36:16 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Secoué par la percée de David Lisnard, Édouard Philippe peut-il encore inverser la tendance ? - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT2duUTU2bDY0VnVERjhFZF92NXdvYU9MdVdKWjlFRW9rTklmVEkzS3ZsRUtRdE5nWHFwTHh3SDQ4X1dsWFJVSEstY3RVeFJtakczVnRNa2IxZmtKeW1iX2lWWi1ObEphVUZmNjlYWVVuSGRNSnR2aWNHUThjdlBjWVZ4a2Q3YXRzZ1kwUUdzVTFBZVpyNWFrOTlKaUx3NzdWbmhuNE41QzBlSmgwVWhjTmlHdkVjekVmeTRHOUtCOVFwVWpwSFJPM3dEZTdXcWx3cVdEcG9vTlE5TDJBbWk1VkphTnk?oc=5",
-      "date": "Sun, 20 Dec 2026 17:40:09 GMT"
+      "titre": "L'équipe de France sacrée championne d'Europe de handball après un récital contre l'Allemagne en finale",
+      "lien": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 19:52:23 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "L’éditorial d’Yves Thréard : « David Lisnard victime du réflexe de caste » - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNW5JWVcwZ01xVkJyQThIRm1xV1pMR0M4ZEJfRE56VnNLOWNwVmdGWTlpWjJKWXFyNy1wSmtwcG00RE1Zem12N0FkR3ozTk56bmFfaHE0N3JheEdNOFUyeng4eUZnX0l6U1F0b3FCWWJma1VpblZCa3lXc285MUdDTmxzc01POU00OGtGUFphNFlPNW5HaTM3S0ZWSmZIRWNKZFE1bVNnRlRZMmdac1A0aHdLSXlMZw?oc=5",
-      "date": "Sun, 20 Dec 2026 18:50:20 GMT"
+      "titre": "Vagues hautes de 20 m, rafales de vent dépassant 110 km/h… La tempête Diane a balayé le littoral atlantique",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 12:26:27 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa2NWMXVfbXhpaWp1dGxrWHlPMWhLN0JYTS0tWk9kdU16TFQ1ajk5d3RpaktjU3Z2LVRZX3lacV9aWTJaaXdfX0NnNW11bEVKV3E2ejhha1RxelR6TzNfdUozcjN3ajdvWmNLdkdnblVtbWZJNlpEMzdaZFhxRGJ0QmFRVXpTY3dTY3hweEJaWHl0WmFFWG5UUjZDbUMwaGlMdFU3ZXV3a1pvQk1ZWG5RU0RuaVF3dVNBWFV5MnNycDI2Z1JKTEQtbUMwRF9pV0tFWTBIZHFKYzlhNGpvMjVqdDNKeXB5eEZ1NWx5dHhsdmhDYk5vMmVMRmZmaW9zbThtdTk1aXVB?oc=5",
-      "date": "Sun, 20 Dec 2026 16:15:14 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Sondage présidentielle 2027 : Marine Le Pen en légère baisse, Jean-Luc Mélenchon et David Lisnard se disputent la deuxième place - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVDllUXp5Rk1PLVBSVWUtZXU0TDlDVmZxQWd2NC1TMmVQNmZnMzhpdmZ1TmxPeUNidW5NcjZHX1JxT05tMm1JTTd5UkZ3ZEN4N0RuSWxLbEhOd25aNURwTnhfbnFiSjItakp3NkROSlN6S0hHaHNST0cwZ3NpN19yMG4yaTZSUXdyQ2dUUUZBYXhaMlZ4Q0Z1YVFpenFfS0o2T2lJQ1llc0h0clBJSllMV1RPM0VSbUloUm91eFZtUDlxZUdhcDFMX0dSN0E1MUx4bVpqWkRKTDZpVTE5RktBbXJPVnIwTWdNcFktczBRRXp4NjRXeF9SWXFCODBTRHo1RmVvd3VENnJTRExTM0hUQ3RDbXNESEF6YW9obm51R1BhUG9kUnZjc2NhSFNKS0pJX1hoWHdjQ0plQVRlX1VPMENBYkE?oc=5",
-      "date": "Sun, 20 Dec 2026 14:36:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : hostile à la « radicalité » du maire de Cannes, Jean-Philippe Tanguy « ne veut pas revivre un deuxième Macron » - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONy1VRFZVOHZDdzNDQks3ZlUxdy1iSUFHeTNQQTdLcEU1OWxsQ2tHWVdLRzNtcV8xZks1bXUtMlcwMllmZHlCQ3RfbnhzekpKRXhFN0ZHcGMwWTFDc0lqSVJTdTFrTnFrOWhpZXJIMkZvOEh4MDRRelBBTFB4THFuNHliZC1vQjZ5WXd0MEd2bWJpRWdoUWRjd1J1YzFOMDY2WGNVdGhYdU41U1FrMF81bnNjMV9ST0hCaGt2YVkxU3lqMkxZVTUzYUxOamx5VFlRdkN5aUpDNFU5UXFHRzNkM2lqd3UxQkVYZm5vXzZLa1VuMDM0S01NbmFCa1hNMUhVQWNrYmEtRTFLWlhjWnc?oc=5",
-      "date": "Sun, 20 Dec 2026 19:42:57 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Un lycéen éborgné à Tours, Nunez juge inappropriés les propos d’un policier - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVVrcWhhcmhqZFhMUEpITTFPdFRVLTBOak45d3hWdWJLYXVaOHdxTnNraXdPalAxTHJoMFA3Skw3a001OFluSkNTRGtyU1NueEFJS2F6OWlDNlVSSVFlQ2ZBVU1EcmNqMUxwNU5FWjlVdjkzVzRZWXJRbVJQd0VJNWNNWXFyVjdRRi00aWtLVmNYMXdMS2U0QWhyaEozU09mazItdjQ4NkpiZWY2SmQ1d2hQX3JoTHpjV0E?oc=5",
-      "date": "Sun, 20 Dec 2026 21:01:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Fusillade à Lille : un homme de 20 ans tué par balles et deux jeunes grièvement blessés - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ1VQY2twai1SYktMUkdyckZuQ0tsWHZ3VTJuc2V4NDZsM054cVNqdXpyWTJCTTZPd25ZRUJWb0hPdlN5WllGdDdIcjdxSmdRSENNUHNpZE12Z3lZcVVVVVI4S3FQWU5ucGNtd1VIdE94ZXY0OEZnZjduemswWkFsYzFMZlhoY2tucFdXN1ZneHk3bm1qTERkZ3ZYRUlfOUwxbGdzaGNYcWRvMkRnZXg5X1dQdzJ0TUFqUlUzZ2owc3owaGYtZTdrTFpqMU9WLUVkaTZfM1RUNGxjbkU?oc=5",
-      "date": "Sun, 20 Dec 2026 09:12:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Tout interdire : ce degré zéro de la politique du maintien de l’ordre est un danger pour nos libertés - Libération",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeUNJVHUzMk9IbjEyenotdFlkMTJIbzFDSnEzdlNBOVhhanV5YmRVbkZJT3lieEN1X3VlY0ZtZGxYcG9qcTRoRXEzN2EzYy1qRGZBWVRlT3F4N2FsNDY0NHVFN3E2eEUzZGdMT0I4RWlDSF9pemVfOG9OX3pBcU1VRlhSNDlGLXYzTjdtV0NKRTRGalRJWXhBeW1TcEpXckxpVkpLSWRsazJoS1NUSWZUNnotS0RHTWNTQXJLX0Y2RF9Wa0Y0U2NyYjlsMlU4bjRGU2xIWmRQQlJPTEp1bW1XYjNId1A0dWlfQUtaaWtLVGlSaHYyUHQ4azNpTlpaLVNm?oc=5",
-      "date": "Sun, 20 Dec 2026 15:39:35 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Barricades en feu, blocages routiers, automobilistes à bout : en colère, les gens du voyage ont paralysé les accès à Vannes ce week-end - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRnp1Rjdwa01vRWhhcmpoanRublkzMm8wNTNPS1ZFOWR1SklsYXQ4QlBRMkRSMHZQSE1PZWd1QWxRUFJfT3EtaGl3VWhOZ1pIajFiTmFIX092YUdLNDE3d0pxMDVhbHE2RHllSlB5Vm5OcDhvanFEMlRBTkJQWFloeUw5R0ZRUGpwSmEzUk9BX1NCVTU2WUhodVZTTEpySXJFSnBSOEJ6TXZZckYySlVQbG1ZSFNrUFpSel9zbnJHN1FYS0FhbWtUc01Ud1FYZGI5NVA2MzdTckNObjhqc0FVTlJFV1lPQU1na0FGeTBsTGE5STd1aDU4YTlKZ1dWcDY5azlEX0ZpakZCVjZRT3R0MXQ5aDY0ZUhkc3JsLWxXdVgtUE5DNFdUUC1Cd29wVU1fclU0UGdn?oc=5",
-      "date": "Sun, 20 Dec 2026 19:36:20 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 20 Dec 2026 18:00:04 +0100"
     }
   ]
 }
