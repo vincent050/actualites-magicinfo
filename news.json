@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-23T03:39:42.502725+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-23T08:30:27.038598+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQVVlanIyWXlrSFNzNEhYMjM1X2FZZEVoQWI3bHpGTUVCU3JLSzFCTWVRcWluR3ZoSmkxcXJBTnQ5bWg1enBTY1lhOENhZ1J4Ulg5Rl9RZU1xbHFQRFRsZWNsOVRFTmI4T2k4YnNMaDk0Qml5cm5uRUNMUlltRTlnSzQ5YXFQOVBUYnAxNm9aMnlhXy1kT1FCNTlTckl5OTBjeTdETUtCSDdublV5c3U0dWtjUDJMTmlqU3pBZktuek15ZXB3VGdlSUlvZllwRjJTclhzQkVXUll0X3VteHJUcFJ1Wk1fSktFR2NDeVp1OW5iWWRsS0VxTUtjcDloYmhycGJQR1ZTM0tYU25KLUZuVkNjWGFrTThtNzVOS3VlZUg2ekk5SHV4cm43S2pnSWM?oc=5",
-      "date": "Wed, 23 Dec 2026 01:32:48 GMT"
+      "titre": "\"Synonyme de cinéma\", \"cinéaste légendaire\"… Les réactions du monde du 7e art après la mort de Clint Eastwood",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/synonyme-de-cinema-cineaste-legendaire-les-reactions-du-monde-du-cinema-apres-mort-de-clint-eastwood_8340974.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 06:35:04 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Après les ralliés, les bienveillants : ces macronistes qui font un pas vers Lisnard - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNlhxVkRUOWlBQ1l5QVNyU3BESHFrY3NsTmhxODVZMzA0UW4yUGw1ZzNnS0VKdGhTZEUzcG5vUWpPU3RtZEJuY2xabC1Lel9iMElVcWVGckpPUjgxSVNyR0dvMUVBVzNqMWNFRXlrbFItZDNtRUZkR000YlRPZF80TVNyTGw4ZDFWRmE0Qmdjc3BMT1dxTTB4eG9GZHl1NThPbnNOSkg4b1JRRElZSC1yQWxic0ZSa3o3SG4xWTdnaldEVnF5RVlBUE1RREtzRGhWZWtaYVBNWQ?oc=5",
-      "date": "Tue, 22 Dec 2026 12:20:04 GMT"
+      "titre": "Mort de Clint Eastwood : Morgan Freeman rend hommage à \"un cinéaste légendaire\", mais aussi \"un ami\"",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 09:06:56 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYTh5WjdFbHJpMXAwdHhTOUd2OGVNbzkteUJhRXpHNmlTaERWSVRsUDhLM0Z1SWhUNGUzYmFkMXFmSWt5QkhHOVVwRWhFajlDSlJ6b3lQRjNST0hJcGVraWRKY0ZGTWFVYU8yU2tDUmw4Q1pOSVpjSHppb04zeVduTTQzYkhSMV9sT19zRkkxb0Z4VWloSjM3WVJLeW1leXN6WUpaMEd3WWlZalMySFFXVEIyejVKVS00OXpvTlFwcTN2VHZJQUZVaFVVc0pwUU1DODFkVUljbFBLVnh3WkNvd1Rxem80NXNDZHVVOGQyS3FTUGQxSFdfUVhzVUpVVkk?oc=5",
-      "date": "Tue, 22 Dec 2026 22:01:34 GMT"
+      "titre": "Clint Eastwood, légende du cinéma américain, est mort à l'âge de 96 ans",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 06:55:56 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdS1hZmtYTlkxbmpCTlBvTXFqdGVjT2oyLThLNElEZ2tZZ1JObFZZcElMM2dUU3BNNHZNOGo2QXdHOFF1TzRxYktLYzJHcEt0OXFzRGRLREJVSFBjM0FlSEpGcHlveGlvellQTnpvdlZxRzFVeWkwM05YRTVkYVFDblQxSGR4OHRwTmkxV3Z5ZjFsdHlxTTk1eEVHWWszMnFZZjVNWGtISVNYOGtONXBwemZqc0ZLd1E1eHAyT3JHMU9JNkdhNHYzTnZYbEgzaHRqYmdjZjhpYjMtZUV1b1I4YmxxbkxyUzh1eEZnNnRPM0RCNDRF?oc=5",
-      "date": "Mon, 21 Dec 2026 18:19:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Demande de stage à l’Élysée : recalé faute d’«exemplarité», Hamza «la douane» dit avoir trouvé ailleurs - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPak1CS0Z2NjJhVk5TcnFlYU9iZk40Nmw4R3dtUDRmTXVuS0lUT1UyMGhRSTdrTS1GSDRrQTQ1UElodVY5VUVjOGJFR1dUaWpWenV1d0Y5cFAwWllQdlBLV3NPTmpyLXBCdnpHYTRjbG15R0RJTWstUjNJUmJsN2d4RUxKeEV5Rzd2OGppZ3NxUlN5b2p0MGVOZ21uM3hFd2lzMTRNN0d0eUFIOUhRYmdEak1GRXZKd1hCUWo0Y0taTHBSOUM3ZU1kSnhNVGNWOW1USFlabDhR?oc=5",
-      "date": "Tue, 22 Dec 2026 22:01:58 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Incapable de se soigner en France, une malade du cancer saisit la Cour de justice de la République - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTFpRcHhqR04xYi1wckdLcHhPaUpVX0tOOFgwdUtKczh4eWU0YTRLeE9MOHZhMnB0VEJlR1pkdTZCQTV1czd1X0VLblJ0c0dfQW11ZDZ6UGtKSVo2VWphT0dRdWw0dEZsMkpjT1dxVzhxTm53XzNoSVBkWm5zWVMxNm5ORmI0THpSWnF2NV9GblQzV1RocWNYS0ZIS05MQ1hPX2NuV1NULTNkejQ5a1dCbkpjYkN3VjVUUElRUmtYRFZDRDQ0eEhoZmluS2RxXzRXVmkyV19UTUNJdDRtb25Ib0xPVzFsRml1eG1VSzdPcDlhQQ?oc=5",
-      "date": "Tue, 22 Dec 2026 20:03:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Disparition de Luka entre Strasbourg et Kehl : les recherches toujours infructueuses, son père dénonce une « inertie » dans l’enquête - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOS2ZyUUt6YmV6RUFrcVRUT1RubzRvc1Q2YVNTeS1lVWdSNFYweVRtRnRfcmxDVEVlb1REeGJsWTRRdTlIX2RhNFdIMlRhS2sxbVZzVGE2cVpFNU9GOXhBbUZyUzV2U0wxV2kxcXVHR2FjbGlUY3hkdFQ3MC1jWlgzZXJjNU1scGZqNF9QNTFuN0ZOLTlRM29ELTlQLVpqV1RSMHREQmd6Zzl6X2FzTWV6elVYd2h4aWlya0NmWEVuSlE5RWFBRVNLRHdqX2REa0Y1RUN4ZHhUNzhYLVJPTHpVTUNoeFhPVVRpTVMzTWFqTzcycUwtR1BQdnE2cDFkbUxHMEdSQUtKdUlscHVuYUtRb096TDYtNG9JT3ZtTEtVRGdoVGdTU3JHUVZ6Y2FtbF92cDRFYjJDZU5CLVk?oc=5",
-      "date": "Tue, 22 Dec 2026 16:25:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXQ5WTk3cFkxVjF5Yjg3UmlXSXVpVFJHYk9yTzZXTkEydTJfSDVlUXZYVlBtRkFMUFlEZmdsRjFkZmJQQkV5bVJRbDdtVW90YVdCOGpfM3JiSVI5SG1OY0hCSi1zTHZkQ3k0WUFUU25sVHR5UXFTeWhzUldfak40OVpvNFNSc29mNkN4R2xadHpZalMtVWxWWFR1eE83dThWME1qVW9LVmQ3R19pRThTUVNxbS1QWEt1VVRkZUhMaUNOSHVaOEtLYXliVTh3ODhqWktkVExfOU5IaHNqdmxCNWhidDN4WjBBQ0Uwa3doandnQUxDeEVKV3o2bzF5d25ZRjNpYXBaVjZtbVFTXzBjZEdtR0ZPeXhuelQ5U1B1Mk5TOHRrNmdyQUoyaUZOVWp2MHBlWlRFU1Q5ZThPWThJTjJ3?oc=5",
-      "date": "Tue, 22 Dec 2026 05:00:04 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Que sait-on vraiment de la vraie (fausse) entrée de Barrot à Gaza ? - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY2RReGUyMENKcjZ6NUZWbndUamJNV3BxVUpreXdUQ3c5Z1ZIU3Y3YlBlSE1iZXNPbnhaUTY3Zk5hNUpEMENidGxoazhZMERDNHh2WjgzemZMWVdUQVhZeWVxOFROWmlGZ0l3WGQtV1dRS1RRUXAzMFpWYXhoOUZKTHJ6U050S2ctaG1oQkdRdzNCd3dyNXZ6Y0Vqczl4eFZkbXZJM2RlRkx3QW1fanZTdDVMVnZKRC05cDFYSm5RdHU3amwzaUpFVnNCcHlvSzVNc3JfbUpnYjdySDZOTUtNa0gtSmNGNU0wVHY1Y0JmRmNUNE5yYXhoYUFWOA?oc=5",
-      "date": "Tue, 22 Dec 2026 14:59:16 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNN0ZiQTIwZlBkNlFTczNQM0YxQ2tLVUg1NUNxNUVQOFNRbkEwbEVUQnhqMEdEQnhRRl9OZ08ybmZTU3k2SmFKUEpwT3Jod0dPZVdIUkpEWkdVVWVMRHJWVEQ0RENRWFMxakRiTUZlOXVzYWVvY25Yd0FsRFRfSEFRblRKQzJfQXduQzNJRlMybEhUZVVwOVpVc0dsbEhvdUt0NGQ2UUozWl9CWHcxMHlXNjgzMmM2SmNnT0lZb1dSaS0zX1FnWUxjU01TYTlCMWlZR2dtdDhXb0ZSZ2ZCU1h1ejZhc1kxRzVvRElBN1k5U3F1anh0Q1Zyb1ZPQ2FHdXhEZkJUbExn?oc=5",
-      "date": "Mon, 21 Dec 2026 18:50:03 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"Il n'est jamais trop tard pour apprendre dans la vie\" : Clint Eastwood, l'acteur et réalisateur avec plus de 100 films au compteur",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/video-il-n-est-jamais-trop-tard-pour-apprendre-dans-la-vie-clint-eastwood-l-acteur-et-realisateur-avec-plus-de-100-films-au-compteur_8341055.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 07:07:44 +0100"
     }
   ]
 }
