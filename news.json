@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-23T10:55:56.572702+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-23T16:00:30.600959+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, mort de Clint Eastwood : « nom synonyme de cinéma », homme au « talent remarquable »… Suivez les hommages à la légende du septième art - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcHM1ck5ZV05uRWdhMUxtTW5OMWpZRGpaUmFzUzNKR2RzckhRdlBKS01acGZxZXVESEpoZG5SYlFneG45OGpPdFQtNWZMSlRWZUhfSW1ZSy1ldHJlYzhjRkdXQ2VpU2x0bzB1Qk4zUG44MkhwV3J3LUg5MDFLVTJDNDJBX3VqdWJjQ19VLTdWbWVyT3prUXlBUHpNbnlPc0RZRFRFNkxsU0I5a3lKaGo2elVTTUNWR01Hd3Zld2N0TW1mT2s3VDMycEM1MndlNWJLNDF1YUdiaHdTemY5dkhKQ0VZZk9NZ3BRclVHdmRHVlV2ZGJSWF96OUhreXYwUDJ1aUtaYVlJeG55d0U1b3NFaG5VbnpBYzEzbmhkZFlpUnZacVU?oc=5",
-      "date": "Wed, 23 Dec 2026 08:58:22 GMT"
+      "titre": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+      "lien": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 16:10:13 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQRzZ3OHY3X3Rvb1hubzNfX2xSUzVGUmN1NHFIXzl1VEh2UGdvaFo2ek5DN29aYkZRS08wZ0otYjBnbm5sbl9waU4yUlhHWWlUdTJVeEEweW9vOWtJSVlyY0Q5Z0tDUmRRcm9OeWJaeFRDNHR3c2ZxXzZVMFVKckZWS1pBODFEWWViUFZXVTBRbkRZbTQtbkJlNUg3MWFORG1leXVTN0hiUnVDTkdUTG1LMGluZWdSWEt1cnB2RWFMb2Y0ZXk5YmIyQzItdEdvSDhCSm50N0FQSFNmUlZFdEJvS0JmdVd3Nm1TXzJ1MFlmUmJ1Nkd6LTQta3dBYVlrYmhueTNHWDY0SWdwQTBCYXZNUEhOUkNZRVRldUR2eFctTk5sOHdwQkhMZm9SMFBBYWR3UWNpcFFkUQ?oc=5",
-      "date": "Wed, 23 Dec 2026 10:02:49 GMT"
+      "titre": "Election présidentielle avancée d'une semaine : \"Cette situation est insupportable\", fustige Jean-Luc Mélenchon",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 16:33:55 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "En Floride, Donald Trump mise sur Gadi Eisenkot pour relancer sa diplomatie au Moyen-Orient - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0kyLVZESjBUS1ZzOElfWkZOOGtiQ3N2TjVadGtrN3JzdEhWODR6TENqbWNKRUpieUNscjcxUmVZVHRFTzhxdkt0X0VoZXhWZWpqT0I1SVhJeU1VV2F3MkRNRllFcnN0MlplbEVpbWx6U29BVk1KSW9UX1ZKbllrY29uWW9aNTZWSUhJNFY1RWJuTklVVzJLQ0NOZjlEdHZqeXJmWFh0LVBZcWFPVjJLR2YwSDhSN0FTckluS2lKT0ExNWc?oc=5",
-      "date": "Wed, 23 Dec 2026 03:59:44 GMT"
+      "titre": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 16:17:57 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Hamza « la douane » voit finalement sa demande de stage rejeté par l’Élysée - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNk9heHh4WkF5eS14UGZwczRiYkdPdDFtcE9zWEkzSnJzTEZnazBOSXhFVTlOQjVhcG9va3hqM1dTSkNJZjFoWEZqQ1JvUFJNLWgxeVpqX2I4eTltR0ltMGdtYVBpWmRudWlsTDNFb0RfbzJnLVRUN1l1REdQaE4wRDlwelNPWVpOS0lMbGNzcFBvR0dMbWwtQnBHQnNsYm5zMkdTWnZhU3cxMlJhTFo5NGhqRXlmMGc?oc=5",
-      "date": "Tue, 22 Dec 2026 22:44:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Incapable de se soigner en France, une malade du cancer saisit la Cour de justice de la République - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTFpRcHhqR04xYi1wckdLcHhPaUpVX0tOOFgwdUtKczh4eWU0YTRLeE9MOHZhMnB0VEJlR1pkdTZCQTV1czd1X0VLblJ0c0dfQW11ZDZ6UGtKSVo2VWphT0dRdWw0dEZsMkpjT1dxVzhxTm53XzNoSVBkWm5zWVMxNm5ORmI0THpSWnF2NV9GblQzV1RocWNYS0ZIS05MQ1hPX2NuV1NULTNkejQ5a1dCbkpjYkN3VjVUUElRUmtYRFZDRDQ0eEhoZmluS2RxXzRXVmkyV19UTUNJdDRtb25Ib0xPVzFsRml1eG1VSzdPcDlhQQ?oc=5",
-      "date": "Tue, 22 Dec 2026 20:03:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Les « narcolanchas », l’armée de narco-marins qui approvisionnent l’Europe en cocaïne - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHcyODZqNjZDWmh0dko0cUFUaFcyWEpyR1I2OEt6aXNrTVRDMWhGWm5NRG9meUFCTjIzcVJMMnlGalY2WjJPeUhJZVlBRXBkamVFTk1ub0x4dzFZMkJodVY2R1hOQWtWSEdrRnpZQkFUS2RfQzFkcGZXSExLSmJfWnViUXUxaWhhNFZuTWhHc0NvU2hDRC14ZTNLZDBrNTNDUGlycUFqV0RRbUVBZW8zQjV6dTBUeGxFdXdKWmJMeUxuSXNXdHliOC0zZS1pell5aE82X3FGbFVlbmdjN1ZrN2pDOFJNYURabDRzd3U5WEQ?oc=5",
-      "date": "Tue, 22 Dec 2026 21:01:49 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "L’ultra-droite et l’État islamique sont-ils réellement incompatibles ? - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTlZHbEZKcG9Ca2ttUWs4REFyVTZVb3RwSmtieVgtck14T3hSUjF1R0Z5TTZ0clRidzhBUXNiZDRPdG4tNkkwS1Ria05rS3AwZWEzSjk4QTNQclAtcUJPOXp0ZzlLdDZIUTdySlF1TEVwc05Fc2dhSndrcHdoN0hGcFBDTlZSN3JWRW84X1BpZlBLRUhJanJ3R3NhVm1ENnZkeGZWdFZhU1c0QWd4U3ZLTnhCZDlfbWJsdzF6azBQZE9URzVzYW93bkhXcEZOUUlUNGlpUmtn?oc=5",
-      "date": "Wed, 23 Dec 2026 05:32:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Un « niveau particulièrement élevé et actuel de la menace terroriste » : le ministre de l’Intérieur annonce des mesures de sécurité renforcées pour les fêtes de fin d’année - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPSXpDdzAwSE9ZR1dqVjVoMk1iNTZfU3YzZGhhUEZkQnQ0MGsyVkFJNVRZcld2QTlSNnZ1bkp2a2lVM1lyVHFRYUtZZE9GYXhfM1RYU0x2R0h5c2paYUM3dXhhMkRMSnlJeW0xSVo3eDl4Mjh6UUVsZkJ1bkoxYWNUZGNNMnpWbUFHU0NPSG84Z1huN3E1VmZYUElCaHZaQjdIMTVDdTgxM0w4MmpkaEdkdVMzUDNEblFkMmtVRjhQRHZSQ1hnWHllUHhHcmNsY201NXNabWNnYnBIeW13cjllbEw3V1hLN1hGOXBYNjB0ZTlNLVpoMWxMVXJSVmM1MEhfR0pKdURyRDFRMHpnMU8xQllvT0JJeVFQOC02Q0NVaXh5NzlUTDhkbWF5RHdLMldRdFpaWS1JRnA?oc=5",
-      "date": "Tue, 22 Dec 2026 20:06:58 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Disparition de Luka, 21 ans : ce que révèle l'enquête allemande sur les derniers moments du jeune homme avant qu'il ne se volatilise - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbXhXdHgzLUtVdFVFUTZZSC0zbUcyTWMwbmthWEVuUjdmVXVrUVdab3dWUzZMbkpxWjg2aGpfeXdQcXVYUUZfTjEzN1pnemh3MTFJNERkZkhEbWk0UHZsbkQxbEpNTWZYODE5bFVHRVhiV25pQ2ZRNlNvM0k2eTRCZFhWc2VUNUZndjlibFRDMnlJS1pJNWk3X3o5ZFNTS081Z3hXc1AtS1pENk44UEtNUEI0dVRTV0R2TjJ4MUt6dmVlMTA3bVpfYTM1a3ZESHIwN25kZDlkZTd0clEwVzVrX09uX3dFMVlmcVY5Q3JoZ3NuY3hSOWhOd3F6a09wQ25RemhBclpxdw?oc=5",
-      "date": "Wed, 23 Dec 2026 07:21:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "«On fait caca sur Bardella» : la mairie d'Orléans condamne la diffusion dans une école d’une chanson injurieuse envers le président du RN - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGZWVHplMTdPN2ZkTTlJZVRLWWJJOVpURlZiWm5jbThPY3BveGNoOXpnWW9lekhzSWFFTVlIWEhrMXVkbzhXRnVpcFhVMGQ0ZXlNSU9JblNlU0MzcEwyZnQ4ai1pUWk0ZTM3dkhiMksxNFNpWXJ0dFN3NFJpb2lvRVU4SFpyN3Z5VThhZFNjTjVka1F6VlZhdU9DcU53bkFLMWgtTktWSDA2UWNua1RFQ2Y4SkxQTThK?oc=5",
-      "date": "Tue, 22 Dec 2026 15:17:04 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "On vous raconte 96 anecdotes que vous ignorez sans doute sur Clint Eastwood, géant du cinéma mort à 96 ans",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/on-vous-revele-96-anecdotes-que-vous-ignorez-sans-doute-sur-clint-eastwood-geant-d-hollywood-mort-a-96-ans_8341205.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 23 Dec 2026 11:09:55 +0100"
     }
   ]
 }
