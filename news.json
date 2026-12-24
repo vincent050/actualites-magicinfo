@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-24T01:33:57.640765+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-24T02:50:54.841943+00:00",
+  "items": [
     {
-      "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
-      "date": "Wed, 23 Dec 2026 23:29:15 +0100"
+      "source": "Google Actualites",
+      "title": "Toutes les conséquences logistiques (et politiques) du changement de dates de la présidentielle - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM254WGNTTFpiSGVNYmJBa2ZKcDljMnpFSHA2akFRUmZUaE4xaVV5R1JJb1NBZUFVcHNuOGJxcnYteFBtUDBHelQ2N2w4WmRHdWhhcDItVm8zMVIyc2tKTFRKNUZDZDI0X01CNHZma25EbElnXzNsOTJsMWtRZmlUUFAxM0VZTnhwVFNId09NSmVOUlZFNU1wUE9DYXBqZFd0bUlSb0I1OFJBclVsZTlVNDdfTDdMdW9vVkdHbmc0NnI4bVg2SW9OSnZsZUNIdURfeGxwRVk3bWRjekp4elV5am5SWmJQdDkt?oc=5",
+      "date": "Wed, 23 Dec 2026 17:31:37 GMT"
     },
     {
-      "titre": "Mort de Clint Eastwood : retour sur la carrière d'une légende du cinéma",
-      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-retour-sur-la-carriere-d-une-legende-du-cinema_8342009.html#xtor=RSS-3-[lestitres]",
-      "date": "Wed, 23 Dec 2026 21:21:14 +0100"
+      "source": "Google Actualites",
+      "title": "Guerre en Ukraine : le siège du CICR à Kiev en flammes après une frappe russe - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOam04VVBISmlwRTRMN3hIQ0N5Q01iZ0xzOVZBT2IwUkRyNFNJYXBidjMzbnJadmNfUThKcUVyUjJsTnNqUXJDNjdXeTcwVWJuRGVhX2dfWGNMQm1NSG1aUi1zRXlORURremhWVnhiS0VkSVNNV3YxVXN6b2pyaUNmc1hfUHEzcVFFWXNCWEJhY3BXYXFOM21LVmJhNW1lRkx4TU9lMHllNExBclh2VU5adEs2aFpmcGZhaUExVzh4SQ?oc=5",
+      "date": "Wed, 23 Dec 2026 18:12:52 GMT"
     },
     {
-      "titre": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html#xtor=RSS-3-[lestitres]",
-      "date": "Wed, 23 Dec 2026 19:05:03 +0100"
+      "source": "Google Actualites",
+      "title": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé - Franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVkFPWFBpdVRmRXdMV01Lb3VRbEExcmtDZ0JqU1JSaWsyRXBaRWhNVm9kYk1BVThEOWZKUnpHWTI4Nm9KM0ZSeTZaSkNKbXZocHJNalhscGJmd0o0YkxqQmY3bXB0NGZmekdMOUloX2M3dVc2SVlTTXVkMldaS1pQVGZHVjNBQkV1ZExaRnhHenJIQkFadWQybFotTkNWMG5kTUJWNEJxNVpva3dFdFNHY2JXb3hoaE1NU0FMMnRoNV9zdnc3TGNtQUs5N1MwZm1NOXlpWFhHZjhtaDcySlU5WGNhNzM?oc=5",
+      "date": "Wed, 23 Dec 2026 19:59:21 GMT"
     },
     {
-      "titre": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
-      "date": "Wed, 23 Dec 2026 22:24:59 +0100"
+      "source": "Google Actualites",
+      "title": "Enfant des gens du voyage placé dans le Morbihan : le garçon « va retrouver sa famille pour Noël », une audience prévue fin décembre - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWDNWbDRXdXVFaFVrWDFtbjVuRko2ZHRKN3VmRE1lclZKekh5S2Z5RE84TlFSWGxLTlZ2RnlERWF2dl91Mk9zQmtLQzVrUzhITjlUZ2lMUGVlUGhPTmM4Q0tra25VcDZTSHlySmN1bzMyeC1KcWZVd2MxNEc0R0lINVV4YzhHb1ZiTFpaSmxrQ1d2cGhDNjZZRU5Oc3RBd1VqNHRKSlhWYXFaVVFkeUxWa2R5T05rcVUwNDdBR3ZxcE9vQko4bE5WZ19kNmU3UlJFbTlSbERpWmNtdFF3c180cmh5a1dXcXlZcXNaNnhhZzF0TVRVZzhLQzh3TFlYSnpG?oc=5",
+      "date": "Wed, 23 Dec 2026 18:46:19 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Disparition de Luka: la police allemande privilégie la piste d'\"une urgence, une situation d'impuissance ou éventuellement un accident\" - BFM",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRWlkb1VlX2RjZHFjZ1BRVzhyRzZybF9odVZRVFE0ejdZSmJPT083SE1jQTQ2Wk1ETFE0dGNiVlJoRkdGZ1N3UnpCZmZZcWtURkxqZm5QWVJUYUVaaDg5dDdhdXlpbHpSbDJQcXZXVVpnaURldkM4ckM0ZlVzTWNocEwxclI1Qzh1aFJEX3N5elFIRHkzMjh2UkN1NEg0enZ3WXJhaVJnSFhsT1hMS3JQYldPc2hfblpVeFRESlFSUVBWcTVLaEZZcHVRY3RQazBQNVkwWEZGdjRxUTZ3VldVN2c3TkRvejhJTGIyZkdKS3EzRmNITno2ZjNiYU05WDNJSnRmS1pNTlZILXFyRjZKMzhRMUdiZE4zNmhOWk9qcw?oc=5",
+      "date": "Wed, 23 Dec 2026 08:55:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes - Franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdEZOcVR0YmdpRVd0SElFcmNvMmxLR2ZERXcyWVBweGtXUjRjeko4YWpuM1pMSldEYV9HOGdfSngwWEdCcE14RjcweXFJYVF6SzRvNTNlTjJYcjNBV2Rqa0ZJZlo5aGlNNzR1S0R1OUNmN09GSW04WHVScHJrVjdHOThtNk1kT0hHTXRDQm9aTGZtUkx3cGRoc0llWHlFTlpqbFlIanhMbTJkQUo0Ul9sNlc2UVhMaHE2RmpMb0hQRldIVDlsZjIzY3JmNGp1QnJNbUJjSm1GWHFkdVgtTDVfemN0STRlRGs5Q0xPQW9RX2luTjl1NEhtdThjak9lb0ttWF9FUjZRZmx6X2xXTHc?oc=5",
+      "date": "Wed, 23 Dec 2026 17:16:49 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Le ministre français des Affaires étrangères Jean-Noël Barrot accusé de manquer de respect à son homologue libanais - ladepeche.fr",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQnBJeTZaS21LV2VHYnZjX3ItZTRIS2J4RkhLdFdmc3ZLc2VnR0lvZ2tybVc1YklNeGJpaS1ZVlNyelVGazBfMmc4R1VUb0lJRTI0X0lTbjRjMTZVWFh6WnhNWHpkX1pKTlJhOVFULUZkVkR0aVJ5Rm9VZV9ENHZxbjVrTU85eUdzbEZSdnRfRDZUcUQwUkdOZWJBbWxUZkFEVHYtb0NsQldmalROaUI1VndlQ2h3TzZiUjFHMVI3U0tsYS1aVHNkNlFzZnR3VTlfWmFOVTdtcVpPRFI3SUZ3aFZ2YlViZktuZkw2eFZMTkZlNWJMbzJv?oc=5",
+      "date": "Wed, 23 Dec 2026 16:35:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Hamza \"La Douane\" recalé pour son stage à l’Élysée faute d'\"exemplarité\" dit avoir trouvé ailleurs - La Provence",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMVdXUHAyMG1HemVmUEd3N1NEYzBFWmV0dmwtTlZuY3BlaHpjcHAwWWJ6SXV1a1I5Z1c1ak1rbjhyWUJUaUtKMF85bUNDYnBPZjQtdjFrOTVNSldSeFdYLUxxRlM4bUVpY21MdzlNazVzOFlDelExZndjajh3V25ETkFfeVZmUC04NWVaejZMN1B1VE4zUG44azd1VVlISjMzN0kwQlFSZEtRVHRzaUFEZFA3cXZ6SlhmQU5SMVpRUnk0X3h1STlMZDNjeXJxbmQyVHowMlFTSmYwYzFCQ2Vscm9ra1B5ZkE?oc=5",
+      "date": "Wed, 23 Dec 2026 06:54:06 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "« Tous les jours, toutes les nuits »… Ces bateaux ultra rapides attendent en haute mer pour récupérer de la cocaïne - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVngwM3JQZ0I0YlVCQUluQ2FtSDRnYkNEcjFTeUR2WWFtTUV6U1Y3bFZmRkstNUNJeUNHSjhiemtGVE9WOE5CaE1yNktJc0M0MnFCeklmeXdoaXN4ZnVGUkxUMmV0bjZvLUxBbU5jMXNTTnh3WkdYY195ZmM4Z3RQNFV3cjZIWEc4dTUwNlZMb2pnQWJER3dIdUFOX0lBb1czWVh6QnJ4OVhnTDFyRnpmYjVvNnp1N1FzRU5KZXJDZWZVdmQxQXIzYWNfUmpaQQ?oc=5",
+      "date": "Wed, 23 Dec 2026 04:02:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Racisme anti-Blancs dans le drame de Crépol : le procureur général forme aussi un pourvoi en cassation - CNews",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1MzV0hQZm9TckpoZUZDVE0wb2RwcFpaZGVGR1ZfUjRiRFRJSjdMUktLMlRyeXNIeVlwcXY1R0xSbllwV1VnZTBNcFkzbUY5anBnVnp3VEhiZjNiYnpMS3NoNUlFQjlZNVFrcWlfTDVFMjhXc2l3cjVtZG4zVU9tWHdfMjdPSWcyel9MNUlNYWxwa3BFTlRUa01KOThUenZCcU5JcXM0Y3RFNHdjbVdZaTM2RzB0SV9QLXc?oc=5",
+      "date": "Wed, 23 Dec 2026 17:40:17 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
