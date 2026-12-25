@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-25T02:11:06.041094+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-25T07:41:24.728306+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "La trêve de Noël en vigueur entre la Russie et l'Ukraine, les deux pays s'accusent de violations - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVEg5NmZuM0xDYjc1QnU4bGdKN1QtaGFRNEgyWFBMS3ZraVZPVXV0UjBvaEhSWFhuMzFpdWJabjJQcVVRR09xbFdKc2tzalFpUGZ3SnQ3MFUxNTA0Y2kxWGtsWXBKTk1QMG01SS15SjRCamhUTllaS1d3bWt3VWZIbERBQjVFbEVKUHI0eXdScjhNbm5qWUhuaE45elZGNWZkaXBuQ094QXQ1Q3ZpVVlNMzVrbTdIcTIzMDBCNlBVSmExbUdXb25Qc3J1cFlGQkktbmlIeXJNZUphLXpmdFR5NFRzMWx2akNFZ1RWSU8yX2ZkUk96eTdVaXU0VQ?oc=5",
-      "date": "Thu, 24 Dec 2026 13:17:42 GMT"
+      "titre": "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 06:58:13 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Suspicion de cyberattaque du système de traitement des contraventions : le paiement en ligne des contraventions suspendu \"à titre conservatoire\" - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQb1dzVllpc3BidGdwd09VOUV6THoxdTR4ZHEyQ29jaU1UYjNPTWVNWGxvc0ExdjNrOVhGM0gxV1VWcFZKY3h6eW9SRTVqR2NFVGtxUUM5QmV2UVJoWjhWRTN6aURHT0R4c3hxNzJMalBFVnBqbFFnQUFWQWlUSEQwY2tBeHIzd3U5QzhXbjduX0ZDTm1oQmVhNXBvX2NhM2lJTExYRFdfZUdPYllQZG5PQm9jSXd6czh5bUN1bjJOUUF2M2dja29zbkc5S3NacU1faVhfSFdldnZ4S1lPanlRVkpFSUMwNUdFT05DRkRNSkNYNUJLaUFZbmlXTjRQUnIyVUxaZGM5Y3VmODJjNWpPcE9oLUlha1owYzYtTXBPZUpqSVBfOVFOeDJwY1IyZkFoZk56cFBaS2JSbVVhdUM0b2Zmck5peEE?oc=5",
-      "date": "Thu, 24 Dec 2026 21:05:40 GMT"
+      "titre": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a autant la cote ?",
+      "lien": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 06:56:52 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Une enfant de 3 mois tuée, sa jumelle entre la vie et la mort... Ce que l'on sait sur la défenestration de deux bébés à Pantin - RTL",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd2c0TXdsd3ZoTkptTk9CN2ROTGRObm5vY1hwS1hWbmUwWVhSbVRBVklhSHUxbmY4dlhObmhiS0lPekdhcVBJRXBwaDFWc3ZJVS1tRE5tSEtkRndycDNaUHp6a0JiM3FmSGJpUXR1bDR1SXFxbmhJdHRncnFSMGt2WmR1d2laNE1TX2VpNXpobEt3ZTRfalhobTFKSG5HMkFZNTFoZmJmaHJwd2FSNVFvQ0NmOGVkY2huakJSWGRoQ295NXpMcXFubTJmNGY4cVd1cDFHRlpqdEV4VUZOU3NjV2dzM2lNb1NWaHJxUzNqT0Z6aElLNmZSUm1XT0NpUEp4Q1ItaWhTZnhxdw?oc=5",
-      "date": "Thu, 24 Dec 2026 18:14:54 GMT"
+      "titre": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur",
+      "lien": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 06:57:40 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Près de 16.000 jeunes privés de vote à l’élection présidentielle 2027 ? - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcVlwQ0ZRdkp5QWRqc1lnN0UwVjFwUFdSNmoyUXNPdXo4UHdScFBGQlpSdnJoaE5xWXBRTjByX0w5YVloVTVydXc3NF84aGwySU5Zb2x6TEpKU0NJT2VwbWNIM0VkclpfcDZzbHRmX18yMVBDU0JtUDdVcF93YVlvd1U5cUlUTkRsV3N5c09CWnNMWHlwS05DamNSd0NWT3hiWjFTWlVoc3V4dmEwY3p4OFhJZHFnMVFtaWtVMEVTRFlXVnFRX1E?oc=5",
-      "date": "Thu, 24 Dec 2026 15:10:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Cancer du pancréas : Emmanuel Macron annonce que le Rasonque, traitement contre la maladie, devrait être disponible « dès janvier » en France - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQUEZ5RUdHQXphU3FHQnNQMGs0QjI3OFZaNDM2UEdQY09CcElGTXkwTThidTBjR01ldjdVMGpLVERvSDVjR21SQmFnNjZLNWttZUVfUEU0QkpKdzFRVU85MjVrX1VvTU9VN0FDc0RiaFF2SEdsdUZJaTFNOEtVZENOSl95cDhZZVZBT0tNZHkydnh0bFFzRkFBYUNlLWw1ajJNSUtaTmNOTUF5X3l3SkhmakltQzRXblU3NVo3NWtEQjcyZEplak1PMDZ2bmtramtOemdzXzVaUFVheHhDTnFkWWNINTdUYWZMQm9zQjFxRmM3Q2JJdHVSU0Y4S0RiUll1ZzVXMjQ1Wjl5NzhCNkI5eG5mT3VKNUZ2b3dOWGRPYndGSi1vVWlTTUNWUjliMGZFaXB6ZkIxdU5pU0U?oc=5",
-      "date": "Thu, 24 Dec 2026 16:12:11 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "5.700 vols touchés, des milliers de foyers sans électricité... Une impressionnante tempête frappe les États-Unis à Noël - BFM",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUThwX2hjWW5FeF9NaXNfUER6Ym8wZVEwaFFRd3pBLUJuaUFERTdPaXZEemZmTzhGYThER0dlejNRbW5kUGFJQVI5d0lLcVNaT1VVVjVhOEFQdFVFN1NqTG1YSGpHcVpNcnRUa0o0c2VFLUk4S0FxbERMaGJPTjRZS2t6Y2ItMlZpWWNmeUpWRGxxM19UU2FNdzV6WFFIZ1pGaFVsNGRUMDd1aWk3YkV4R3M3UFExaUg2MnZIc1N5bTVrck85UW5DQXF2NUh4emliT0ktTzQ5b1hxSDFtbFVTemhKeW12d1NST0tXV0NRZndTRnZERlhCWThRdFJYc21PeTYtcThHZXQ5MGxybEtjZk5MRWhnWDVFV2pxTUlGVHE5aTQ?oc=5",
-      "date": "Thu, 24 Dec 2026 21:54:20 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdjZCUUNmeHRyanV5TmtzXzZ4UDZiZkw4RVR2YTdXMUxiZ0NLbUFsbDFVZFA5QlFoeTY0T1hobzAzM2wzLUtxbm5WcW1xb3BPU0F3c3NxcnZ2UkI1ZWRiOTZibUJQbkY4ZDd0LXlmOHdtVzJYVXpEUEJMUlZDay1ManZiZ3FnSXg3cWtNOXA0ZmU5MHFLU1JGeG13cFVXUW9ZR1N6OWEzZjRCQzJ3OXZieWFPSVVmemU0d0hUMzdMTzAxb0kzeFppaWo2ZnpwV2JHX2J1OE5kNk5KdnBBNjVMS2Q2bkVweUxYamhzRlZfdXVobGJBNFRkYmRCeEhxTWl2MWg2a0txLUdKcG5RZjJfZjlyS1czVGYzRDVwdlkzclNIaE9hSnc?oc=5",
-      "date": "Thu, 24 Dec 2026 18:58:46 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pays basque : une grosse vague fauche des passants et blesse légèrement 17 personnes sur le littoral d’Anglet - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcnNPOG1rTkp0TE5heDRObUFHYmhtaFhDMHFpdms3TXhjODdLa2o0UDAtUUJEM3cxRWlEeXdYNWZQU1dDLUpfTEJTdFhVbVZnODQybFdVLVNjREhvY1dfSVVsZDZSeXYwcHZhM2NzTFRNYTZoU3pVbFlRdC1OMDNSMzhJVHpoVGNwZl9IUUJyejJqaUlMRFNCY0djUmFWZlNJUFpxVjRtYVNyaF8xZWJ4eHRWRWlsd2wxWENFMTlnZmJMQVc2WmJRRnNCTXhMX05seGw5NWNGZ2tfbXdRazNGR0FjcTJiWjR0c1hmTFg5cFB4YUpFOWo3THV5SU41X015SVQyTENIOGg?oc=5",
-      "date": "Thu, 24 Dec 2026 17:21:17 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "À Lisieux, trois enfants visés par une attaque raciste dans l’indifférence quasi générale - Mediapart",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ3VjNXRXOUdQS3JHQ29GejdaVGYxcElyVnVMWV9OTUtYUm5oRzIzaVhLSTBmQXZuYlFlMVFRNk1nNk9UWDZEdFBJV0swblJoUHBQdlI0X1ZudVB4dFpSSUJTbHRzaE1FajRqMHIwV084WkU2ZHNBUlplRDBQMTNFNHhTSVpQY0E1emxsNWQtVVEtd2JjTkcwV1VWWHlFTnBvQUNubHJ1TjhXZjVkVGRjY2NJX0dDbE9GMnRFd3VNYXNJMDJVSUZkbVM4dzlIZw?oc=5",
-      "date": "Wed, 23 Dec 2026 14:34:26 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "CARTE. En Vendée, 103 communes supplémentaires reconnues en état de catastrophe naturelle à cause de la sécheresse pour l’année 2026 - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbkp1dHhzU0RxOW92dFc5TlZWRXF1VUxDTktNOUZLYS01TGg0a3hzWTBvQWozTWlyUkNjNWdCMlVBX1VyalJ6SElSUWtnR2xaTVV4YkZNbmFaeXNVcGctTkE3MEd4T1NQN1RSTWFBcHZLRklPSUZHLUJOUm5RUzEwNmtXUGpGWURlNmNSWjFsQU5PSXVPdm1yZXhaY3JESU5Jd09FTWQyY1NUUUNXTG5yX3ZpMl9BTndpUlZaVTFMcHZDYWlySDlYSUhzM3dnLS0wUkYxcjYzY2RFR0d1NldmZGVia1FPQU5fMEhkZDM1bkFQdktqRjBzNG56UUhnR1B4bGtYTnRnV3ViU3NTbUJoYUJIbkhjVXB2ejJWV21iUnU2cGVrUXpLaWxrRldQanM?oc=5",
-      "date": "Thu, 24 Dec 2026 15:21:30 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est \"le plus beau cadeau de Noël que j'aie pu recevoir\", salue Valérie Paecht",
+      "lien": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 08:08:50 +0100"
     }
   ]
 }
