@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-24T21:55:47.211855+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-25T01:09:00.879384+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaUxBcHFxdVVCNXVCNHM5Mjg4Zjc4TFVvajdGSTBEd05QRmNYcE5IWWRCQUZZNzY4UTZhaG5NWk0yM2NTTVFCcUJPSTdBLUxNeDhtdURIcDE2UjJndWZZbVQtRExPOS1rQnBkZVBidHhnSW9XbXZVUTRCX3ZkM2tNQnNDcVVTN0N2bjdvb0RDelNjSjJGd000MVpRTloxMzIyaV91ckl1VkIwOER5SzFMNmc3TDVsUTI1NWhmLVB6a2JkWlRWd3hNNHNTbW5EZ3FWUURjWjVFanl3NzdTYmREOTVnWENmSVk2WmxqMk1GLWtfbWhZZjJZT3lPdDJFNFhaS3pPZWZn?oc=5",
-      "date": "Thu, 24 Dec 2026 17:14:16 GMT"
+      "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 24 Dec 2026 22:09:06 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Pantin : un bébé de 3 mois est mort après avoir été défenestré avec sa sœur jumelle, l'ex-compagnon de la mère placé en garde à vue - RTL",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQndVTDdVN01hME1wY3lybG9hTkpOaFIya3NkVjNxS20zdHJVbUhRcDYydnBHQUtHSzdfZm9vaF9RTmRzTkszdmFzeHBSeEpWemZoSWVMOW1iUFpxanI0SWVad1pFTUN0TUFXMkZwU2Nzci01bjg3WkZGbEpid0FCdjBPODhnWjdjMGt0OWhkMEUxMkNGOUEtWDluaFNfMlpveE9hSllyYlZEZlVJQnhPTjhRR3NBcTNqWkpvOEdhdTc4R1F0QlFNMVFESks5RXBhZEpGRU00RThmQ0U1Q1pwQjVPZG80RktnRldVRmQ0SkhabGVZRjJV?oc=5",
-      "date": "Thu, 24 Dec 2026 08:24:23 GMT"
+      "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 24 Dec 2026 11:35:46 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : pourquoi le changement des dates du scrutin pourrait coûter des milliers de voix à Jean-Luc Mélenchon - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNY1dUR1dYQzFYeFVIZTlIb3hma2lrN0xuQmdBVHhMU0JFN2dvSG5yLS1RUkNvRjdZR2NwLXZOZ1BNZkN0dDAxNHFlWXh3X2xwdndTdXpFZkpNVzI3X0c3WHVWWUZnalFXM1pKN0J1V1BrdzFqNExPRU9qUmpwMFZyNmZBSXJKWHl5VFo2ajNzVWFrbXV3U3dUWXRQZmpfenZScnJKdUFmTk5fLW1qSEIyWG4tQ3Ita3J3MTFBWEZuN1RSc1RNdlNDWmlOVlpKYUZ5ZWxLSkRpaUVvcFVrOHlLMHd2dHlNWkdzakFjcWptalNrQURadlRfeV9WTDNzaHc?oc=5",
-      "date": "Thu, 24 Dec 2026 16:08:00 GMT"
+      "titre": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+      "lien": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 24 Dec 2026 17:08:00 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Amendes.gouv.fr piraté : 2,7 millions d'amendes exposées - FrenchBreaches",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczJBRlFLamtTVTF5bkFiNldrTkF0M0VvM3BaYzFuM3pIVkgyajdNYkdJd2tFTXA4R2NXOU9DeE5RM1ljY214UlRoZWY4QmJ3dDV6b2tSeU1hVnVGeC0tV2JpNDgtTmxoZG0wUlJtUnBVeGFjQ1JfaTRob1J5Z04yalJneUVaeWF1Z2UtbDRvNzAzcU5JOUd3VUQzdUxQUWhqMHFRZGdYOUNyT040N1Q4ei03SQ?oc=5",
-      "date": "Thu, 24 Dec 2026 14:15:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Un magnifique littoral » mais « pas de pétrole » : Trump continue de souffler le chaud et le froid sur Cuba - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMXk1TTcwZklnZWVDcDdSVWNLZ0loYkdwVjNFc1ZLTGhhcW81WEFVZHhHZ29obmlyTE1NZDNhZ2tXbHJRejhoZnJPT2RBSHdyRk9yaTFFMFp1Tm9iVWtwOGxYMXNPNDctTXJsWnphVkNIN3NQdE5nZjJqTWM4aTd1aVluT19SRDJRaldDRkFHeEE2b1pJZVd0Q2RnMkxESmRDZUU1RXBqc2h5bGNyUFZUb3VPbm02UWdIbDY1VzMzcWRid3c2ejlhV3JHSVVGZDkwNjNaazlBYzdCcjNySkpEclVoczBqUnVWWElyMUJUZ2R5ZXlOSzNaM2d3WWlVM0xl?oc=5",
-      "date": "Thu, 24 Dec 2026 20:39:51 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQllOUG92Tm9vb2dCNlZiVjFyaklHZl9qckNzRXRHSUN5QktaR242ajZoMFRpZWs1NWRXX2l2dHd6TWljMlNEanZoLUVtdkQxejQ1SlVvWUVuU280SGczS3dYVnlkWVNGak9XQmN2TTBfRVBTZXRuWTRseG9uLVdIeTA4cnJfbldDWlJDeFBWaHJGZFZSNlYyUExMYWFiU2hlejA0M0Z6VlVLbTNWcUpFWmt3a05DUERHcmY0dnF3RE9ETjhKLUszSDJ2RUg1VmVLakNXai1tMHNKRTM0Tnk2aHFnVHR1QUh5ZzJrVG5vWVEyOC1EZy1Nai1zMU10U0FSVFNrZWVlNDRpZlNFaW1DYk5OdldOMnhWbjZYUjBPQlVSenI2Z0xvb0sya3RBUDFWMkhSeHVDWjlNWF9TVHNLVHo0QXVCSDA5ZU5QWW0tWjVoTGlzLUEzTUpoMUdrV2FobUlJZktnX1Y?oc=5",
-      "date": "Thu, 24 Dec 2026 16:10:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPY05jYUQ5Z2d1MGxWM09fNkxQX19IYkg3SEgtYVd2dFl4a0ZfQW5fS1phU1JzLUNHbFNrZWgyNl9sRTdvNDhSYS1vRjFSWlFfT3UyVGgtLVRqUjJiS0VoOGh3QnZ2RWI2bU9WMWZyWm1YUkFwdjJWcGd0aUt1UVZSbHBTODI0UzZIa2pPMVFvdGg1aHRscUdYN2k4YlpvVHd5ckh2U09PUWhlM0tSNi1LUWN0MnN2V2NJaDVTTlJONVZ6Y2ZENzRzWkZRQXUxWng4UEZiLVVjanZTZmxyVFMzMW9mR282d0NQXzRJcTJmRGhlZVBzRUdIYUdZcS1wWDJRX01BaW5ORFV6YmRLTmZteGVsUzlORE9RTm5mZTN2QnlkQW91OHZDeWpHNVY?oc=5",
-      "date": "Thu, 24 Dec 2026 17:26:52 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pays basque : une grosse vague fauche des passants et blesse légèrement 17 personnes sur le littoral d’Anglet - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcnNPOG1rTkp0TE5heDRObUFHYmhtaFhDMHFpdms3TXhjODdLa2o0UDAtUUJEM3cxRWlEeXdYNWZQU1dDLUpfTEJTdFhVbVZnODQybFdVLVNjREhvY1dfSVVsZDZSeXYwcHZhM2NzTFRNYTZoU3pVbFlRdC1OMDNSMzhJVHpoVGNwZl9IUUJyejJqaUlMRFNCY0djUmFWZlNJUFpxVjRtYVNyaF8xZWJ4eHRWRWlsd2wxWENFMTlnZmJMQVc2WmJRRnNCTXhMX05seGw5NWNGZ2tfbXdRazNGR0FjcTJiWjR0c1hmTFg5cFB4YUpFOWo3THV5SU41X015SVQyTENIOGg?oc=5",
-      "date": "Thu, 24 Dec 2026 17:21:17 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Des éleveurs demandent à Intermarché de ne plus faire de pub avec le Loup - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0JDTzEzQ1RSblJfX0NBVmRMRjd2Uk1pb2VsLUI0dXpXaTJFUUQwRExmc1ZDX05ldk9JbjlCYkgtOEpUaGFIOEczcF9zQXUxYkV6QkhrTFowZUtwdFZPM2FJMzY2cTBHWVh2SlZWZVNaWHJLSWpLVE5FaEtKYTk5c1pSdmJLRlRLT1VENElHeUs0M1htXzJINGV6WGx4ZlNPWk5lU1doY1Z4VGRvWkx2czVVbEFlNmVYQkluZVJhTndqWW5zZHNVUFdNSmZwOTJhOTRFNm9ZekVoUkdHYjhn?oc=5",
-      "date": "Thu, 24 Dec 2026 10:42:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Sécheresse : l’état de catastrophe naturelle reconnu pour 51 communes du Loiret - La République du Centre",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkpLTF9FNnRERUlaMGpUaWRYT1JBOUEzRVpUS3RXa0VNZDdxN3hhdUFIVXdqWEVJMWI5YWRqcnF5cWxQNmlxeHFLaE5tTGl0TmFGNUZyYVBhY0pzVms0SnJaYXZWbUZKR2U2SXlYLUwyQ2M5VzBrNkJvRGpveUVXcTJ4ZWVIXzJiaTdqSFJneTBDaUZtY21TRHMwcW5pUDhWQzVjWnp6dko0WWVZaGE5SmFXb3ZlUVR6RDFuZHc2bnNLM0NfVjkzZA?oc=5",
-      "date": "Thu, 24 Dec 2026 13:17:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+      "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 24 Dec 2026 20:53:11 +0100"
     }
   ]
 }
