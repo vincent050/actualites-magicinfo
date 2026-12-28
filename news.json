@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-28T06:26:57.051616+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-28T16:07:48.449508+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "«Soutenir la libération» de Cuba est un «devoir moral», estime l'Argentin Milei - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGxteXJXZGxKcjItTjhSc2R0WHJadEtTN3E4YVMzb2Q4QkxHNnUxclhyYjBKNElCaGNUelRMbzFkVWxCUkltOHk3X1ZUUU44RmhiRmdlVEhlOGV3ZHhEbF9DQ0xjaTZmdW1YRmNVb2ppUEpsWXNkcVZOMDJOOGIzcFBkTmRKakc3UnR5T3ZwTklEU2FOZ0pYb3d2OUVQZm5fU3Qyc1o0dE95TlFRTUtfRzE3NXNkWUd4d1hvUGF3?oc=5",
-      "date": "Mon, 28 Dec 2026 00:04:39 GMT"
+      "titre": "Frappes américaines sur Cuba : Donald Trump salue un \"succès total\" et menace d'infliger au pays \"des dégâts terribles\"",
+      "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 16:32:44 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYkgzRDJ0eWFBTGFvQ09HVWF4Q282UUFFY0I0bFVxZDBSWFQ2MVdTQ3FkbnpSLURYX21sTGVPVVR3dWQ0Z2pTci03WVNad25lbmg3cS1zem5JSGY5Z3NMcmN4NUF1SlBMY1JZOFM5dmtTc2xaTnR1NmdxSGdIRDREZnpLUHR1cXRtOG9JY1I0TE1PQjM4T2RBWlkxaFRKTldJcVFtM0hBYWU5OV9VSkdnLTNlQ25pUlVjWFpPdmQ0QzYxdmlPRG1NNS1TbXBha1F2dmhnNkdtMTBvQWs4VjJTbUtRWjFTWmo3SDU5OThJdENraWcxLU5rSTR3NGRzMGNWUmlfZmdEcDE5QQ?oc=5",
-      "date": "Mon, 28 Dec 2026 04:56:41 GMT"
+      "titre": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 15:45:14 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "\"Un drame horrible\" : une fillette de 6 ans meurt après un grave accident de manège à La Grande-Motte - RTL",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2xRcjRmZGFncXVmeFg0SUd5QmhhZlJ0OXBtQ25mX0VJOTFjOWJyOTVUZ2xIUnhsRjlBUk01cTRfWEZWOVNsSmp6aFVfa1VUX0lna0pTbklleC1jNWRJS0RwYUNlMDVJNmlTa29mWWllMjFSNlVTbEVKRjNyOS13eFhyUWpWLVJkOWFzQzNxbHdLUVJuS2V4TFBjZWFPenRpOXV1UWFIbENJOFBHb1FtVFJfNy1VOTY3NG1yV3R2SnV2Rm1ycjlGaUhEODhDZGVBZXFEc21YSWlQM2ZRaUtoU0RzODJFVkxr?oc=5",
-      "date": "Sun, 27 Dec 2026 18:17:05 GMT"
+      "titre": "Usine en Isère, accord avec les laboratoires... Ce qu'il faut savoir sur le paracétamol \"Made in France\" commercialisé dès juillet 2027",
+      "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 13:03:45 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSmVkQzRqMlFqVFg3TU9rUXpnaHl0TDRpSXUxWVVtaVc3WjZCemxTTTBfSVNDMjlVeDVXbG9BdlRDNDdEVkRfRnJKS3Bpa1pfVTFSc2FmLXBfZzRJWm5hM05ENE9aMXZob2QtQ3NZeDZ2WWdRQmJzZHBYU3BzbnRiVmlES2xtUjgwdE1yaGxVeUh4dGlRdG9ZWXVNVFBRSWRna2loWWlLNlpEWEpGMDVMeGI2c1B0WkNyYXBoMG12REFQVm1DeXgzS2lBR2JVbkdlOW1PY3pjUEQ?oc=5",
-      "date": "Mon, 28 Dec 2026 04:29:39 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRmdGamxDd1BvakVUMWJKbVZJYTVZYk1jakZOUm56SjdqTHlJSXNONTB4LUhYR1NESGNOVkZTRVUyaG4zdjRhVjRGN1VSSHJJeFFwV2p4ckhkR2ktQVd4YktObWZPX1o3akJQSlc2YWRuTGk0NjRmUmVvc05RZ01RR1FXaG0wQWZmSnBfeFJNcHA4OTU3S0UwNS1oTmZZNDBBc2RYNUJFU3FfVDJIbENsbW1TMFJOM21BMTdBWWtvLUNvYm9TWDF5ay1VWjZSNEJ5NnBxYVEzUkJ5QWJjSWE4M3JnNDRWUTVNV1plMnhTLURzN3NLM3lHTjduOWlGSkdiVW1sWQ?oc=5",
-      "date": "Mon, 28 Dec 2026 05:08:07 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Serbie : Radomir Saicic, candidat de la Liste étudiante, élu président - France 24",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGJDZl92ZGxxVElKRGdmVUozeS1Td1NoVmhxX0c5Vi1hRTVwTXdTd1dsQnFjMUpmWEhhMnZmc1A4NFg4NkxGZ0M3ZGR1Wnh1SHZ3VGlqbDZDZGlNMDVSOHk2Ynh2YXNYS0psbDhMUFB4a1RibXFOT0VTRHpqaU1FUlB2OF9KMlFhTHJvUmlNTDV1ZkpSeVdnRjFHLWVHUVJXM1k4OHRFcVNlUFJqTzgtY1hPdFBLTWhyV2Y1UVZFa2t3WDFiVENORTBfbHI4M3ZTa3ZicVpRdk5la3IyeGh2WjdvUQ?oc=5",
-      "date": "Sun, 27 Dec 2026 20:38:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Je ne veux pas que mes petits-enfants vivent dans un monde de haine\" : plus d'un mois après son départ de Marseille, la \"Marche pour le vivre-ensemble\" arrive à Trappes et La Verrière ce dimanche - Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RMnJSMlJjV0ZranduQ1RNY2ZhNnlpYVlnbjQzbGtxaVlnX3Nob1dzVFIyOVRfakU3dm9ZQWhnYXpqaHB6dDdEN2lwd1pLbkI4ZGJNRXVHbXlQUmZEanJnVGw3dnluNkdaaDktUmxRNUpYN2dYc3Bxa05n?oc=5",
-      "date": "Sat, 26 Dec 2026 22:28:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWFFlNzRfMnE5TkZPVkViR1BVeXRJQnI0Mld6Y3dCcnlyUnBxcXh4b3VRdzFPcHBTbHR1ZHF6aXFNQ09Yc2ktLXYwc2txUlk4TmNnbGg1SmxDR2ZXTy1sUTNmYjhUd25ZWEMwcFZMN0ppX3NIUlppNlE5VXJmMHk0bTFMNUJNN3NaMHQzV2xtOHhRT24ycUMtaDhMb2NyMlNjZXMyTUtjSjM1V0ZjTXczQkxzSzdnRkhibUJOVWczT2ZndG1xYUFYTm5kTmF2eUpKS2pLeXhuZTVjR1BKRUE?oc=5",
-      "date": "Sun, 27 Dec 2026 18:28:49 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"J'ai toujours du mal à y croire\": la marraine des jumelles défenestrées à Pantin témoigne - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGNtTXZLNGtjMWthelhtUWZORjFjajBfM01pdDNuelFobGxSUlBpcTJTQXl0UGprZklldTUzblpGZl8xTFNibjAtUGE0V084S2dHaEJQclV5Q18tX0loYzFmODBFS1FGUDVEUDhZY18xSEw3bzdiSElIVUNaQ19kM1dUZVlHSDR5bUxSV0Z4SzhLMEU3WURqMDFQYWs5TVhCSzU2MFlPYVFWWGNNNnhfd05KcHRoSHhuZzdmNXZYVmlfMEJZb0l6UldlN0RGbE5GUHNiczN0TUw0Q1hkQ1E?oc=5",
-      "date": "Sun, 27 Dec 2026 14:41:54 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes) - BFM",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEMyX0tjMVVGWnRSVTNUZjcwZFJJOTUxM25FZ3lraDhtZ0JpVUd4ak9Gc09SVzUxWTVuSnIzUmZ1TDJTOUdza0gweHZkdnhXTFJDangxZTBpSXFrTmNMVWZPOGdYLWNrWHdacV9UbFdwcjNQRElTbVhkbWVaU3czaXdXU1pjMDh4UEctdU9RcHduUjZDU1ZyaExsbjlVZFpkRVJNVC00SnptLUp6TERHVXROenFsc2lrQy1ZZWZwNW90dXlabEJSWUZpTk9xV0hYUmNiSHZBSTBqMGh3M0gtalRYZ2xvMHNnS3VfN19uZEwxVkdrVVI0djV2MDEzVFE5UDFGLXh4SUNoYlE5Yld4ZHhyYThrMlBPOXJWcTgyeUhQQWtKZ0ZRcFBQY1QtN3h5X1FWbjlBQ1Y3VWRJeWJTd0xYZnUzZw?oc=5",
-      "date": "Sun, 27 Dec 2026 13:52:37 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
+      "lien": "https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 13:49:48 +0100"
     }
   ]
 }
