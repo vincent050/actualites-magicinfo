@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-28T00:07:06.103746+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-28T05:56:26.795734+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYkgzRDJ0eWFBTGFvQ09HVWF4Q282UUFFY0I0bFVxZDBSWFQ2MVdTQ3FkbnpSLURYX21sTGVPVVR3dWQ0Z2pTci03WVNad25lbmg3cS1zem5JSGY5Z3NMcmN4NUF1SlBMY1JZOFM5dmtTc2xaTnR1NmdxSGdIRDREZnpLUHR1cXRtOG9JY1I0TE1PQjM4T2RBWlkxaFRKTldJcVFtM0hBYWU5OV9VSkdnLTNlQ25pUlVjWFpPdmQ0QzYxdmlPRG1NNS1TbXBha1F2dmhnNkdtMTBvQWs4VjJTbUtRWjFTWmo3SDU5OThJdENraWcxLU5rSTR3NGRzMGNWUmlfZmdEcDE5QQ?oc=5",
-      "date": "Sun, 27 Dec 2026 15:52:31 GMT"
+      "titre": "Après de nouvelles menaces de Donald Trump, Cuba assure qu'une intervention américaine serait \"dépourvue de légitimité et de légalité\"",
+      "lien": "https://www.franceinfo.fr/monde/cuba/apres-de-nouvelles-menaces-de-donald-trump-cuba-assure-qu-une-intervention-americaine-serait-depourvue-de-legitimite-et-de-legalite_8346578.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 06:28:00 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Des élus américains mettent en garde Donald Trump contre une intervention militaire à Cuba - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLU1ZOF9jV2FWdkMzdkFTVWNmMlNxWlFadm1qMUxtMkhpelRDdy1BZWk2ZzVHZFE4MS1uWm5WV18zSjRCd1pHSm1iZ3RacENTUll5WlM1OC1TRURQeVRCOGl5cXU3TDlUMHdYY3kwNllzT3VVQlRidUZubzV6VUlTbC0tOXRyVjV4NXhxYW9jTC1aWlBEelNSbUMtbDV1Z1dzSEtmc2h4Wmk3aE5qbkVMTkZJWDlhY3BCWTVqSFRJZ2lhejdLeklndUV1dVBXRFlmNUZN?oc=5",
-      "date": "Sun, 27 Dec 2026 22:01:06 GMT"
+      "titre": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]",
+      "date": "Sun, 27 Dec 2026 20:31:20 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Accident de manège à La Grande-Motte : une fillette de 6 ans est morte - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2puNE03WkszTzJGM2pIZHVpQnJ1VTZidHBLX0JPNDE3bGxhY2FLclk5amFBNXNSemxqTEVDRHJTRWpsVVcwUXFQZUFVWm5fVkczdkdaenlvNWJxLVJXMF93RnNCdFdSVFFrbzVyaHhWVUhuRklSVFRUcjZ5RXBFRlJQa2p4Q0w3TFZxRUx2MGhHdGhTSDRoOVZXVjJOS1cxdVNnaEtKem16bzNhZ3pWUjNpMDU4TFVTWFFDY2ZIRUJrTDF5bkE5dHliYnkyYjBoN29QLQ?oc=5",
-      "date": "Sun, 27 Dec 2026 18:09:08 GMT"
+      "titre": "\"Une ligne peu éloignée de celle de Benyamin Nétanyahou\" : quelle est la politique militaire de Gadi Eisenkot au Liban après la mort du chef militaire du Hezbollah ?",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/une-ligne-peu-eloignee-de-celle-de-benyamin-netanyahou-quelle-est-la-politique-militaire-de-gadi-eisenkot-au-liban-apres-la-mort-du-chef-militaire-du-hezbollah_8345843.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 05:55:21 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Serbie : victoire écrasante de Radomir Saicic dès le premier tour de la présidentielle - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUFPSWc2Q05VeU53ckVsVkYyRHJnU3JWckpYLUpyMm5XeG8wWlR6YURDRXd3N3JZZjRiMXBXN1VoSTEwTXl5Y2hmc3JoUExhWFB1TGN0RkZ5My1IVlNxdWM0UUhIOEdhM082SG9xSS10S1FDUk1sYjNXOFVsMjNRLWNyWUdHcHJIcjZUNjQ3bEw1My1RbU1FeDJNcUgyOURfSUluak9XRVhFbTFxRjRPV09VbUJIVVc2Q0ZoaWtZQzM2MFlnci1aaA?oc=5",
-      "date": "Sun, 27 Dec 2026 21:35:56 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "De nouvelles frappes russes meurtrières touchent l’Ukraine en plein jour - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV0JYZTlLeUcwaTV5cHkxU1FtT05qR0tiUjFlT0wwSV8ta2l1dFhLV2JvZ1FEcnU0eFYzcnR4TF9fNXVnajB2R0xjdEhoel9XZnA3TW96YUJSMVFmT1FURGZJNkpsZnctSzcyNU0xMjdQUDEwa3E0NEh5amVibUVaOVpIb2xXRFBhSTJ0OC1rZ1N5OG5YX3dJVXk3RHRScTlFd3l4aEVfX19uN19mNklaMVNWRnNDZHdRVmRtN094bGV0ODlIdUtlTGs4cG9IZ1lPQ3RHRUlYZWdRTlRqWkZnTw?oc=5",
-      "date": "Sun, 27 Dec 2026 18:06:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWEJXM2dmQmhSWXFlVE05eGEyRjFjc0Z2OE5MZTFVUXRxc1h2NE45Z0hpMzZscHFWSkR3aGU1Q3REOWtBRlU1WGd3QTNfa3puS2l3a0s2X1RIbi1tZjd3YVgycm1iSU5jeU50dEo2RzQzTTdQNmR2Q3BmQzREdXctb3JzVmxFVHBOSnFyOWJrZzYwaXAxdkcyTDdLV21VSHdVZ2NpOGRiQnVqZ1d3SlFWdnlZNGFzdFU3Yl95M2pJdm9kQmZyWWFZS0pGbjRxVFBhamFyMnNRZzdlMVVfWXZaUWV2V190UGpTZ2YtVG1iRkNNYy1ydHA5cVFtbzM?oc=5",
-      "date": "Sun, 27 Dec 2026 19:48:54 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemg0SkVJWFVpMUVLOFpUYUNZRDYwb0h1YlRXVEhXTlotN0hyNFBmYUhPU0FkbTVxenFteGRwVHh6NnhGcEJPYW92RzgybUU2OFJSMDRScXh0bFcxMVdDa3hncnN1NE1OV2s0NkpFZUd2US1hY3NuVGZIOENpVkszcUlCbVkxbW00TnN1UFh5RnA1clljT1ZtTWl1UnB0VUp0NDVqM0prWHFDby1lRElVM19GekRaWTA2RExQU1dTaE8xekZhYXoxY0xrMmNGaWViWHFIV1NxUG9kaGhkVl91VEd3N0ZQRGFnWnc?oc=5",
-      "date": "Sun, 27 Dec 2026 12:05:19 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Je ne veux pas que mes petits-enfants vivent dans un monde de haine\" : plus d'un mois après son départ de Marseille, la \"Marche pour le vivre-ensemble\" arrive à Trappes et La Verrière ce dimanche - Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RMnJSMlJjV0ZranduQ1RNY2ZhNnlpYVlnbjQzbGtxaVlnX3Nob1dzVFIyOVRfakU3dm9ZQWhnYXpqaHB6dDdEN2lwd1pLbkI4ZGJNRXVHbXlQUmZEanJnVGw3dnluNkdaaDktUmxRNUpYN2dYc3Bxa05n?oc=5",
-      "date": "Sat, 26 Dec 2026 22:28:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"J'ai toujours du mal à y croire\": la marraine des jumelles défenestrées à Pantin témoigne - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGNtTXZLNGtjMWthelhtUWZORjFjajBfM01pdDNuelFobGxSUlBpcTJTQXl0UGprZklldTUzblpGZl8xTFNibjAtUGE0V084S2dHaEJQclV5Q18tX0loYzFmODBFS1FGUDVEUDhZY18xSEw3bzdiSElIVUNaQ19kM1dUZVlHSDR5bUxSV0Z4SzhLMEU3WURqMDFQYWs5TVhCSzU2MFlPYVFWWGNNNnhfd05KcHRoSHhuZzdmNXZYVmlfMEJZb0l6UldlN0RGbE5GUHNiczN0TUw0Q1hkQ1E?oc=5",
-      "date": "Sun, 27 Dec 2026 14:41:54 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes) - BFM",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEMyX0tjMVVGWnRSVTNUZjcwZFJJOTUxM25FZ3lraDhtZ0JpVUd4ak9Gc09SVzUxWTVuSnIzUmZ1TDJTOUdza0gweHZkdnhXTFJDangxZTBpSXFrTmNMVWZPOGdYLWNrWHdacV9UbFdwcjNQRElTbVhkbWVaU3czaXdXU1pjMDh4UEctdU9RcHduUjZDU1ZyaExsbjlVZFpkRVJNVC00SnptLUp6TERHVXROenFsc2lrQy1ZZWZwNW90dXlabEJSWUZpTk9xV0hYUmNiSHZBSTBqMGh3M0gtalRYZ2xvMHNnS3VfN19uZEwxVkdrVVI0djV2MDEzVFE5UDFGLXh4SUNoYlE5Yld4ZHhyYThrMlBPOXJWcTgyeUhQQWtKZ0ZRcFBQY1QtN3h5X1FWbjlBQ1Y3VWRJeWJTd0xYZnUzZw?oc=5",
-      "date": "Sun, 27 Dec 2026 13:52:37 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+      "lien": "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 05:54:48 +0100"
     }
   ]
 }
