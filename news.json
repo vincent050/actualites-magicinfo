@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-28T17:07:23.093178+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-29T00:38:00.651179+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, Cuba : Donald Trump justifie les bombardements américains à La Havane et envisage de « ne pas en rester là » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZU9SWjlTVEFyZENvS0pWdVN6eEhHT2xmTWFJRnJUWHkzZTBPeUNudjJ2MGpfSWN3MXN2ZWpEQ0FNZy0xOHRTVmtWalU2cmNsbDZ0ZDV4Nko3TDJEV1dqVEgtOS1EQlNmVVZRS0RsNkQ2cHlmR2dUTTJKcXJrbWpxTllRLUU2WjBXNnBzSGo2MnI2b1FIZ252WF9iOFM2SVpYS2lNa0lXaWtNeEhsV2VpaS1pei1tc2d0akxlakNPMFlZM004RHV5dTVWck1Ic1ZPV2FsZWlSZjJvc1YzQjlCVl9td29jc0xHbTl4TWtGc1d5OThTZzF4aG9acmdFV21PVURJbVBja1ZTVzQzVFc5WlB5WWhXaWdfbFRSdjVDVXB2MUx2X1VNSV96azFQMzFkR1FaRmxpWlZrdXBoU3BLSkxoUVhPZGU1Nkp5Rnl5VHRSM1hwbUoyUnVKLXJ0QkhsSGFWZVdrWno?oc=5",
-      "date": "Mon, 28 Dec 2026 16:38:48 GMT"
+      "titre": "Raisons de sécurité ou volonté de renverser le régime… Pourquoi les Etats-Unis ont-ils attaqué Cuba ?",
+      "lien": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 18:16:39 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "DIRECT. Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWW9mcUpJWW9xaDZscHNzM2IwMTZJMjVrQkxqeG1oZnBfNl8wRV9SQmlZV3h5d3IzNk1OeE1JWlhqTldpaFZOLUVCUHRBQ0t6ZTl1Yi1MNktlWC1uUVdoUTZZdFpxc0M1NnowNmdrZk9wTkRmVE03emthZm5aTE5tdlZKakVXUlE3TzIzdFJFRGNQSTFZbEpZdzdORkswM2Rpdm1PRzRPV1FNbWZzZWU2TlRrU0tBb0FTQlp2dklNV0V5Nl9rSFpObGZVLTV3cUYtTF9GSGVFRjRLTjhfaGE0UHFDRFJmRDNhVktFWDFTeDNsWEh4dmZzWkhtTFA5emdSNnR0bEc4UmFHbXQxSjFZajEtWVhkNmdZYURLdUo5MktqUmpvUDh5Um9sWU13Y0J1YklqSkhJQ0FtSGxiYzRxSWt0OS00X1ZYbFBraFhZYUZtMnFVX053TTNjOTJqU2kxMjBJMFVjY0pINFY3MUw0OEFvazJEQ1k?oc=5",
-      "date": "Mon, 28 Dec 2026 14:04:03 GMT"
+      "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
+      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 18:00:38 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUGVKOVRyZVBlSG0tRHhEQTNZa2tTWGxaS1ZBR08xSmdzUGZBU0ZNMzNUN1hnNTRTNHpOeHVaeDFDcl9EZGhlMmRyRGhHSlRQN29XYlhBck1iVS0wZm1fdURLcDZldHlRRVdfM1BFdjBSWDJHcWIyTmhIM2hrX0xPZmQ1TnJ0dVpQMWs4TWNfbk40ZEFzLTZDdGJTMkl1ZTg0NUdjWTc2UEt6dW9tbzNfU1czVGFhOWRRLTRKcnVsZEZKTEw5Mk1SUnhuQU0wLVUzV1BUN1NwWk5pT0txa3lGcmVYaVFKWmx1REFqZXZjYXZuODJrMng4aGVaTjlWV0hQX0h1bGJhTW5tYi1YOWZ4RlNHNmFxSURHZkxYYXc0Yk1fRXdfWHd6SlA0QjVzTklKeGc?oc=5",
-      "date": "Mon, 28 Dec 2026 09:36:51 GMT"
+      "titre": "Disparition de Joy Valentin : un corps, \"très probablement\" celui de l'adolescente, a été retrouvé lors de fouilles dans le canal de la Marne",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 15:30:39 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Guerre en Ukraine : « Une opération cruciale », Zelensky revendique une attaque inédite en Russie avec exclusivement des missiles ukrainiens - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSzZBZkhENlZEeHlrRmZxcDJEcTc3YVlBZVRyYUwtYllnbjA5NEwySk14NnE2SWxBUDdJUUJhYXRSMzVGSXdZQVMyZC03eHZ2dmxvWkdaVFFNN3VOUUN3VEdfN3BzMGp1OW9JYlZyeHFTNWVRNy1aME5BOVNISnZtMEh1Q2I3LTUzXzVmN1BVNWF4VGc5Z3VfU0RKTGg0WWhsbl9ZWVRVVUtTUlpMNHlQUFJUbVJFTE5rVWo5aXY3eFhWeWVZaUtiUnBVSm1tdW5ZODlNaFktaE84QmQwQk5GODdoYVpkSGhsWUVGRlVrLTF0RkV0ZkNUbDYxR3pIM0FOUUVlUW82dk9FcUNYZ3VCU0ptUFJpMkdYWjVrR2VQMDMtclRzQno0NDY5MW1tdFl2MDE5Y3VQNTVETDFWc21YTE1RLVdrZw?oc=5",
-      "date": "Mon, 28 Dec 2026 09:10:43 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "La victoire écrasante du candidat des étudiants à la présidentielle en Serbie, dès le premier tour - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWHpEUWpNVU5CeGM3X3N2YlQtN0VvU28wUjNPTWh0S01qbmhIWG56QnZXbmE4djhaQktwUzBfSV96dTFfc2RVTmR4X1c4ellRWTNJelNURmlTWUdoU2owSVY2Y18xdVhVdHYwX0d4TGVEUThFOWhBU0hsaG5fN0YxamtNOVlfN0ZQZnR2ZWJBYXBzRkxIUzZrR3FNYzQwdjhVU3Z6SWlyRlBLSktqenF6MjdNVDd2YVd6SUlMS3dPc2hIeHRZaGdYZFptLUFPbjZx?oc=5",
-      "date": "Mon, 28 Dec 2026 07:17:33 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Elle a chuté de la nacelle\": ce que l'on sait de la mort d'une fillette de 6 ans après un grave accident de manège à La Grande-Motte - BFM",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTWMtbFNJcXE2R3FmbWhLa2xGUmc4QTBEUTZlTnJxN3lsaXFLd1Z4b2NaMjlCcmxpSVZsUG1zNF9vcWFpR0V0MnFaM2loM0Z0YzVzOThNTXM5R2QzRXRMVzlhelE1ZHluSU4ybEZTOFFpdWJYVzBKb1B5RWRqb21ROXgzaUZhd01aQXFrcTVEemNaVmhYOHpJTFpCXzNyMFlrVUN0Y2JiVWpNb29RY2gtTWt3Q3FaS0dqVU5YLVBaRTFjRXFFUkFybi1jQmp4elpwdUdhd1MzQWJaWTdNX3ExbVlFS1o0OW81RnlnVlJLaWNncXBtZ3JpRGlQWVEydkRQLW1yM3drS25leGZSQXo1MUhISE9aWWM?oc=5",
-      "date": "Mon, 28 Dec 2026 06:56:35 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Ces assos veulent pouvoir choisir les invités lors de commémorations - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU1FjWTdOaHdVS0FZRHdodkdpUkgwUUxsamc5M0RJQ2JhYnFhc3NWOEtobUxhdzAyZl91N1BuU1pfd0ZZRTBOeUFDS3FiNkY1bFQ1M3lKUGlLT29lOTY1MG9GekhKODF2cFIwUDN2bjVoMVdQdGZydk94ZzVfNHRtcXRjblVzeFE4TFM3VW9QanNOUFdsX2I2ekk4bzdPeW16aG9yMHRGcW8xRUkwR2JtQVhhQzN0YVRfTnl4aVlWd2wwRVhyWmF4T2U4TWRkSTFKOUlOQnAtZ20zeTFYaERDQUN4TQ?oc=5",
-      "date": "Mon, 28 Dec 2026 12:37:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Que devient un sapin de Noël après les fêtes : broyé en paillage à Paris, brûlé en centrale à Berlin pour 500 foyers - JeChange",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVWRLVXpTNmMyellyUEM5VkhtWTlITnB0Rlg3Zm9oQkZPejlzQXlWMF9EX1l5dlM1WmwzUkllbWhxT3hqUDZmaHlJNTFaTnRwTUJWUVRFTWpoejdtcDNaa1hCR0NiS01TQjAtdk5hc05ZNmlaQ3lsX01fLWVqQlh1UjJLZHNmWUlWZnpRT2hGZG55YUJJWVZVVk1CQ1VxLUh1U1BfMHZSUF8?oc=5",
-      "date": "Mon, 28 Dec 2026 08:49:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUTV0VzhKaUZwekV1RUZ1bWtOZnladkdPX0JITm5VLWJwM1l0aS13dGt2S05hdWJFWFlwYUMtXy1sa0EwbkFTbUM4ZlpUUG5aSzZpLW45YW11WDBjQ3BfSUZLRjJJVHQxY2pWeXdIS1hGa1VGdm5UeTdQUFYyY0RPVkJtdFV6TjRlLTVUQ0Y1SUJBY3RzSWlVdVVKZWRkTkc1Snh3LTNRTm54dEVDSmJscTBQUURJZlJiWlhrYUF6WC1RQ0stNmtLREhab1labTI2MVdaWTViTk1nNXZCeFY4ZEtTcFowMElWcHg3bWNNQlo5MW52dWFxS1VTd2FDMXE0bkhLMWlXY3pvYkhGZUxSQ21wemNUVzlKbjNR?oc=5",
-      "date": "Mon, 28 Dec 2026 05:30:08 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« C’était quelqu’un d’absolument adorable et dévoué » : l’équipe de Canal Rugby Club a rendu hommage au sauveteur décédé en Bretagne - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVFNJNUNHOWxueXFUaGgyT25GcG1JbHFDaFZBbHdZQ0VwaUxrc0RlR09WamhicEo1bkZWQ180ZU1NdjFxRXE2UTh5c29EcEx6N1p3OGJLdWNvSlBSMlNvdWtQUWU0cWdkal9WNTJrLVdxbW85T2dvN0pDNnZkYmkwME1lRzhVV0R6ZFR2cDF3emJTNVJWQzNUdEVMU25PdXd1cFBOSzVvV2Y1dVFMXzU2YVlIOVlPaEFFLW9tbkVVcllxMnNaWkRXdTZocGxUTVdQQmxkSU1lSER4SmI5Vm93XzQyZDdRaHZQc1lxNkdMb3hMeUZZbXdOb2N5X1pGUGxEVXZyOWFhQ1VxZ0hzMTNZX1NRMTM5MkdfYW5RZ1JKX2VrV0FmLTE2R19MM2U3SVY5S3c?oc=5",
-      "date": "Mon, 28 Dec 2026 10:46:49 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+      "lien": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]",
+      "date": "Mon, 28 Dec 2026 20:26:02 +0100"
     }
   ]
 }
