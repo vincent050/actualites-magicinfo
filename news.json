@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-30T02:53:55.390897+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-30T09:56:35.493384+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcElGUXozRDRqaW9ueVlMS2VnM0M2b25MbFEzNjZObmpNa2xpNzZtbjlVZnhuNjFKcnBVajZFcXdoXzM0VnVmYXJaTzQ5Z05sQWxqR0RXM3NlSDNmQmt1LWk4T2tOUDg1Sko1OU1UcVpienNKMEJrQ0g4VDJyckk1OEF0amY4ZHJfQy0zbGZvRXVzWjVNVUpsT3M5THI2WFFOUVoyN1Y0YndkbFhHUkkweFM0a1k0b1ljZ3RHckRLSjVVLXFFczlDbndZb0w2RTQ1UDBHRHgwSy1iakdjUC1uaUo3Q2F4TUNXY1ZuZ20xcHJNRjMySWhoU2VLX3o4OERKR01jRTEtUkkzOGFU?oc=5",
-      "date": "Wed, 30 Dec 2026 02:20:23 GMT"
+      "titre": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d’année",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 09:35:43 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Assassinat de Joseph Menconi : retour sur le parcours d'un voltigeur du banditisme corse - Corse Matin",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUFYMEEyS1kzZWs4U24tX19sWmNlMFBPSmp6RHFDeEl2Uk9XS2lpOHZWOEs2ZjkwT1g3bzhQS09MQWlBUFdBYVBMckktUGRkMTZzbDhzNlR1UDE3SGd1UXZPMWdkcVJMZ3AtX2xEQmdkYk1YUi0zNmw5RDBITXpNVkhSSUJVTDdicTU5SEk0ckJ6bUg2TzJ5TklOUEIxSXc5SGE4UVBrN1BfT3VZVldwcGl0UTJQemFYd25QTnVoel9aRHM2SDUyaEZMUXY5OGtMcDdiTWQ0Sks2UlN6OU43UUxxdU9wQU5wN1YtZmN3?oc=5",
-      "date": "Tue, 29 Dec 2026 20:53:36 GMT"
+      "titre": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 10:10:58 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Joy Valentin : l'autopsie confirme que la mort de l'adolescente, retrouvée dans un canal, est d'\"origine accidentelle\" - RTL",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaWl0a093WFEzeVVVUHFOUGtidTNVM0pmX2g3MGgtTkF5NjVCVGFNeHExWHZEM0RjV0tOekxjRVEtUUd6aktVX3NwSk93MDlkT0p6N0NSNDNOQUdQZ3FIOTFFQXZDTlNiT1dMNkdGRURSeThrdFhwd1M2OFZGOFVWeWF2aGFXZGVGQTNVUnhUOVBpVXNQakVSakRIM3FZcVNpM1lwUmpCODIwTTBnTVpVRERRRVNoZnZKS216VXo1UDZjWnZYMTBwaHVHaTUyX2R6MnZuNmdISlZlRHRtSjlCZVlkNE1KYmY2NGdwbEdXRVlncU5MQm9Rb0w0MGlaZWhL?oc=5",
-      "date": "Tue, 29 Dec 2026 14:06:15 GMT"
+      "titre": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 09:17:04 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "« Je serai éternellement reconnaissante envers les soignants bretons » : grièvement brûlée à Crans-Montana, elle raconte sa reconstruction [Vidéo] - Le Télégramme",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNM2hKa3ZRLS04RTNfREdnRHVoVnhfczIzc0FIZktQd3Z4VnhpMl9hc3ViMThrandpUm4taGloUkhXT3NpZ3Z4NEszMGdlVXFrbTByZmx0UUtWdWdiZERyUFBqMHlRanRqWTM3UEJLZVg4SlNEcVFqN1p5SG5oSjJpS0NocmFWXzRhdFFmZmF5Y0Vza0k1UE5Hb0hnQXhxenJoaVh5aEcxMV9yejY3RHlhTVNfbXFGTk9rTkNabHBaSmVaeWdBUGgzdFNWUVl4RVNtZ3p4bjdIakRzdnVTcUFXd0FVRVlrQWF2dUpyemNUeFBzNzRWNTZfT2tUN2pxOXR2ZFRoS0ZNcmJ0UjhXVjJTaWJ3?oc=5",
-      "date": "Tue, 29 Dec 2026 19:00:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQanVma0dZRk9wbFA4T1BIYzRjajNKNXZ4aWpGVWFBWTFQY0VtMGk1TzFVTHVFU2tJOC1qVHhoUnc3YzNYejVxRUQydzQybXVlU1hSbE5xMldTZ1MxTG4wR2gzUFFibU05eDhQdENydjFQcVpwZUJVQnZIYWtOQlRUMUpuRllpWXRVbmIwVDVPLTJJZXlqc3gxWVF0bjc0dWVYSFQ5dDRjY3o2UDBpRTE4ZjdUaEJ2ckdnaVZPckFXQ3FFX3Q5MzFJT1IwUGdXdmlmb0tpRGVtVmNjdDZER1FrTEd2Nzl4SEY0RVp4cmRRanNQWUVseGVWcHZIdkhDb2FXQWRZV01GWGJFWHozSXN0bXN3?oc=5",
-      "date": "Tue, 29 Dec 2026 05:38:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOFV3YldXVkhGbVY1dXNCbnR0TndwdTVQY1Y1MFRIUGhnZUhzUVdwTUM3dzF4VmtRV0lkU2lDTnpjUVRyWk5laW9uYmZSS0pxSE5PNEdIWG1DOGtUZ2c0WGxpS0VFU3Mxc205Ym90OEZRYWpma3hDbkZQS0hnYW1FYVpGbDRqakJmbGdLMWJXQVd0UzJMVC11dmZPTGdIM0FLb292N3lBSUFwM3ZlRzl6MlpsRlNXY3ZBUWtTTjJnR3FXZHZyUUpVNVg5Z0dYNl9FM1k5MFJaLTVaVmpDa3dwMjVKRnFMUzNoam83YnNOeVNGblZB?oc=5",
-      "date": "Tue, 29 Dec 2026 19:23:57 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Bébés défenestrés à Pantin : la marraine des jumelles témoigne et lance une cagnotte pour aider la famille - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWDVJX2p5XzRQcnQtQ1pZX0VmcGtLRTNTR2N5MUFnQkZzUXNnQ2xmU3pHczh3ZTlkeDNrWlN6Sm5WMkg1RC1YeDlfYXREZDB4YnVMdXNkN1hzVDBaWW5aa21RMC14S0tYeXBnd1BkeWJRaE9Ha1VMM3Y4V1BnMXJQWm8tQ1FLbkx0Y1czY0lIaURTMWYzbkxKdWlqUlVjUGd6c19zRnVfeWJnQjc5cVJvT3dHYkFyTGZCQVZGNW9vNThuU1lRNU9mQ0YyUFFkZDl2dDVqd2dSaVZRRHBQZUdkQ1F1YlJZenJFcWhlcC1qdDFnMUU?oc=5",
-      "date": "Tue, 29 Dec 2026 06:20:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pourquoi la crise à Cuba a tout pour devenir inflammable pour LFI - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaVpNanJiRENOaERCTlZVbWd2T0cwV2lxbjVmdGpINkhDdHYtMWh0Uzk3ODdFVkJmN0tZbWdWOC05UDA1azVtaTFtZzB3OVozYi1MS1V4VjBnV1NwV3BhVUFRV0k0WWszaFlnQnlHcWlhV29zcFJxaVFSOFRyUE82cXM1X0dwTWRhNnVkVk9OcEk5NTdyaE5SMUpvSzdFUHY0anMzWjFhRUZCYTVwUURiekNmWUowRmpXdTl2Zi03YXRDU2pDbVI5ZGpxcDVmN28zQXZaYjVGbnNaS29JN3ZDVA?oc=5",
-      "date": "Tue, 29 Dec 2026 14:30:14 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Une tempête est prévue pour ce vendredi : rafales à plus de 120 km/h, fortes vagues… Voici ce qui est attendu - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZUdkeDZaSFdRR1dyaU1KS2xxdkZtdjBhRjI4M2NwY2E3M3N3R1JxMVNEZGFvNU9HTFB3SU5RcmlQV2lnUEJjTkRBRHp0dE00SVRfNUlvdV9kWmZHejBJNXRvVHdBSlIzQ0ljYWpBTjZUM2NzcmV5S1U5SVhRS0tZdXU2bFBadDhCVExFNTVYSTFuWEFmMTZGNEV0M1NGV2NXY1pCcURkQ2VmWUtlUTdjajQ0UnZDYi1uTThZUGJGOGp0a18ycDA1UHJmaG5MVlBQZTVHZ1Nid1JwQXhwLVpMSGZ1NC1VNjhVTlY2SjhJdVB4RGk3bVVVTzNrUVJxZ0M2WXBoX1MydmZoSlprRHZYcTl3?oc=5",
-      "date": "Tue, 29 Dec 2026 16:38:12 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Disparition de Luka à Kehl : \"crise hypnotique\", \"amnésie\"... son ... - Télé Star",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNemVJOXV0T3d6ZEktQ1czb2F1VXd6cVdTN1ZmYzdKSlNhUGNfTG55eXo0OW02ZWx1bVlZS3NlX1Jvd2txOUVQVzZmNnlYYWlkeWFmbjRYbUpiYnpKQm02VTVrOXYzQjVFa3NRSnlLSkJUb2ZkTTZOUGZaRkdCb1g0OGs0ajZqX3NUN2taQkprYXAzcmtvYUpQaF9FRTJHN2FEVlluSmhYVFl4bGpfR3VhVmpjSW1STkhTNFhJRXQ2b2NMeFhZZ2V0QjhTd2NLT1BITWN1emRvZnJlR0xrRXN1NEhDR1dqaGJwbXpNTW5JbDNaWkxDRXZSM2FvQWh5ckFoYnc?oc=5",
-      "date": "Mon, 28 Dec 2026 10:00:02 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"On sent qu'il n’y a plus d'espoir\" : le frère de Christophe Gleizes témoigne et lance un appel à l\"aide au PSG",
+      "lien": "https://www.franceinfo.fr/culture/livres/emprisonnement-du-journaliste-christophe-gleizes-en-algerie/il-va-bien-mais-on-sent-qu-il-n-y-a-plus-d-espoir-se-desole-le-frere-de-christophe-gleizes-detenu-en-algerie_8349554.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 08:15:41 +0100"
     }
   ]
 }
