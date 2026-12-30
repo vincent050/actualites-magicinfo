@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-29T22:26:04.034034+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-30T02:42:55.988358+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOWVF0azZGTmNaZUVHaGRhTlhsYkxaZFFRSFlWYV9MWEpWSDVPU3p5aXpJV05ROTFFUmdTNzlvcXZtMTJKY1BOdUxjTTN1ZlBlWWMtbjBsQmROTmlYX2hRaEFXbzlEYmgyMkZ2SG15b0dJYkRrWVA2MXNXazBxODkybVZ0YTBFeVlITXZSdFpNMC04eHRGVXBOUmV4T2x2eEZhendjbng0M0JOTFZYdnVWZlQ1VWc0bWxBUlA5M3FIcVp0QTBNaVZUbTdWcEdKdWFrUXRDdjJqQzhOU0ZvcmZSYVI1aWRLaDRybFJqdGtaV2tLTzd3WmlqUnlzSkR0aVBIZjVUUUpfZHJacmMtdE1jMlZDdFJHNlUwTEluc2c2cDdlbnR2cGZ0V3h1TFFJSHplSnVLQmRjQ1N1Z2VLeFE?oc=5",
-      "date": "Tue, 29 Dec 2026 22:01:26 GMT"
+      "titre": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 29 Dec 2026 20:55:30 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Une figure du grand banditisme corse abattue à Cannes - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzUxZHZOa0pIaHFnZUhWdEhEdEp6T3ZreDRvMHVVdllNc3Y2emZKcDQwbHk2RjNRdW9IVUhNYnJnR1dPNzFncWNiSm5iV0RYZjhaMWVwUWtscXVYZVFFWVVnNDVkZGh1SjBFcWF1NlNKdHF1Skh6dnc5M2Z1RlhKWElDWUZjNnY1bWxUMFI5SjZZa2h6NGN1VGhLYzNmQXRxNVNBMkVLX1hTLVFkS1FId0ZXNFVnejRGbkw0TGRmLUZkaHVp?oc=5",
-      "date": "Tue, 29 Dec 2026 18:37:54 GMT"
+      "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 29 Dec 2026 23:19:04 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "« Deux poids deux mesures » : les propos de Jean-Luc Mélenchon sur Cuba indignent à droite et au centre - l'Opinion",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZU9oYXQ3a1JwaFhSa2YyU2pzRVdjZkxoT3ZQaG94TWhFeDhQWWp0aVE3M2FTZUNoOS1iSGl3LXdFVnA5Zkw2OGZDaVRpS3N3dWhEdXczUTdOZW1XTHlocDdGdEpsV3VLM0txTm9SN3BXbmNxaGZBaG54b0R2QnhzWmQ1NzczRnV4MXd5MUlURGNHT2RBZXl0cDV4NFp5V0pnSTl1Wkl3MEZuYUZVUmQyNnU1Y0tvdm56NE5GSU82ZnFlRU84NWZnSS14QQ?oc=5",
-      "date": "Tue, 29 Dec 2026 15:43:02 GMT"
+      "titre": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
+      "lien": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 29 Dec 2026 17:30:24 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Meurthe-et-Moselle. Disparition de Joy Valentin, 15 ans, près de Lunéville : « Un vide immense », le message poignant de ses parents et sa sœur - L'Est Républicain",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONm4yTWhEVU5aZ0RzVVJqTW55OGdtSjNfY2FVNXZTV09mMHVIX2RuOW9TRlVvUUw5Z21wdFdRSXBGem1BeFgwN1RDTWMwQ0tVbWpOTXZ3b1lZeXJaREF4NzVoVjd1ZWgxYkJVcVVjWkl1eC1NbTFwU2xLdnVMMmRRU0RzYmlFOVNzNUVCeURPUWNBRWg4NHFRbGZ2VU1oNFAxNnFuSDd6djN5dVRycFRWZTBQQWN4cDFUTTE0dkJ4VHcxYzl5Z1J4OGpRaWlpOVptT3pWZElEZUNVbGUxU05fVTBfLWw5bGtqVGtsYThRVjBETkVsVEhBNzVWMWhKNG51Yk1Ga05QQjA?oc=5",
-      "date": "Tue, 29 Dec 2026 22:16:29 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Pourquoi Vladimir Poutine a reconnu qu'un de ses missiles a franchi la frontière de l'Otan - France 24",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWZwQ3JRSVB2RE1laTdfbmJBVzJlTzY3TmVIdTdFTURUa0lHSzZURjJVcHBYX3JNQmI1MGVkUmctS1ppajd5XzNQWEI0OV9rVmh0eUMzNzlfMTFBTlVRTlB2TDJldG9LamY3aXRibDVBMVktMVNtbVRoQ0REZzYxNW1oYUNLWUNmWkV5dFdlQ0hkcW9kTG1LUmlJeGhJUk5iMklkRVNIQkpNT19oTUtiR190UGw?oc=5",
-      "date": "Tue, 29 Dec 2026 15:49:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mort d’une fillette à La Grande-Motte : le parc de manèges où s’est produit l’accident ne rouvrira pas, annonce l’office de tourisme - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVU9SYS1sTUdheVdGck40TTVON2szekdtb2dVd0UtdjcxUjZIQnVuRXJTMzVRUklaQ1gtV3RuMEtIWmQ0cjBwWnY1djItNUcxTzZhbmV2LUg4ODFJNmZ6SmM0c3FrRVZ1WVBHMUZMeGszc0RhUGh3V0xxTnk4N0xCQlBLZnk3U2xxaUR6MFlvVFduZXJkNFdVMFpyNm1fbjhRdk1pNmlLUmdXeUVHYk1jdmhZdTFqSmpNMVJNRUJ2VG54bm5GNjJhM3A2Ull3eWNHTUtmTEtldktsdlFkd01LMjl0NERVR0R2SUNQdTlRdlh2SEpr?oc=5",
-      "date": "Tue, 29 Dec 2026 12:54:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "SONDAGE Après une année 2026 jugée \"mauvaise\", l’an prochain abordé avec \"pessimisme\" : voici à quoi s’attendent les Français pour 2027 - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSUZSc2djMnNJQzRueGJwRW5BQTRlamowMTNfclNNa1lXV21TLUphMHFpdlhzMzJ1X3BhVW1aQmpzUV9tLTU0MFZWdHZFMF93bHU2VkZBNXk2aGJRWkNhb2NOaGZVeEllZkh1a2p6RWVZWmRIcUZSYS1VZGFmbXdnbGNHR0V0blBELWoxa1pUbWxIN09SbGtaY1NWQUtrcG56Z3RTZWpScFJQdUlFbnI1R3ZyellfOFRlQ2F5NEJtMllYdHE2bHVCNDRaSXNhZm41a09IcUJXT2t6eFU2dVE1NDFLdURkSWZ1TjBLXzFNUUYyQm5YWFFwTXJqRDBxOTd2d0s4YXVn?oc=5",
-      "date": "Tue, 29 Dec 2026 16:01:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Bébés défenestrés à Pantin : la marraine des jumelles témoigne et lance une cagnotte pour aider la famille - Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWDVJX2p5XzRQcnQtQ1pZX0VmcGtLRTNTR2N5MUFnQkZzUXNnQ2xmU3pHczh3ZTlkeDNrWlN6Sm5WMkg1RC1YeDlfYXREZDB4YnVMdXNkN1hzVDBaWW5aa21RMC14S0tYeXBnd1BkeWJRaE9Ha1VMM3Y4V1BnMXJQWm8tQ1FLbkx0Y1czY0lIaURTMWYzbkxKdWlqUlVjUGd6c19zRnVfeWJnQjc5cVJvT3dHYkFyTGZCQVZGNW9vNThuU1lRNU9mQ0YyUFFkZDl2dDVqd2dSaVZRRHBQZUdkQ1F1YlJZenJFcWhlcC1qdDFnMUU?oc=5",
-      "date": "Tue, 29 Dec 2026 06:20:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Une tempête est prévue pour ce vendredi : rafales à plus de 120 km/h, fortes vagues… Voici ce qui est attendu - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZUdkeDZaSFdRR1dyaU1KS2xxdkZtdjBhRjI4M2NwY2E3M3N3R1JxMVNEZGFvNU9HTFB3SU5RcmlQV2lnUEJjTkRBRHp0dE00SVRfNUlvdV9kWmZHejBJNXRvVHdBSlIzQ0ljYWpBTjZUM2NzcmV5S1U5SVhRS0tZdXU2bFBadDhCVExFNTVYSTFuWEFmMTZGNEV0M1NGV2NXY1pCcURkQ2VmWUtlUTdjajQ0UnZDYi1uTThZUGJGOGp0a18ycDA1UHJmaG5MVlBQZTVHZ1Nid1JwQXhwLVpMSGZ1NC1VNjhVTlY2SjhJdVB4RGk3bVVVTzNrUVJxZ0M2WXBoX1MydmZoSlprRHZYcTl3?oc=5",
-      "date": "Tue, 29 Dec 2026 16:38:12 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Côtes-d’Armor : Deux hommes arrêtés après la profanation d’une église et d’un cimetière - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUFOUlgwQ2lIeU9naVBVZWpsOHdlc3IyNEZ4ZVpfMGIyV2FjcjNMM0tqNkdLX2tQZWxOamZUVERHY3FLRXA5VmtqTGZDU1JZWXhLb2F2ZXQwc0YyRmFxOWlxS1ZzbThSSElMWnc4dTB0eTFEMmVxeHRlTGlhLWdzV21SVGx0eTg5dVZCS1dQZW9QLVBwNENfWG1zSDF1d1Q5MDNaMFpjU2RuWkZpcDQ1MEdBTFppUGtwN0EtbGVB?oc=5",
-      "date": "Tue, 29 Dec 2026 13:27:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]",
+      "date": "Tue, 29 Dec 2026 20:32:21 +0100"
     }
   ]
 }
