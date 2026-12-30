@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-30T22:06:48.131046+00:00",
-  "items": [
+  "mise_a_jour": "2026-12-30T22:58:19.479947+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "« Pas de solution de substitution » : avec le passage de la tempête Éric, la plupart des trains supprimés en Bretagne le 1er janvier 2027 - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOV0RWZy1rZzhySEUtZ0pZLW1kcmVya2hQZmNIYkVLWHZCQjVDdEE0OS1UelZGanhfNzRfd3JXQTQwOW9HemhzakdrMVhmLVM2U0ZLZkFPSU9MeXJZUDBBNlR2cGJOR3RDcWxqWEhmZUF4RC0td1pBVEZ0YW1yQ2VETC1qQ1hEV3hSbDRHWWM0Zk1MZnczbGk4ZzZRR0pvZGNQSmw0czhzamhmZlN4UmEtTC1FSHMzTUxGUGFLN1ZwN3dHTVN1b2dWNjRSc0J4dUhielE3SzlaU0lzQldZamZCWUZaaGlXVWZkdUhLeWpoVUsydl9NdjJvcjU0dWpodVpCTzRrSGhaUVIteGRXeXhsTDJiblBubTA4TllUM0FlUFdsRFRDRkt4SXJocFE5TG1wQlJN?oc=5",
-      "date": "Wed, 30 Dec 2026 21:53:58 GMT"
+      "titre": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 23:19:08 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaFBHVG1zX09pRXd4Ti1lTnZPTzN2UG1waENKVXEwTVpUZ3BlV3RnaW5QbWZDS21LUmx6THB3Y0RDUGNiZmtJTzJOeWgtbFRFZjlkV3BIbGxiRnRrNzB4SWFjSHo1WnlrdjhsY000a0Z0RHRRUHRzQ2FJclBMOUVwaVJWbzJCUHl2TWZKbFNhVXJGYTNzeWxTOTgtUXVqNWpyS1VxUFlOUlZ3ZVNqZE0wM3hUTVp4dzB5Q3B2Wjl4djk5ZFUwd3c3WENOOTBiZURyLTBOc3FOV3I5cHVULUdKeGQ5aHBvZGxUVU16bVJ2b0NaU3JJOGs1MWpHbDFfYVV1QlBORXZQcXNJVDVISjczbVNucEIxSk0?oc=5",
-      "date": "Wed, 30 Dec 2026 18:20:48 GMT"
+      "titre": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 15:53:34 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Trump aurait ordonné les frappes sur Cuba après le refus du régime de privatiser des pans entiers de son économie, selon USA Today - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWjVVUldZc0xMZWtWc0hsbVN3UHJTcjhGVlkxWUhTU1pPdkg3enZFcG1DWXNJNEZvbjJDSS1VaWh5YjJYQnNVMGUzd01zeURGalYyVnlDTVZYaU4zYkItTkNpLTZnVUJ1M3JlaTdhM1hUM1ZucjRnckplNkozN3VXdVVhZDJ1V2xhMjFwWEdWVW10NC1QdlFaM2szSFA0MlJHeVBya0lTRTA3dF9FZEJUaFIxdFplZ2pRV0FMTjVOcmNpRC1ES3JJTXBBZ3ljVDU3SDFWVS1HUzhyLTMtMTJRNTR5Y2o4RUZvQlNuQkYzN2Q5SkpINUdSMTJhazFaWHZDZFB6MHVpMA?oc=5",
-      "date": "Wed, 30 Dec 2026 14:04:59 GMT"
+      "titre": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
+      "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 20:23:18 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Avec Macron, regarder l’industrie tomber - Mediapart",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWGF5Nk5LNWVpdUxuLVdwSmxyb2FkRTB2UGk1ZmhzS2RIWFZ6NG90U252bFdONGhsMUJja1F3WW4yRVlqOHZNSFZqd1A2Um5ud1R2ZGIwQVVlSVRONmNCV0liazBkRVl6TzJYUWVBVUVLeWZ5VlM3WmVJWTdOYzhQOUJ0Mjg2WGVKQnZmc0dwUGJNaDA?oc=5",
-      "date": "Wed, 30 Dec 2026 06:44:34 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, quitte le gouvernement - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT1dzbGlsck5IVnRGSWgwWnZBQk1OYmVSRmItdEhaYWJJRlJHRFczUjBmcmRid1JoVHlXMTMyLTl1M1pMMmV5WURoZ1dCdzRla2RkbXF1ODNXdFY5WmZReXB4YXdFcExJQzJudkYySmVMdFMzMHR3MTM1UnJDcHNJbDFWZ0tzZUs4cHhWMFFpYUptR09xUFY2LVJtbndIc0JMSU8yam1CWnBrbzU4c2RyRGhGZFRPNkhSRHV5aUpQd3AzT3ExMHFrbzlLTlVkbmFZTmtIMUNmTkZpVDdjZDYxOW9sZHJCZkpiT2c?oc=5",
-      "date": "Wed, 30 Dec 2026 20:39:38 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPZDhya0lHZ2V6WGowM05Ya0xrTE8zLW9McHhtMkt0bnN2VnVCZVZwQnpkNnFOaG1UZ3ZoLWlTd2RIeGlKaU9rVkNQclVIN0xqdTlzWXEtblhwQkhZck5PWjF3LV8wZzRCMFk0YlQ2LThtM0lVOGhvblYxUWpaZGIweGJoU2YxejRQSXY5d19HNVR2dTlIMVJmSHl5NUhIam9UOUI1Rmg3ZHVtaUhrNEFYWVdCYlo1Nkd6T2RjbXI1WXIzeXBHS3djendwYW5vNU1ONUVXT3ZKZl9odllVNm1OM2hsS0RZc29HSHJ2OVNfMC1KOGx2bm5LeGpTOXRGQkNVZkJFNmk5R1duZ29tV2JIM0NkV0ZXdXJkUjhFN2IyaW83cTFuNXBzZQ?oc=5",
-      "date": "Wed, 30 Dec 2026 21:01:03 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante - CNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2lKRDQwdW8wNXVPakFDWTNiaDY4eG02Tlc3cWhiandmZ2xDSGpFMHZ5UWo0RndMZFR4eHV1VGkybHJUT252VWdrcFQ3aFJscmJtY2lJMEFkX3VrcVNSQ3YtZlliNjlLdHBLSzhuYWdzN0ViYjF1QlluT202aEo0LVY4VlRPd1dCZjBzN0V2OGFhblFSM3BfdENiSmtOUkxzSl9aN1A1aXlSSW5MQ2dQR0RrQ2RnT2V0bmc?oc=5",
-      "date": "Wed, 30 Dec 2026 19:35:34 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Benjamin Sire : « David Lisnard n’est pas Éric Zemmour, et c’est bien ce qui inquiète ses rivaux » - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWhldDQzYjNsYTNKaHBBYVRLV2NCRkhjR0c0OG1Ya3N5QTBvd3QxbHNkTmtBdEZYdl9hejBLT2hkbE83Y3ZyTnZPNEdzOFdwa0QyeEtyWVJTemRNa3JXalNycUcwejZJdlVOQnhrNUJWRnZCN0FXM1V3UmxCNXdqLTJsSkxvVVNRU3VVQTFUWFh3bnFRcEdTM0pRT0dncEpONkp3XzRVNDF3Wi13anFtUGdObXRmTzBLUzRIQUZyMXBXVmh0WWg5d2hiRnpkT2Jxcm1fXw?oc=5",
-      "date": "Wed, 30 Dec 2026 13:36:21 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "\"Aucune donnée personnelle des usagers n'a été compromise\": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQRmFaY2dwYlpMdVlzb1V3bFBYdGQwLUMzT1BuV1piRXBWU0hhbk92T1dGOXFtbHp5a1pyNHY2ZFZKZXVTRU5mMnBnVlBVam5Id2stMVc0TmZNS2lHUVU4eFZ4MVJsODF2RmNQTFF6cmdBTFowRlZweHRtakNROUZzWjJJY2d1SDNEazBhbUJ5Z1FMSlNTaVJEbjgxbkNlQlBkQjJsckV6ZGhTeEpxNHlFZmNxS3JGc0htdW10ZGdzbHpVV3dud0NRWXZiQVM5OEp2WXVBUFpDNURUb3N3N3hFdWxWM3RMajhBRHFKSzB5RnUxVkhGMnktLTQ2WGVwN0ZuMnBxMFQyb2p4NjRlMUl0bTYwQ040UHlwWjVXdlQ4aWxhckwyZWhNWEgtMklRamRnakpfdEppVUdNNDJIUDZtbG5Yai1UZC1JbFRPVHdUUGtTcHJxRzhB?oc=5",
-      "date": "Wed, 30 Dec 2026 15:27:11 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Elle était la fonctionnaire la mieux payée de France à 25 000 euros par mois et 190 000 euros de frais : à son départ, elle a choisi son fils pour la remplacer - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVDRER1dONTBDamtzbElTeDY3RzRnNC1lRi1xRldWcFdjcHAydTVyXzBTMFhzVXIwT1l6SllRUWF4bEtVMTV0QnVLeWVXRE56NDc0ZFlDeUNpNmRHSFB5eHc4RmxKQnpWRjlpWERLbFk1NEVOMnktekwyNFdKdlo2WmM0d1ZBUDBYenA3WUJNRmxPUEJwTF9iRE1MdUQteGRiZHJMYzRvUE5rd0lVM0RKWFZ5eVpUN1ZEZ0hTVE1KaUJKTnhpazMtU1BCLTJBNl9ZUnhza2NaaFFlVU9pMTlyTVZENU40aDFxVmJzRUlqX1BwRm83YUNEMi13X1hPZ19lR0ZnUDFDN25ZYUZtOHJmMXdhOE43a0R1VU04bnV5YkxxdFZX?oc=5",
-      "date": "Wed, 30 Dec 2026 12:01:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "L'IA identifie des données falsifiées dans des centaines de publications scientifiques et jette le doute sur le monde de la recherche",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html#xtor=RSS-3-[lestitres]",
+      "date": "Wed, 30 Dec 2026 19:37:34 +0100"
     }
   ]
 }
