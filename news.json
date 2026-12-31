@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2026-12-31T11:37:53.377081+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2026-12-31T11:55:20.047508+00:00",
+  "items": [
     {
-      "titre": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]",
-      "date": "Thu, 31 Dec 2026 12:01:26 +0100"
+      "source": "Google Actualites",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
+      "date": "Thu, 31 Dec 2026 10:44:08 GMT"
     },
     {
-      "titre": "Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]",
-      "date": "Thu, 31 Dec 2026 10:25:08 +0100"
+      "source": "Google Actualites",
+      "title": "Pour ses derniers voeux, Macron se présente lesté de toutes ses promesses non tenues - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVUwQ3hoQUo3WmdOenZ5aWk2WHVmMnItSW5MNkVuZG1penlhZlpxM0Y0VTl3VEJjMHgwSnpyTDIyUVlQdkJmTG1EREU3ZmsyUlk2dTF2d25yZTZ6dlpTYWF5cTFhSlF5YnRGakNkM1hPNDFEYmpwSUJidkxFMlFDeG9Ma3FkQ2FFSnRXOFBpT2tyLVpDcTktSE00TzQ0cEg0UGE1X3dkaUJMWVdrQ2Q4ZEVlV1dpYi0wSHk2VVNGdFNZQ2lnVTlBMzg0S1A2TmZhVFZMZjh3RmRTNmlDU0FIR1A0N3Q0QQ?oc=5",
+      "date": "Thu, 31 Dec 2026 04:45:08 GMT"
     },
     {
-      "titre": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
-      "date": "Thu, 31 Dec 2026 10:41:32 +0100"
+      "source": "Google Actualites",
+      "title": "\"Nous avons eu une intrusion dans le système de France Titres\": le site de traitement des permis de conduire suspendu préventivement après une suspicion de cyberattaque - BFM",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNU3hmcDd4aDA4b1p6V2U5S05ha3hxV2E3UFBrblgwSXZpQ05BbktIR2tkY2Q0b1V5TUdoSnVEbGhJZE90S05kMUFJMy01dXBIdndVanZhRnA5VExYc28tUGEyempxNzNkNnhaOXh3MGFVci1QQUZwa1Q5LS1yenZrOFlidmdqdWFlVzRzbzBjLW90R3hhbEdmaTZ0NWJKOC1BbUxQcHRCWmctTW9zamN1V1NueGJWTm02UFBYR2EzOUpCSWdRSllJRHM2cVRFZzN4bjMyU1N3dmlKWHVNRlFINGo5Vm04QlVzdzlDYi1RMjNHdGF4Q2tZVE5xMnZIN0ZIRlNla28xZVdQSGtYVi1RcUZYRkpQUlRQUlNYVkJHVGZvWGZ2Uk5ZSHYyQjl3WGNUenhLYWY1MTJZMnhDTHprYTBKSDNpWndFY2I0?oc=5",
+      "date": "Thu, 31 Dec 2026 08:38:30 GMT"
     },
     {
-      "titre": "Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
-      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]",
-      "date": "Thu, 31 Dec 2026 11:36:30 +0100"
+      "source": "Google Actualites",
+      "title": "Contredisant Trump, la CIA avait estimé avant les attaques que les drones de Cuba ne présentaient aucun danger pour les États-Unis - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOanUzWmxaMTV6SmNnZkJDcGY3cTdocmxPNXB2TktFVjUtUmF0YmYzOWdZZEwxRHpCUVJSQXpTYjNCcW5WR0d2QWptcDVOZUJKZmNVNnUwelNUZkprX19mQXM2TUVOYlZkYkJjTEFLZERCQTVySkk4a1ZrUDBhcUFVLS1mRkNnSnlobVFpcDNJMWU3VlFIbWlIM0YtbE5zalBTMkJseEoyLUtUZ09lSXhrc0hRb3VkU2hVNkNRbW90aVlMU2FpZnRXV3g1c3V5V252b29iMl93a21aQ242ejVIVGFwSW1VZFRBSEhoZGg4Z0UwWWhrNFNkd0MycTJUREs3QUFyQVctRkhnSUV1ckRKTkdEU2oxaE43T3ZId293WmJTSkFyblhiWHBnUjBwZkdvRzIwT0RBU3R1bC1tdGt2dmh1VXI?oc=5",
+      "date": "Wed, 30 Dec 2026 23:44:45 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "\"Je retourne aujourd'hui à ma vie civile\" : Sabrina Roubache, ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, démissionne du gouvernement - RTL",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPOVJIbWdpR2cxVzRaMllLdWcyTXkyTGNHczZoN1ludEpWblU3M01ELVNQLThncXUwWDUxY29uNDdncHNrV2pjcGF5OXZlVW1DcnFEZGp0Z2pnTDVSQWZubEY5WmlabGVlY3l0ZEZOUnJCdk5sTUhXRTBpakpmdGpHNFlJVzhiRkdhaW9hSFA1Vm1pX25BU3h5d0VIeUZWdE5NckozNE5GUG1pUUNJMXprUzRqU01BVzk5RGZvaGxZVEptcXdVX01tQjJrU1NRUExkbThhYTZicHhJUExXUWVoWjdMVlhoVEVmMHk0N0E4TEFXUWpXczc2Nm0wX0dmek4yY2VhTk5IMjg4NVJzbzlXbmpyN1hYbF9DUE5TUk0xUll6dExhcGc?oc=5",
+      "date": "Thu, 31 Dec 2026 05:29:10 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Donald Trump oppose son veto à une loi protégeant des sites amérindiens - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWplSE1xeXZLcnBRcVdTN3JRM0haWk1LQkhCcTIzV29VemI0WC1FS0VraWM1RngtSDA0cXFrUy1rN2UxcjNjbnU2aG5JOThQZm9Fd3VnaE5ZUWZJOGFVSEZGOEZtNnItU3BoSnJJcUdQaVRhakNrbjVCdFAxNkdvRHY4VWE3aUQzbFVGUFlncGZpRHhDbTJIeHZqOWdCX0NYdTBWeGJRem9HWC05QjlTcVJocHJ5MENIcVE?oc=5",
+      "date": "Thu, 31 Dec 2026 03:14:29 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Laurent Nuñez reconnaît \"un gros loupé\" après la libération d'un narcotrafiquant, désormais introuvable, en raison d'une erreur des magistrats - BFM",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNU1hRNlZudTdOYWVrVUVta0JILXo4QnRTU1hvRUFwMVM3eXNnZVQzdzVsTl9FU2swRGQ3ZUc0U0JnWXdDWUNkX3hfTFVCTFRpTjdqaXQxTUg1WUdkcnBMYVpGNWs2MC1vTlc2M3g3VDg4SjI0ZThuRlhaZElfdUdFMVhVYjB6Q1BnZzJQUC1BQW5aYU12QllrN0otUzh1SHNDT3hqcERrVGVydkZIRmVSS2R6QllNTFRNRGhWLVZWdG1rRVNoTWF1QzBqNEVfMlViOVVoYnQxNjRSblVrcG14TGFJMlZZR3NNRm1rT1RVZWtPWk5lMzc2c2NmeXJjU1duMDRqd2RwTk5jNks3dW5HSlFBWkpsa0V5bVhSQkNEZHRFUQ?oc=5",
+      "date": "Thu, 31 Dec 2026 07:56:48 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "«Luka est notre fils à tous» : à Strasbourg, une marche de soutien pour le jeune étudiant disparu en Allemagne - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzFLNWh5Nm85R0hmUDQyNHR2UFJKWjZCdThBUDc0M2dHTHZSaV82eEVqOVFQUmItbTlGVEYxdTM2T2RRNUV6eEFWUTN5UkFHallzMUM3U1dCZXdteF90cXJWX2xNUzV2QVV4cDV1bzlPR1Y3dEg1M3Bza0ROMVBrbFd2VXh6N29XMkpRV0FqclVDall3LVRYMUdoaEZ2N1duYTBPRHRHWE1pakZfT1NaalAyM2w4RWlZbnpqRmw2dFFpd0k1VmQtM0pEV3ptcnFyTHlxa1BLeDJkUmd2TzhNMXNYSmFiZDN1MTI4?oc=5",
+      "date": "Wed, 30 Dec 2026 21:17:04 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Conseil constitutionnel : les Sages valident l'essentiel des budgets de l'État et de la Sécurité sociale pour 2027 - CNews",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXlfTFB5R1dmQ0NkN3QtZFhXdGoxSXNsaV9rQW9DYWZKeEJobU9tc2ZBLVNtRE1zYnRnY0o3QW0weHNkSlVkbzAycndZbU5jRmRmeTZFZVB0UlAycEptRUJRQ2dyZld2OHNSa0FLbDBtTTJ1Nm5Lak9WeWlvX1ZXdlpNbFRlTjlRQ3FWNlBQS2dFdnJHdHhYUWV2d1RWaW9pMTlFSGhYdHpwd2xYZ2NvcTRuTVJSMU5ndTUw?oc=5",
+      "date": "Wed, 30 Dec 2026 18:34:18 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Profanation de l’église et d’une tombe d’un cimetière en Côtes-d’Armor : un homme de 23 ans déféré et condamné à l’issue de sa garde à vue - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTGp2NE1jS1hEcWowcEk2SVU4ajVzYU1ramhibUVOdFM0d1NnNU1KWjdHVk5odFZBVHJSbi1wcGJwSjFmQXBvODJrb3ljbnhrbU5rRzJqUHpDOW96Y1A0b3dLSjcxVUJvTHpnazNUd0hJdGxBMGlWQjhUanItNm5vNmtpek1BZjAwcE5waHpVTGRXWmluSTZManFtQkFfV2RMQW0xcUQ4UGhKcE0tSjBZSjVUWTlVRkhZOXdqb0VBcWlFczU1Z3VxeExSU2tkVEplNWt6eUJYOEJrbWtmdWdvYlhhNTY0M2dLS1Q5QVctUWtXU1Q4a1dOU0tEbjJuZlBSVzVnUElFRjB1cG9nQVBKWEhVXzlURGk3bEs4Z284WUk1WVpjRWZCQVpoQ3BTZw?oc=5",
+      "date": "Wed, 30 Dec 2026 17:13:31 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
