@@ -1,95 +1,26 @@
 {
-  "updated": "2027-01-01T16:20:52.750527+00:00",
-  "items": [
+  "mise_a_jour": "2027-01-01T22:16:56.657926+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; suivez l’avancée de la tempête du Finistère aux Bouches-du-Rhône - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPM0l4cHp3V29IVkFuOFZGaUtKY1NkNEVkOG9BR3BTci03QWhFSjNaemN0WXRJekpqZ0J1dUE4X1pnY3ZJdU9vSnFYTjFucDZpNXl3X01XSVNaa3NPS3VOSGlhNEtjY2dXTjN0blp3Zm9oUVJBaDBja3A1TXF3MjdhOEZZVHBwMXNQQjdCYlNCblMwTUZwZHY1YWhGSGxJRjMxX2tOVGxwc3EtSEI0blFYRnc2NFV6MWwtUUVCYkRZWW1RczY5TG84aHI4X09SYXJvN3BHUU5VY2ZoVXBfR1JTaG1ua3FtTi1DT21uaThhQzJ2bkkzQU9iZDAwRlowSXA3RzZrUlJlWUVHRjlpRi1rUEhDSzFOakN4ZUdZdnJpamN2ZEExNkNoQXBGLV9PT3J6MVp4Wm9CN3BlNjFGLXpMV2xtUmtfaEZMTnNfSlExT0E5cjVrWW1vUQ?oc=5",
-      "date": "Fri, 01 Jan 2027 16:10:48 GMT"
+      "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 01 Jan 2027 19:43:37 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa29XTmdKVWV5UVQ4ZkZPNHZPLUhlT3hQekRBTXRYRkdDbHBDUDFtRFVqa2hRTldYZTZNd2xxblVsemZtN21LakNUdzRzUTlwM2l0eC1Xa0FPZ0ZnY01OOTRIU0lJNnB0aDlxb1hncm5ucTZxOHlJeGZ4TFNfUlZzcjlfZW5jZzNNLXAwZjE1Zzc4bHVoNTlFbnAyNzA1RmlaRUNCWUNvd3BtamU4X2Q3aHd6c0FrS1ZDT0xPaUZaU2dfOXZlNFoxbERtdHEtMTI4OVcydTl5c00yWFZvSlhQaUl5RWtXdkE?oc=5",
-      "date": "Fri, 01 Jan 2027 06:24:50 GMT"
+      "titre": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 01 Jan 2027 17:27:30 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Présidentielle 2027: Sébastien Lecornu avertit qu'\"il est possible que le pire quinquennat de la Ve République soit le prochain\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPakJ6Wkx0WXdEU0xxcjA2enhoV0ZzMGZlOVZSd3BhMVBvQ09sRVVsaUV6QUVodEI1c3FwdkNzOElwMzhzUGhZOW5keU1KZnN3TGVOR3dMWlpNZXk3SmNwZjdQZ2tmeWtyS21NSlFkc2Z5MlBHQ3BxRE1WQnZIMEJaZFNQOUlkU1pPMERFcXZvUmJad2t1RXVaX1dzbFhVWGxtTzNlNEhXTnhKNENxU2ZDUWR0SnhLQ1BqaVFuQ3Rlbm1heVZtbXlqck9jZ0RBd1Z4SFhSQktld2p4RkNUTkVKc195eURDdHlMbkFLWTI0OWRrLUpKOXY3V0xHSWVRUFhDVkVrbW1qR3FsWm5ZMlM1dlpJLTkydGtsVWJTM19OOFZjaWF2dlhwWDdadw?oc=5",
-      "date": "Fri, 01 Jan 2027 07:25:24 GMT"
+      "titre": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+      "lien": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 01 Jan 2027 19:26:53 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Explosion à Montataire dans l’Oise : le bilan passe à 36 blessés, la piste criminelle non écartée - Courrier picard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHNXRTJrZGh0dkdPSXVmT25UUHZic3pvUXRTM0lDTXEyMWhGUEFVYzROdmZNQmhLWFBNeVA5amwxUXphWHlsdzVkNVl2M19XV1U4YmtYeE1sdjR0d0xYM3IxRFY1WW0zNHFiSzRwVFgyVlVhcGlXVkxFVU5qbEkzZjJOSkE0M3lnblJHTFV0dzlnV0JiaC02eVNOX0FWQ3AxdFZXeDRoOVNMSUlob0tZdVV2Q1JNenMtc0NTYjBQcGd2LU5ueWFNY09aWEY?oc=5",
-      "date": "Fri, 01 Jan 2027 12:16:37 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Je me sens beaucoup plus fort » : rescapé de l’incendie de Crans-Montana, Mayeul, 18 ans, se reconstruit en Amérique latine - Le Parisien",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaG9IZXZjaFIxZF9SOXhxU2NQTGpqREN5MlplQWNDbHVxS1ROSkx0TGdOUkVsZ2FpN1JZYXRkNzRzS1prb0tCUmtwM3V2OEpIYmdVa3BBejltYmZLb3JqYXhqOXdSQ2d2OWZlNUxBVk1ITXJuWjBibF9jUEJwREJXYXhLSDdBQVVYTjhTR2RUUTBTcmVaazc0V1FyZFEyQ09vMUpURWxLWUZYUFRkOTZGUkRkTzgyUHNFazNrN2xkMUNrQUcxVkhfN3ROOEs4SHJ5b3Q5OXNNNl95eTQxa09kR3l3YVFOY0xBWUdQWHBaZ0ZjX2tQbzhOcm5rRWRBUmY4VmhBYlJaVWZzbHRPNWtzRmtPcHNOWmJqcEdXLWVNTEduZw?oc=5",
-      "date": "Thu, 31 Dec 2026 10:45:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Embargo à Cuba : « Des banques françaises suspendent ou ferment les comptes de ressortissants français résidant sur l'île - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOERNRmRyX2FQYUpyeGRBTlpwUzBQLWh1X1hUVk9GOFY1LVYwcUE4N2xwQWRYN1IzZWVLWV8zZmFpN0FVTHBtbFBUV0tMaXVpR2JSOUxCblBWd29yTG9tNkdoVjczZWwyRHZxak5JWk4wS3RhTndyRFA2S2hvSVU3eElLa1BfZTV4bWtKNHozOHFyMmhkQTFPcVpNdDNCSU1vTElCekxiVEJLLXhZTExtMURLQ0ktTUE5cVRkdjNoMFp1NlFockdlZlExWndsbUQxN1Y4UklGd0VmYjNXc2paZ1k1LWRhQjBjbW5Nbkl2bWlGVERuUl9VTkctZWYzX1YzX3VMWFU1ZnZ1ZWxlMEtj?oc=5",
-      "date": "Fri, 01 Jan 2027 14:35:10 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "«Il était très peu politisé» : la veuve de Michel Delpech s’«insurge» contre l’utilisation par Emmanuel Macron de la chanson Le Chasseur - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNa3pKVzJuNFZQQ3dTZVFsaVRmd0xheVJJTlhoNEcySGJrbkpVeUl0SDNSQTk0N0VscWRLZElaYjBKcUwtNnlOODRoSVFoeUt0cTBnS0FEODAtRkpiMW1ISTl2V3J0dk1YYWFaNDdNWk52R2NUaVlKNjQtdjRCWEMzSExiY2ZNTm9NRW1LWnpDaXJOVHRhTEthaHZFN25NZW5TcG9kWUZXaDdrZXY1dFRSSWgyT0gyMm9hRHBlcWUtaHR6ZnZJbHpSVUtDWlhnWHFjTmlCM2Jlb2Z6N2k3VzE0Tjlrbng2elNJQk5iSlZSalg4WWZvQW1NSzhvX2s3aFNkMGxv?oc=5",
-      "date": "Fri, 01 Jan 2027 15:03:58 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Des millions de données personnelles volées après la cyberattaque de France Titres - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE15R0Iyd2ItS09nR2tTeXd6cmY1bGM1cFc0N0VUNnlLdGhUOEFMa0NoZk4zb055eUFCX21ocC1jLTZpSzZJZzBweEkxS2ZIUzdqNDlLNjFCSWszVXNXWmVoZUpLLVJaeGwyQ2RnVXdNcGhxZ21DTHYyVmpRTks0dS16czY4RXIxbWtHYkhnMTRfdnVpcEFtcFZZWDNjbHBNdFZCRTFPV2J6RnE3Sk9sRktQcmFzYVlQX3ZXTENvMUVsVVY3QU9XOWFGMERVYWxuV0xjaDhR?oc=5",
-      "date": "Thu, 31 Dec 2026 18:13:02 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "« Pour le jour de l’An, on ne sort jamais car on ne sait pas si on va rentrer » : matin de désolation dans ce quartier de Nice après un réveillon émaillé de violences urbaines - Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNLVJjazFpcjBhdW9hd3pXSWM1elN5SGdHYzRFWFJMVGw3OTV0a3hISTNaWEFUNGg2N1dGZUp2VXcxQWk4c3ZXV1hWRzZMVG9fUkdsUXYyal85TWtnTXlfYlRQOGtaVHY3TTFxbUoyeC1IRGhtR1NUMFNZMzdvb0x3eXFxc1owZW45aWpRVlhGVFVxeXhHWmR5cndBRjRWek80SGE2T2ZsM1pLcVdZQW1YUXFzLXBXYVNMSGotUDlmRlVrUzBEZHN5SzdLc0FILVBESzJIRTRiTjVTeUlXOWtNUzZhR3Q1QU1RdXhYNFZjS3BPVG9OTE9RSUR4QUFkaUdpZTFfOVRoYXBWVmwxQlVvbXVEWlFLS2dsUkdTYkpndUd2Tm4tS1lySjVoRENxcURjNnc2cTZZM2pfZ09u?oc=5",
-      "date": "Fri, 01 Jan 2027 08:44:16 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Dry January : voici ce qui va se passer dans votre corps si vous arrêtez l’alcool dès aujourd’hui - Charente Libre",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVk5ISXU1U2ppSzZDLXJsRV8xMDJCTXl1OXJnQnR0eUNQcGpieHNaRE5RZWF6SmxQNWU2TUFPZ0Job0RRajA1SFhBNHo0R2ktQ1J0R3BvWWljRTRXSWgxV2dsOWtrdVNHcEdIX19qeHlfMmhjamItYzN5NjhTTDhvbDJNZWY2OHRaUDF1YUQxczE1d1VzMExWSU5HZE1ENTVsMHpxTTNYTzVmUU1QcWJjTXNzemNtT0Vyd2owXzJtSkl0UXFpN2lhdXVoN1ZYeGRBQnNVYUlfdThnLXlnc1VRTlRKZmR3dlMybElrcXF2YXowR3c?oc=5",
-      "date": "Fri, 01 Jan 2027 09:00:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 01 Jan 2027 20:41:48 +0100"
     }
   ]
 }
