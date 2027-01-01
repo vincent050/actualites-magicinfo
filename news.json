@@ -1,95 +1,26 @@
 {
-  "updated": "2026-12-31T19:30:13.520962+00:00",
-  "items": [
+  "mise_a_jour": "2027-01-01T00:39:49.244505+00:00",
+  "manche": [],
+  "france": [
     {
-      "source": "Google Actualites",
-      "title": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPdjRhaU1VMjdEWDZaTXl6RzY4Qzl5VmdqdFBqYm9Ibk9UQW9fX3hwZlp5RkRNR2FQeTNJT29paDk4VkZqSmhqS2Z2QlBWU3pEWnkwMDJPeFRtNFN6a0lHc0h2Z25hYkQ0XzZnWlpCQzctd21iLWV2aHZFU1RUb29aNmJVRWxGS2l0WG5kVGZERGQ3SkJJYk1yaC1VSXRPWTdZMUZualFneGk1TDc3TTd6a1VPdWx2LUJYOHdtRHgwOFg5Q3RpM2MzVGNiSEd2dnpkY0RlZGd4OGtSQllLbGlXaUZUcWNPOUpweWNIX0VOZEV1ekFDUGd0VFZnOUlLa1pfbjB5V2dWZjd5eF9tbEhRRUdiQ1hhVkpCTGNxdjlMXy1nU0kwajNkTEc5ZEJYOEhTT3REck1QTEZaV1Zfd2RpeWxwTWY4bEU3enJCMkQxUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 16:43:24 GMT"
+      "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 31 Dec 2026 21:07:54 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Pour ses derniers vœux, Emmanuel Macron se présente lesté de toutes ses promesses non tenues - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVUwQ3hoQUo3WmdOenZ5aWk2WHVmMnItSW5MNkVuZG1penlhZlpxM0Y0VTl3VEJjMHgwSnpyTDIyUVlQdkJmTG1EREU3ZmsyUlk2dTF2d25yZTZ6dlpTYWF5cTFhSlF5YnRGakNkM1hPNDFEYmpwSUJidkxFMlFDeG9Ma3FkQ2FFSnRXOFBpT2tyLVpDcTktSE00TzQ0cEg0UGE1X3dkaUJMWVdrQ2Q4ZEVlV1dpYi0wSHk2VVNGdFNZQ2lnVTlBMzg0S1A2TmZhVFZMZjh3RmRTNmlDU0FIR1A0N3Q0QQ?oc=5",
-      "date": "Thu, 31 Dec 2026 17:09:26 GMT"
+      "titre": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 31 Dec 2026 18:01:12 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Contrairement à ce qu’affirme Donald Trump, les renseignements américains estiment que les drones de Cuba ne menacent pas le territoire américain - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUTNfV0JfU3NFVDNCSXhFelphR3RGUk5Cb2Nodzd3cFlxbjg5X1Nza2VvTGRrTGs3UWtTOWw4bzZvVlhRZlFYSFhhY2pKYk1XTExvczhOMFFJbzBBcGVlckhnRm9lRWdSYUZaYW9EQ0pLMXh6Z2FpRXBvRDQtbUVNalJWdEFrek1mM0FvOHZmRUF3eW1WZlFSLXNwVG5rTlZMUXltY1dDd1FFTlJpRUpxSmsyRlBiTUlha2tCQ1NTOXVLSE9XMnI1LU5DUmxfWWxVbnpvMTFWQ1lIOEdRd283OHBXRlhtdThwaHVicTRKejFzNWZ1UkdtTFZKd1N0ZGhFb3R6MVpzTnhRSjdOSWFyMTN0X21XM04zLXBJ?oc=5",
-      "date": "Thu, 31 Dec 2026 11:55:26 GMT"
+      "titre": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 31 Dec 2026 16:13:36 +0100"
     },
     {
-      "source": "Google Actualites",
-      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
-      "date": "Thu, 31 Dec 2026 11:00:20 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Mouvement de foule autour de la cathédrale : un individu ayant crié « Allah akbar » interpellé, le périmètre évacué - Les Dernières Nouvelles d'Alsace",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlRyRzRHZ0tCeXVnci00QXh5WmxOd3c4amo0VkxVTzZvdnFMcjY2b0dNRVpGdlpYRnVSZkdWS0RrbG0ydHp1QWtSMXd0Y3JtMUNwLURBR1k5S0xGU3dQU2N6UjI0dkhhNXFfekZiN0dkdVVwTXIwNFdIaDRMQXBPakFIbmp4WUs4TzNCWmV0UVBocTlxVlIzVnBHVWZWeGFQT0FtNlNRc2lUODBoaldLNnlPNWlZeFVtR0VLZ2tKSHpzWi1IYXNBcG8tckNQUUJ0dDVOWExYRkM3c3I4TjZRXw?oc=5",
-      "date": "Thu, 31 Dec 2026 17:09:33 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Guerre au Moyen-Orient : Donald Trump envisage une nouvelle salve de frappes contre l’Iran - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTTJ2RFdVRE9YLWpPRmRwaWNCYUkxYnBXaUs1RE9VWnl4RTgzd2l6c0RURUdaNW1yVjE0NVRXSHBHMENFUHBSTTdTVFJnZVNFX1BOU0ZKQzhXQnZZYWdJeHY0RnpCeEVIVGVMVDFrU3ZydDhTOGdVV2VMZV9JTkgwZmxaclUxNjZsSk5DeTFSSWo2eWNaNGJwbDRvZ2dsSUxpYW5SQW5xVV83YVZsZ21WZGpJQUZxQ0xTbDVwTDdqX243ZDNNWERJ?oc=5",
-      "date": "Thu, 31 Dec 2026 02:12:00 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Cyberattaques : le site des impôts inaccessible, la série noire continue - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5",
-      "date": "Thu, 31 Dec 2026 10:50:25 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes » - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOb21BekJseGxYaXpPMTRtSWpCTjlBTTVQOEE4dkttSFF3Sm90bzRmRk1TQUZidXdxYkJCMVhEQWtodHVNLUNkU3BhNVNCUUpUYll4bTNEcHFGRWNRSnNfVG9iVG5paEtBN0pPdmhrbVNNbDBLVFVYcURpMDhMS2xuTzVKMjc4LWFDNjJ3THY4WG1aUS11TjhScllpdVdKeWo5b3hTcFRGXzVJTjdKcEs5cTRNWWRYRVRzV09CYTFZNFpsakhWNHNUR3F4M05RQWwzOE1GV212S0NRVGd4b0FrRVdXdXAwYXNENkxJazJmTkFxZl8tS3dTTlFQbXpzR2Z1WFlSbWpqOGF4TGJQNzM1ZzQwYnNyb1R6Nm50QkRoR0g2UQ?oc=5",
-      "date": "Thu, 31 Dec 2026 14:00:06 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "Le fisc devra \"faire preuve de bienveillance\": Matignon assure que le surplus d'impôt sur les ruptures de contrat pourra être étalé \"dans le temps\" - BFM",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQTW0wVDR1WWpwSVl4aERsQnU4VXZmUHlKUWpPemVUbXhsQWNVZm1XcE1rbi1lS1MwNm9rT2F6WGRXbF9OQk1xeDBoMTJkUENkQ3hlSmZxRlRLTWd5X1RKLWY2aUtKaTR0UGRYcXZHeXphbXpTS0l3NkJteFpSem92Y1h2d0p2SG8taVduWEJaTFY1bE5KLTlLVnRfLXF3eGdyZGhfVjlfVWFnM3IydWJ6bkpxOF9IUVI5QkVadzRiQXlkRVcyOHpRS2ZDcDI2TjBTWk1aeTRORGlNQWY1ZkpYbzY5U3h1OHRCVndxWVpLaUNFRzdoSTNycUdzdDMxWlp3ejlCRlFfV1BGNXFmTHZSUWhESHlhNmFNcXpEcnV2dm1na2dVX2JSZ1BpbjFuU1ZRdFZTNS02Q05ubTV5QjRBTkc3SDQxRnNXUHg1cTJn?oc=5",
-      "date": "Thu, 31 Dec 2026 17:07:28 GMT"
-    },
-    {
-      "source": "Google Actualites",
-      "title": "France Travail peut suspendre les allocations en cas de soupçon de fraude - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGUtbTRVNExRbWRoZjFYNkt4UEZXS1p3dk9HMl9MODdDQWJNR0RHaTl5Ukx2VlpnOXFBYzRBSXZUdFo3TGl4TlJXeHZ2UXB3ellUM2gwSzh5em5hRGthaUVLamFXSnpySTZXamZQUGY5MEgyU0x1OWh4RHRfSjJVWnZ2d2laVjVYSG1SMms4WUI3eUpoQnI4YmFPeDN1RVh4QmgyUTduQ1NObkpOWGp4S2pCNWVMdHJXRXJMdDZNUmtWMnlrYXV3VGExX3FIcElUUkhGaTQyc244N29QXzFseA?oc=5",
-      "date": "Wed, 30 Dec 2026 10:19:00 GMT"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
-      "date": "2026-09-24T12:05:35Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
-      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
-      "date": "2026-09-24T11:53:23Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
-      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
-      "date": "2026-09-24T11:48:56Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
-      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
-      "date": "2026-09-24T11:24:24Z"
-    },
-    {
-      "source": "Yahoo Actualites",
-      "title": "Pape à Paris : comment accéder à la messe ?",
-      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
-      "date": "2026-09-24T11:02:36Z"
+      "titre": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
+      "date": "Thu, 31 Dec 2026 18:24:51 +0100"
     }
   ]
 }
