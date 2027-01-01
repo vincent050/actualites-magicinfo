@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2027-01-01T07:40:54.744549+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2027-01-01T07:52:54.705600+00:00",
+  "items": [
     {
-      "titre": "Tempête Eric : le Lot placé en vigilance orange \"pluie-inondation\" pour la journée de vendredi, 64 départements en alerte au total",
-      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 07:30:13 +0100"
+      "source": "Google Actualites",
+      "title": "DIRECT. La tempête Éric balaye la France, 64 départements placés en vigilance orange \"vent\", \"pluie-inondation\" ou \"neige-verglas\" - BFM",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVllIVEtTbTIyV1FOU0RBS1NLVm1nbkV6UlMwYjVTeVE2MVVEODVhbUN1Smgza1pvRDYxUjFIbVRBZFdldDVCSTJ5dU1PcDBKUF9xOEhodFZBMHdTOWR5U29kLVFMSkRlV0JLQWVJY3FxY2ZrR3RSX2loY2FhUHBfTmtZbkJod2s3ZDFvbHJodGdrQVNNZ2FobEN0S0Q3Mnl2THd6VUtqbkdiOVJDUHNUUURfb1FGLWwzMFRWX0Vtb00xdWxLcDRjOWx0UzBVUWp3dDRpSXJzYU5paFNKUUo0TFVhM29WN3lOSHE2WFVBV1BnREJua2Nwd0ZfT0dvNkhSMzgzbzFCZDhwMzRjYnFJ?oc=5",
+      "date": "Fri, 01 Jan 2027 07:44:33 GMT"
     },
     {
-      "titre": "\"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 07:33:37 +0100"
+      "source": "Google Actualites",
+      "title": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1d0SEg1ZVRIbXItYVE5QURiWWJpdnlnRXVJS3hKWGw5dnVGbldXM0xxRVoyQkR3TVl2aEhNdXd3OE9aV2N0Sng5OENtSFZxTTZ3bXJldzBVVE41NEc5elZ6U0VNSl8yanFVbXBMYTBiZERSS0JRdDlCMWhob2sxbXl4cWhoMmFrU0tsQy1rUW1hWVMxM1R0bVBGVEt2MUVnbkY1Q1c4d2tSSlg2MkxLSzVxZ2pfRHZuc0M3MVV4bmlJamxqSThfLTNjVnpFZWVELTN2bW5CZHkyQ2ZXXzZuS3Nxdw?oc=5",
+      "date": "Thu, 31 Dec 2026 22:55:20 GMT"
     },
     {
-      "titre": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
-      "lien": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 07:18:27 +0100"
+      "source": "Google Actualites",
+      "title": "Des millions de données personnelles volées après la cyberattaque de France Titres - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE15R0Iyd2ItS09nR2tTeXd6cmY1bGM1cFc0N0VUNnlLdGhUOEFMa0NoZk4zb055eUFCX21ocC1jLTZpSzZJZzBweEkxS2ZIUzdqNDlLNjFCSWszVXNXWmVoZUpLLVJaeGwyQ2RnVXdNcGhxZ21DTHYyVmpRTks0dS16czY4RXIxbWtHYkhnMTRfdnVpcEFtcFZZWDNjbHBNdFZCRTFPV2J6RnE3Sk9sRktQcmFzYVlQX3ZXTENvMUVsVVY3QU9XOWFGMERVYWxuV0xjaDhR?oc=5",
+      "date": "Thu, 31 Dec 2026 18:13:02 GMT"
     },
     {
-      "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
-      "date": "Thu, 31 Dec 2026 21:07:54 +0100"
+      "source": "Google Actualites",
+      "title": "« Je me sens beaucoup plus fort » : rescapé de l’incendie de Crans-Montana, Mayeul, 18 ans, se reconstruit en Amérique latine - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaG9IZXZjaFIxZF9SOXhxU2NQTGpqREN5MlplQWNDbHVxS1ROSkx0TGdOUkVsZ2FpN1JZYXRkNzRzS1prb0tCUmtwM3V2OEpIYmdVa3BBejltYmZLb3JqYXhqOXdSQ2d2OWZlNUxBVk1ITXJuWjBibF9jUEJwREJXYXhLSDdBQVVYTjhTR2RUUTBTcmVaazc0V1FyZFEyQ09vMUpURWxLWUZYUFRkOTZGUkRkTzgyUHNFazNrN2xkMUNrQUcxVkhfN3ROOEs4SHJ5b3Q5OXNNNl95eTQxa09kR3l3YVFOY0xBWUdQWHBaZ0ZjX2tQbzhOcm5rRWRBUmY4VmhBYlJaVWZzbHRPNWtzRmtPcHNOWmJqcEdXLWVNTEduZw?oc=5",
+      "date": "Thu, 31 Dec 2026 10:45:00 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "2027, une année électorale qui pourrait changer radicalement le visage politique de l’Europe - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUNzT3V6RDEwa1ZUOF9BLU5PZmxXOTFKOTAwVklmVkVkcHFPelQ3OWp0NExwWS11WE9QV1RyQnVMcnBTS0NpUnExc3h0V1F1T3BBcmZjdUtjWlZmQzNZQkkwR2hFTWNzT2pGcl9scjF2bTk3YVoyNFphanotaFNRTlQ2ZnJYdG04T2FQbVFUN1lRSndrSDBURWhPRXRJZEl0YjQwM2dwRmx2SzFJS2hSdnJRejVOdVlaWGxscmdhZDhKMGFpTnptRm5mNC1fUl9zZF94VmtnRWMyX052NEtxVXEyUTA2Zm1VSnkyNlBOTW5xVEVCT181eg?oc=5",
+      "date": "Fri, 01 Jan 2027 06:30:07 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Réveillon du Nouvel An: il est minuit, l’année 2026 est terminée, bienvenue en 2027 - BFM",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9CY2czbDF0QjBZYmE1aUJrbTNublg1Ul96eTIwQ3AyRkl1WVd0cTRqdlZha05ndW5qVkVBVWd0ZzZYb21XbXNfZmhxcndBOXVCR01ZeTBKTFZnclhZZXpGN0dWVExpVEZJNDktN3lRdmN2RG5aUVNzc1VhaG90RGRucmFQR05nejFSd2xENm8wd1QwT1lxRXdTY3luN01nRTlNY0JwaG91cEZaQ2VMVjEzUDR2NVBYMkNwMFVlcnZDbG8?oc=5",
+      "date": "Thu, 31 Dec 2026 23:00:13 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Au moins 20 blessés, dont six grièvement, après l’explosion d’un feu de joie pour le Nouvel An dans l’Oise - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeUdsMm1oNXVtRE80Ml9ZU0hHZ0YtaF9HNU40a2dxZFNhbEdZRmNrNG82SjZVLUUycU5sbGNsMGNudW5VZXN0RkJoWVlWT2pLTlhPSHhXQkh2Vldtek0weHNkUFVTdmJpZll3X3RQYTZkMEZpWkVzRzl5Q0VRcENMeGkxWUhfM2JWY0RPbTdLYkk1SEV1MnZ5YzJKOV9CLU9aZ3VBdzhZR2lwYWhveTNESUpaQzRxMTg1SWxIMG43SDAyUFp5V3A0WTRSWU9SZTRzTXNGNHZjeG9uTVk5NjVnbHhRV05EVWQtTk91QWRYVFphNGpiNEVkbEFPWm1Pc0J0UGgyTHFDRWFBaTJQX1pzZG05TGowcjB5?oc=5",
+      "date": "Fri, 01 Jan 2027 03:40:36 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTzUxY0FhNzhFaWlIbDJfcUJ3dlFIemlMblhyTXdTMHhmamVZcHJjWHVmb0h3Zk00YWt5cXJjQ0dGZl83TllEZTNGQ3pFc0NpczZlNktfdFRSeGd6MFI4WGtKbU9WTXJQTDRtVk1lbm9KQmRjUGdZTE02c0wyQzBKcDF1VktQWFhieUI0UndoZU9HbHQwOVhIZzdxdzVXSjlTUjV6ZldpWU9tcVFEOWRNdDhDdnBqZFhaQ1BNQ2lNc1RYVjRQRkFURzlPb1IwLXVrY3BxZHF1dE03a3ZBOS1uOW5tbVJPaTNfOEVYdWFtMVI5XzN4QTdZdU85VU1DY1VkX3F1WU05ZXg5d1RsSGJRdmM5S1VWUWQtOFEtdkhqLUVTbEZlQnlZ?oc=5",
+      "date": "Thu, 31 Dec 2026 07:32:36 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\" - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbzhlUEZqSU01cjNjd2xaVnBsSUZiOFJnRU5iQ1E1eXZ6eFFHYXhDTk9sbEctaW1UZTA4QjNpdFM5ZXBBb2tNT2hqZHhWQkMyRWdWQlFsQTdnZ19UaU1RX3Rzb0JvQlRHd0ZXQjAtaHRJcHotUnl3b0tfZWtyTk1QTVNZQ3lTNzdrSHBndlVSMW5xRFFpWGl2M25vbm40RnRSTFhMSW9VcXM3MllLN05YUFl2eDJ6T3VWOHhveVg2MThHNXVxSHB4SGhvaXdEMG5yeGYtSnZpNHk4d0hyNFlYMlE0d2dXV0YzcTc1LQ?oc=5",
+      "date": "Thu, 31 Dec 2026 21:41:23 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Un mois sans alcool après les fêtes, ce que le Dry January change vraiment pour votre santé - La Provence",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX2diZVVMcUhseG9jVTZ2QkVPcU9UTjZFenJ2SWVXN2stM3A0SmEwejB6eEQxbnhpcVR6ZFRzUDhYZEZOYkp3YXNKYWthUlRBM1F2NHotbmxhZXIxZGRQMnBwNkZmY1pMSUxOOHhoNzJkTFZzbHJacWx1SmRlMEh5ZmcwVGVXZU5ZeE1pSTBwZ2NxYjRqaWJjUGlOSDFUSXBuMEhzakFTT1lwejhaUmV4bFZzYVBqeEpSUEVidFAzbEFlMzJaaWJ1bVZYMHJrWFZ2Qm5HeE1jem1RdWVfTG80?oc=5",
+      "date": "Thu, 31 Dec 2026 16:30:00 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
