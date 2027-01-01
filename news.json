@@ -1,26 +1,95 @@
 {
-  "mise_a_jour": "2027-01-01T22:16:56.657926+00:00",
-  "manche": [],
-  "france": [
+  "updated": "2027-01-01T22:23:20.083037+00:00",
+  "items": [
     {
-      "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 19:43:37 +0100"
+      "source": "Google Actualites",
+      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNUjdNNXBxbzVnRFJXZ2piU3p6Q1NfWWNYNlgxOHBrX0M2cV8tTndXdk5CMVBJRm1qNTF5RjVxSkRROUp2dnplUWZpTlkyZlpLWG9zTDRWN1dVX3JlSjlfVGtFNGlSc1lSQ1RTZHRuM2R3bTVHbzhZbXZIanJWSHVkZGx2TUZEMzZuQkRxUHQ1YS0zTVNIYTJRd2thYXNfdTdMSm01VWw1V0JxVlphWnhPQW5fRUZpeDc2bzlYTEZMZ2IxSWVHUWVsVV9zT0RFX3Y1bUt6Y3ZoRmk4NUsydDZZV1FmMzBSVzlzajIxUmJ6cHkwcHhxVDByWFM2QWxxYkVfaHRvUDdqOExUaTJGdk1QX1R2SUJma0l3M3NvVm9Oek5tS29QMjJJeV9FenQycng1VVhUeHUyZ2hUbWhVcldWc2dnUnhqdDg?oc=5",
+      "date": "Fri, 01 Jan 2027 21:41:53 GMT"
     },
     {
-      "titre": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 17:27:30 +0100"
+      "source": "Google Actualites",
+      "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDBtMEJJRGlKV0ExSkV6WTdPOV92VUlJQ0xQaEhDY3lmNHMxblJlNkduRVN4dEVDdkdjSDduQ3VtX3c5NzRlSHV4YkFzZHdLeXpWY0lNMmVRbUxUUDFKR2hldG9IQmdzUUxSSXhIdXRMRU9sa1VlSlJLSU5wUWhiUzdRT296dUZHbC1Bck5KN3hYdWdmd05sT19fTzRUNlpmQjhIVkpLSmQzNTQtNlhEWmRXR1g0VFVuTXZPU1E5RGdqV3lyaURQMlhvS0dPd0ZXZ1JmMUFn?oc=5",
+      "date": "Fri, 01 Jan 2027 16:31:45 GMT"
     },
     {
-      "titre": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
-      "lien": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 19:26:53 +0100"
+      "source": "Google Actualites",
+      "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZXlPMWJJSDBoVm1ieks2QnBleHByNGlwSXlUQmNDM3Y4RmE2TldhcVRzQkZrbEVfUFZzWDc2cmtDUmRocmk3ODZQMTRzQ19zcjN2MDY4NzB6N08xeUc0TnF6UnVweUVjMG1DcGFKSmZpUXB0Z3VVdm52Q2JxX1JDWE9zM3hlNDV4NWdib3pUWC1lUWR0aGlEdy1yb3F6VFdtVU9vTThTaVRIc3JpYTJXRUQwUHZLWmFLVV8yS21KQk5MRmJ3bkRhb3dJZUhxVnhlQkpvZG56VXFhMXotc2RWXw?oc=5",
+      "date": "Fri, 01 Jan 2027 21:30:09 GMT"
     },
     {
-      "titre": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
-      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 01 Jan 2027 20:41:48 +0100"
+      "source": "Google Actualites",
+      "title": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUjlSZkhEM2dEcC1QcWpNQTliZmU3NEc0N0ZkWXlpd28zdVRBcEpOSWhPNnlTTzQ1cGloeU1FQnNKcDZuTjFvMTFDbS1hMEt6aHlTTFdCci16YmFXcFhZRVZKSmpCeDdkbWttWXZQVG91SWFkbGNLa0U4RVhLd2xUYy1Vak5VVkFBdF9EUUdwTmZOT3pGSkMzankxQUN6RGZkZm1XTE5VTUdTWlZSYldvbjRsb0RmUWtMSDlFa0hCYVNsY2ZPUnkzWkhsSkZwUzhlTS1KWVR1X09GQQ?oc=5",
+      "date": "Fri, 01 Jan 2027 16:09:17 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Le calendrier 2027 des 27 évènements incontournables de l’année - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZW9HLVNUMmtQR2FzNkZUbUFhemJ4c2JBRk9HdDhIS2E3a2tXN0M1OWNoSEx5TklzR3pSUjZtTVhINEtBazU5ajYtaUZ2S1pwZk5RTlp5S0dwY2p5WDdoMUlNRW9JSnozSF83VnVwUUEteW9XVmdKRGNWS19pWHFaakFtTGxNMk9GOHN4QU45aXlPeGJDMzJvU3Z0WXlyR1RLa05vR3pxdC1VVjVoMXV5c0VVTjFaV2Z1cGc4WQ?oc=5",
+      "date": "Fri, 01 Jan 2027 06:00:04 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "La photo qui dévoile les coulisses des vœux d'Emmanuel Macron - Paris Match",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0w1Y2JVWldNcVhjRDMwbGJOYzY0ZzB4bEd2end1QkJpYU9zZE00RFY4RDlXTWlGQURsWFhGQ2ZtYmpPVDBUamsyYzNUTnRqZThVenFnVWZic1puNHIxdW5xc09Od3B2TkI0eDdpMHF3V044S1NNY3ZoaUp2M1F2STQyRzJRdzdGbEhWZC1DUW5UYzJKWDhvTW5aNExibTg?oc=5",
+      "date": "Fri, 01 Jan 2027 16:51:04 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "«Il était très peu politisé» : la veuve de Michel Delpech s’«insurge» contre l’utilisation par Emmanuel Macron de la chanson Le Chasseur - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNa3pKVzJuNFZQQ3dTZVFsaVRmd0xheVJJTlhoNEcySGJrbkpVeUl0SDNSQTk0N0VscWRLZElaYjBKcUwtNnlOODRoSVFoeUt0cTBnS0FEODAtRkpiMW1ISTl2V3J0dk1YYWFaNDdNWk52R2NUaVlKNjQtdjRCWEMzSExiY2ZNTm9NRW1LWnpDaXJOVHRhTEthaHZFN25NZW5TcG9kWUZXaDdrZXY1dFRSSWgyT0gyMm9hRHBlcWUtaHR6ZnZJbHpSVUtDWlhnWHFjTmlCM2Jlb2Z6N2k3VzE0Tjlrbng2elNJQk5iSlZSalg4WWZvQW1NSzhvX2s3aFNkMGxv?oc=5",
+      "date": "Fri, 01 Jan 2027 15:03:58 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Explosion à Montataire. Le feu de joie du Nouvel An fait plus de vingt blessés, dont six graves - Oise Hebdo",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeEh4N1h1cEstbzRYTGtJemUtZE9sUXQ1eFo1U3p2WmhnN0s0dVFpSmp2U2xEVEM5WE5nRE0yYllna1VKWTJONUU4S2NnR0lCajJySVNoR0k1YS1FN3NReWtGNENBUzRBZjFFeUtPblRJakhXWXV6NE1oOUhoNHhEOGhHRnRKS1RYcGR2a1Nja2ZjSzdVbmYzLTJOdVZTa0RDWjdoRWZlUTBiWkRTZ0tFWVFoN1Y2N2JDclVrSGc0R25DV0xUT2ZETVlac0ZrRTRoMVluOE8xZVdlTzVoN29iOThlaw?oc=5",
+      "date": "Fri, 01 Jan 2027 02:06:43 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS1FaeEtWU3pZdGZrZEs1Wjg1MGRNdmhGMFpqNmcyV0JxYUctOENGWTR4OUR3U2U5ZTJYTUpVVkxpYmdMbm55T096RUFQN3Q3a1A3TzVsTUZJcFZtT0RSNk0yYWh3YktJTS1fNGU3OThBQ2k4dndIQzNSYk5WaGtiY0R1aGU1bTdVdFR0SXNJTXUzWGxndXVBcmVZTHJuVDV1OVVzLWVGY3djSEh0QWR4X3pzMV95SzZvNDZOaVJ4MXc0ZW9YT2JDLU95cWYybllRZ2VWalppM2N6TDluTlUxUENLOVZSeHBKaFhSRlVHbExRWFh0NUUzR09OQ3hFYmdtS0YzTFUta3VrUQ?oc=5",
+      "date": "Fri, 01 Jan 2027 18:03:57 GMT"
+    },
+    {
+      "source": "Google Actualites",
+      "title": "\"Un acte héroïque\": trois enfants sauvés d’un incendie à Nanterre grâce à des agents municipaux - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDVpVWNXczZfOHo0aWQ1eEpRSWdPUF9tdHYzOVZDS0NveXFuQzFnS1IyNVg4WkVYQzFpdldQVzZ1aVBMUFllLTMzVVZETkdRTVJYM1pyU19ZNkFBaVh5MEdweDUzSEpzaDVTVE1uS0R6X1o4UlNQNS1sY2J5b2VuNEp3d2Y5eW9Bc0pEU3piTS0weG1TSEFvdm4tbThNOENCOUE0d0tQRHhkbG82ZXFhdUFJUkxyOGpRS0x4MW5xVEhEY0phWVFTX3hqUTVJQkQxNmszZUFNcVg3TFJfQ2FaU01DcFM?oc=5",
+      "date": "Fri, 01 Jan 2027 16:29:19 GMT"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : « Ça me fait honte »… Sur les réseaux sociaux, les cathos de gauche prient à l’ombre des tradis",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-%C3%A7a-fait-120535479.html",
+      "date": "2026-09-24T12:05:35Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Dijon : Une femme mortellement blessée, son compagnon interpellé",
+      "link": "https://fr.news.yahoo.com/sport/dijon-femme-mortellement-bless%C3%A9e-compagnon-115323715.html",
+      "date": "2026-09-24T11:53:23Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Maine-et-Loire : Cette bouteille Cointreau ne sera vendue qu’à 5.122 exemplaires et dans un seul endroit au monde",
+      "link": "https://fr.news.yahoo.com/sport/maine-loire-bouteille-cointreau-ne-114856925.html",
+      "date": "2026-09-24T11:48:56Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Loire-Atlantique : Attention à ces faux agents qui viennent contrôler votre compteur d’eau",
+      "link": "https://fr.news.yahoo.com/sport/loire-atlantique-attention-%C3%A0-faux-112424964.html",
+      "date": "2026-09-24T11:24:24Z"
+    },
+    {
+      "source": "Yahoo Actualites",
+      "title": "Pape à Paris : comment accéder à la messe ?",
+      "link": "https://fr.news.yahoo.com/sport/pape-%C3%A0-paris-acc%C3%A9der-%C3%A0-110236974.html",
+      "date": "2026-09-24T11:02:36Z"
     }
   ]
 }
